@@ -1,7 +1,8 @@
 "use strict";
 const $ = id => document.getElementById(id);
 const STORAGE = "nederlands_flashcards_v1";
-let words = [], session = [], index = 0, revealed = false;
+const LESSON_SIZE = 50;
+let words = [], lessons = [], session = [], index = 0, revealed = false;
 let progress = loadProgress();
 function loadProgress() {
   try { const data = JSON.parse(localStorage.getItem(STORAGE)); return data && typeof data === "object" ? data : {}; }
@@ -19,6 +20,37 @@ function fisherYates(items) {
   return a;
 }
 function statusFor(word) { return progress[word.id] || {}; }
+function buildLessons() {
+  // Reverse export order: begin with 'ik, man, en' rather than advanced vocabulary.
+  const ordered = [...words].reverse();
+  lessons = [];
+  const picker = $("lesson");
+  picker.replaceChildren(new Option("All lessons · " + words.length + " words", "all"));
+  for (let start = 0; start < ordered.length; start += LESSON_SIZE) {
+    const items = ordered.slice(start, start + LESSON_SIZE);
+    const number = lessons.length + 1;
+    const label = "Lesson " + number + ": " + items.slice(0, 3).map(w => w.nl).join(", ") + " …";
+    lessons.push({number, items, label});
+    picker.add(new Option(label + " (" + items.length + ")", String(number)));
+  }
+  picker.value = "1";
+  $("lessonTotal").textContent = String(lessons.length);
+}
+function currentCandidates() {
+  const chosen = $("lesson").value;
+  return chosen === "all" ? words : (lessons[Number(chosen) - 1]?.items || []);
+}
+function renderLessonProgress() {
+  const candidates = currentCandidates();
+  const learned = candidates.filter(w => statusFor(w).rating === "known").length;
+  const attempted = candidates.filter(w => !!statusFor(w).rating).length;
+  const chosen = $("lesson").value;
+  $("lessonStats").textContent = chosen === "all"
+    ? "All " + words.length + " words · " + attempted + " reviewed · " + learned + " known"
+    : "Lesson " + chosen + " · " + candidates.length + " words · " + attempted + " reviewed · " + learned + " known";
+  $("lessonMeter").style.width = candidates.length ? (100 * learned / candidates.length) + "%" : "0%";
+}
+
 function matches(word) {
   const mode = $("mode").value, record = statusFor(word), q = $("search").value.trim().toLocaleLowerCase();
   if (mode === "missed" && record.rating !== "missed") return false;
@@ -27,7 +59,7 @@ function matches(word) {
   return !q || `${word.en} ${word.nl}`.toLocaleLowerCase().includes(q);
 }
 function newSession() {
-  let candidates = fisherYates(words.filter(matches));
+  let candidates = fisherYates(currentCandidates().filter(matches));
   const limit = $("limit").value;
   if (limit !== "all") candidates = candidates.slice(0, Number(limit));
   session = candidates; index = 0; revealed = false; render();
@@ -41,6 +73,7 @@ function stats() {
 }
 function render() {
   stats();
+  renderLessonProgress();
   const noWords = !session.length;
   $("study").hidden = noWords; $("empty").hidden = !noWords;
   $("position").textContent = noWords ? "No matching cards" : `Card ${index + 1} of ${session.length}`;
@@ -85,6 +118,7 @@ function pronounce() {
 }
 $("newSession").addEventListener("click",newSession);
 $("mode").addEventListener("change",newSession);
+$("lesson").addEventListener("change",newSession);
 $("limit").addEventListener("change",newSession);
 $("search").addEventListener("input",newSession);
 $("flashcard").addEventListener("click",flip);
@@ -109,7 +143,7 @@ document.addEventListener("keydown",e=>{
   else if (e.key === "ArrowRight") move(1);
 });
 fetch("words.json").then(r=>{if(!r.ok) throw new Error(`HTTP ${r.status}`);return r.json();})
-  .then(data=>{words=data;newSession();})
+  .then(data=>{words=data;buildLessons();newSession();})
   .catch(err=>{
     $("study").hidden=true; $("empty").hidden=false;
     $("empty").innerHTML="<h2>Vocabulary couldn't be loaded.</h2><p>Use a local web server or GitHub Pages rather than opening index.html directly.</p>";
