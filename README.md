@@ -4,6 +4,7 @@ A small, free static flashcard site built from your uploaded Duolingo vocabulary
 
 ## Features
 
+- 46 selectable lessons in Duolingo export order (50 words each; last lesson shorter)
 - English prompt → reveal Dutch answer
 - Random sessions of 20, 50, 100 or all matching words
 - Mark **Got it** or **Need practice**
@@ -13,6 +14,8 @@ A small, free static flashcard site built from your uploaded Duolingo vocabulary
 - Browser-local progress (`localStorage`)
 - Keyboard: **Space** flip, **1** missed, **2** known, **S** sound, **←/→** navigation
 - Works on phones and desktops
+
+Lessons begin with `ik`, `man`, `en`, followed by `doei`, `bedankt`, `dag`, as in the source progression. Select **All lessons** to use the whole list. Existing browser progress stays associated with the same word IDs.
 
 ## Publish on GitHub Pages
 
