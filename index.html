@@ -22,6 +22,9 @@
     <div class="reset-row"><button class="outline" id="reset" title="Clear saved progress">Reset progress ↺</button></div>
 
     <section class="controls" aria-label="Study settings">
+      <label class="lesson-control">Choose a lesson
+        <select id="lesson" aria-label="Choose a Duolingo lesson"><option>Loading lessons…</option></select>
+      </label>
       <label>Study mode
         <select id="mode"><option value="all">All words</option><option value="missed">Needs practice</option><option value="unseen">Not reviewed</option><option value="starred">Starred</option></select>
       </label>
@@ -32,6 +35,12 @@
         <select id="limit"><option value="20">20 cards</option><option value="50">50 cards</option><option value="100">100 cards</option><option value="all">All matching</option></select>
       </label>
       <button id="newSession" class="primary">New session ↻</button>
+    </section>
+
+    <section class="lesson-overview" aria-label="Lesson progress">
+      <div class="lesson-overview-heading"><div><span class="lesson-kicker">THE LESSON CLUB ✳</span><strong id="lessonStats">Preparing lessons…</strong></div><span class="lesson-pill"><span id="lessonTotal">—</span> lessons</span></div>
+      <div class="lesson-meter" aria-hidden="true"><div id="lessonMeter"></div></div>
+      <p class="lesson-caption">Lessons follow the order of your Duolingo export, starting with the basics. 50 words per lesson, last lesson shorter.</p>
     </section>
 
     <section class="stats" aria-label="Progress">
