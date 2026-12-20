@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f8f5e9" />
+  <meta name="description" content="English to Dutch flashcards from your Duolingo vocabulary." />
+  <title>Nederlands, graag! — Flashcards</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <div class="masthead"><div class="brand"><span class="brand-mark" aria-hidden="true">↗</span> little language club</div><div class="mini-tag">NO STRESS, JUST DUTCH ✳</div></div>
+    <header class="top">
+      <div class="hero-copy"><p class="eyebrow">ENGLISH → NEDERLANDS · DAILY BRAIN GYM</p><h1>Nederlands,<br>graag<span class="accent">!</span></h1><p class="sub">A little Dutch every day. One word at a time.<br>Wrong answers welcome. Weird words encouraged.</p></div>
+      <div class="hero-graphic" aria-hidden="true"><div class="hero-bubble">lekker bezig!</div>
+        <svg class="mascot" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 75 13 23 51 46 92 43 124 19 118 79c11 29-8 49-46 51-40 2-59-22-50-55Z" fill="#ffb765" stroke="#252525" stroke-width="4" stroke-linejoin="round"/><path d="M46 81q8-11 17 0m26 0q8-11 17 0" stroke="#252525" stroke-width="4" stroke-linecap="round"/><path d="m74 94 7 6 7-6" stroke="#252525" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M55 108q22 15 43-1" stroke="#252525" stroke-width="3" stroke-linecap="round"/><path d="M28 105 3 98m26 16-25 3m105-14 27-9m-27 21 24 6" stroke="#252525" stroke-width="2.5" stroke-linecap="round"/><path d="M33 44q22-30 70-12l9 15-90 9Z" fill="#3557d6" stroke="#252525" stroke-width="4"/><path d="M21 54q44-9 96-3" stroke="#252525" stroke-width="6" stroke-linecap="round"/></svg>
+        <span class="sparkle">✳</span>
+      </div>
+    </header>
+    <div class="reset-row"><button class="outline" id="reset" title="Clear saved progress">Reset progress ↺</button></div>
+
+    <section class="controls" aria-label="Study settings">
+      <label>Study mode
+        <select id="mode"><option value="all">All words</option><option value="missed">Needs practice</option><option value="unseen">Not reviewed</option><option value="starred">Starred</option></select>
+      </label>
+      <label>Search vocabulary
+        <input id="search" type="search" placeholder="Search English or Dutch…" autocomplete="off" />
+      </label>
+      <label class="smalllabel">Session size
+        <select id="limit"><option value="20">20 cards</option><option value="50">50 cards</option><option value="100">100 cards</option><option value="all">All matching</option></select>
+      </label>
+      <button id="newSession" class="primary">New session ↻</button>
+    </section>
+
+    <section class="stats" aria-label="Progress">
+      <div><strong id="total">—</strong><span>Vocabulary</span></div>
+      <div><strong id="known">0</strong><span>Known</span></div>
+      <div><strong id="missed">0</strong><span>Needs practice</span></div>
+      <div><strong id="seen">0</strong><span>Reviewed</span></div>
+    </section>
+
+    <div class="study-wrap">
+    <div class="session-meta"><span id="position">Preparing cards…</span><span id="sessionMode"></span></div>
+    <div class="bar" aria-hidden="true"><div id="progress"></div></div>
+
+    <section id="study" class="study">
+      <div class="card-decoration" aria-hidden="true">YOU GOT THIS ✴</div>
+      <button id="flashcard" class="flashcard" aria-label="Reveal Dutch answer">
+        <span class="card-label" id="cardLabel">ENGLISH</span>
+        <span id="cardWord" class="word">Loading…</span>
+        <span class="reveal-hint" id="hint">Click to reveal the Dutch translation</span>
+      </button>
+      <div class="actions">
+        <button id="again" class="bad" disabled>× Need practice <kbd>1</kbd></button>
+        <button id="speak" class="outline" disabled aria-label="Hear Dutch pronunciation">♫ Pronounce <kbd>S</kbd></button>
+        <button id="good" class="good" disabled>✓ Got it <kbd>2</kbd></button>
+      </div>
+      <div class="secondary-actions">
+        <button id="previous" class="plain">← Previous</button>
+        <button id="star" class="plain" disabled>☆ Save word</button>
+        <button id="skip" class="plain">Skip →</button>
+      </div>
+      <p class="keyboard">Keyboard: <kbd>Space</kbd> flip · <kbd>1</kbd> need practice · <kbd>2</kbd> got it · <kbd>←</kbd>/<kbd>→</kbd> browse</p>
+    </section>
+    <p class="footline"><span class="dot"></span> Fouten maken mag. Keep going.</p>
+    </div>
+    <section id="empty" class="empty" hidden><h2>Nothing in this selection.</h2><p>Try a different mode or search term.</p></section>
+    <footer><span id="attribution">Vocabulary from your uploaded Duolingo list.</span> Progress is saved in this browser only.</footer>
+  </main>
+</body>
+</html>

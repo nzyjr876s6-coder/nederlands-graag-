@@ -1,0 +1,11427 @@
+[
+  {
+    "id": "w0001",
+    "nl": "beu",
+    "en": "fed up (with), tired (of)"
+  },
+  {
+    "id": "w0002",
+    "nl": "gezellig",
+    "en": "pleasant, cozy, convivial"
+  },
+  {
+    "id": "w0003",
+    "nl": "gemotiveerd",
+    "en": "motivated"
+  },
+  {
+    "id": "w0004",
+    "nl": "beledigd",
+    "en": "insulted, offended"
+  },
+  {
+    "id": "w0005",
+    "nl": "gestrest",
+    "en": "stressed, stressing, stresses"
+  },
+  {
+    "id": "w0006",
+    "nl": "wanhopig",
+    "en": "desperate, desperately"
+  },
+  {
+    "id": "w0007",
+    "nl": "tevreden",
+    "en": "happy, content, satisfied"
+  },
+  {
+    "id": "w0008",
+    "nl": "uitgeput",
+    "en": "exhausted"
+  },
+  {
+    "id": "w0009",
+    "nl": "hulpeloos",
+    "en": "helpless"
+  },
+  {
+    "id": "w0010",
+    "nl": "gefascineerd",
+    "en": "fascinated"
+  },
+  {
+    "id": "w0011",
+    "nl": "ademloos",
+    "en": "breathless"
+  },
+  {
+    "id": "w0012",
+    "nl": "nieuwsgierig",
+    "en": "curious"
+  },
+  {
+    "id": "w0013",
+    "nl": "zenuwachtig",
+    "en": "nervous, nervously"
+  },
+  {
+    "id": "w0014",
+    "nl": "eenzaam",
+    "en": "alone, lonely"
+  },
+  {
+    "id": "w0015",
+    "nl": "kwetsbaar",
+    "en": "vulnerable"
+  },
+  {
+    "id": "w0016",
+    "nl": "gezichtsuitdrukking",
+    "en": "facial expression"
+  },
+  {
+    "id": "w0017",
+    "nl": "zelfverzekerd",
+    "en": "confident"
+  },
+  {
+    "id": "w0018",
+    "nl": "geschrokken",
+    "en": "frightened"
+  },
+  {
+    "id": "w0019",
+    "nl": "opgewonden",
+    "en": "excited"
+  },
+  {
+    "id": "w0020",
+    "nl": "verward",
+    "en": "confused"
+  },
+  {
+    "id": "w0021",
+    "nl": "teleurgesteld",
+    "en": "disappointed"
+  },
+  {
+    "id": "w0022",
+    "nl": "ongerust",
+    "en": "anxious"
+  },
+  {
+    "id": "w0023",
+    "nl": "geïrriteerd",
+    "en": "irritated, annoyed"
+  },
+  {
+    "id": "w0024",
+    "nl": "gerepareerd",
+    "en": "repaired, fix"
+  },
+  {
+    "id": "w0025",
+    "nl": "gewassen",
+    "en": "crops, washed"
+  },
+  {
+    "id": "w0026",
+    "nl": "geleend",
+    "en": "borrowed, lent"
+  },
+  {
+    "id": "w0027",
+    "nl": "vertaald",
+    "en": "translated"
+  },
+  {
+    "id": "w0028",
+    "nl": "beschermd",
+    "en": "protected"
+  },
+  {
+    "id": "w0029",
+    "nl": "toegevoegd",
+    "en": "added, add, adding"
+  },
+  {
+    "id": "w0030",
+    "nl": "liefdesverdriet",
+    "en": "heartbreak"
+  },
+  {
+    "id": "w0031",
+    "nl": "flirten",
+    "en": "flirt, flirting"
+  },
+  {
+    "id": "w0032",
+    "nl": "versieren",
+    "en": "decorate, seducing, decorated"
+  },
+  {
+    "id": "w0033",
+    "nl": "uitmaken",
+    "en": "to break up, to make up, to decide"
+  },
+  {
+    "id": "w0034",
+    "nl": "vertrouwen",
+    "en": "trust, confidence, faith"
+  },
+  {
+    "id": "w0035",
+    "nl": "hetero",
+    "en": "straight"
+  },
+  {
+    "id": "w0036",
+    "nl": "homo",
+    "en": "gay"
+  },
+  {
+    "id": "w0037",
+    "nl": "verkering",
+    "en": "be someone's girlfriend, be someone's boyfriend, courtship"
+  },
+  {
+    "id": "w0038",
+    "nl": "verloofd",
+    "en": "engaged"
+  },
+  {
+    "id": "w0039",
+    "nl": "aantrekkelijk",
+    "en": "attractive, appealing"
+  },
+  {
+    "id": "w0040",
+    "nl": "trouwen",
+    "en": "get married, marry, marrying"
+  },
+  {
+    "id": "w0041",
+    "nl": "liefde",
+    "en": "love"
+  },
+  {
+    "id": "w0042",
+    "nl": "relatie",
+    "en": "relationship, relation, connection's"
+  },
+  {
+    "id": "w0043",
+    "nl": "passie",
+    "en": "passion"
+  },
+  {
+    "id": "w0044",
+    "nl": "romantisch",
+    "en": "romantic"
+  },
+  {
+    "id": "w0045",
+    "nl": "knuffelen",
+    "en": "to hug, hugging"
+  },
+  {
+    "id": "w0046",
+    "nl": "levering",
+    "en": "delivery"
+  },
+  {
+    "id": "w0047",
+    "nl": "mislukking",
+    "en": "failure"
+  },
+  {
+    "id": "w0048",
+    "nl": "organisatie",
+    "en": "organization, company's"
+  },
+  {
+    "id": "w0049",
+    "nl": "leveren",
+    "en": "provide, providing, aren't"
+  },
+  {
+    "id": "w0050",
+    "nl": "failliet",
+    "en": "bankrupt"
+  },
+  {
+    "id": "w0051",
+    "nl": "organiseren",
+    "en": "organizing, organize, hosting"
+  },
+  {
+    "id": "w0052",
+    "nl": "deal",
+    "en": "deal"
+  },
+  {
+    "id": "w0053",
+    "nl": "risico",
+    "en": "risk"
+  },
+  {
+    "id": "w0054",
+    "nl": "vergadering",
+    "en": "meeting"
+  },
+  {
+    "id": "w0055",
+    "nl": "agenda",
+    "en": "agenda, calendar, planner"
+  },
+  {
+    "id": "w0056",
+    "nl": "deelnemen",
+    "en": "take part, participate, participating"
+  },
+  {
+    "id": "w0057",
+    "nl": "ondernemer",
+    "en": "entrepreneur"
+  },
+  {
+    "id": "w0058",
+    "nl": "klantenservice",
+    "en": "customer service"
+  },
+  {
+    "id": "w0059",
+    "nl": "boekhouding",
+    "en": "accounting"
+  },
+  {
+    "id": "w0060",
+    "nl": "zakenman",
+    "en": "businessman"
+  },
+  {
+    "id": "w0061",
+    "nl": "zakenreis",
+    "en": "business trip"
+  },
+  {
+    "id": "w0062",
+    "nl": "salaris",
+    "en": "salary"
+  },
+  {
+    "id": "w0063",
+    "nl": "promotie",
+    "en": "promotion, promoted"
+  },
+  {
+    "id": "w0064",
+    "nl": "zakenvrouw",
+    "en": "businesswoman"
+  },
+  {
+    "id": "w0065",
+    "nl": "concurrentie",
+    "en": "competition"
+  },
+  {
+    "id": "w0066",
+    "nl": "filiaal",
+    "en": "branch"
+  },
+  {
+    "id": "w0067",
+    "nl": "belasting",
+    "en": "tax, taxes"
+  },
+  {
+    "id": "w0068",
+    "nl": "industrie",
+    "en": "industry"
+  },
+  {
+    "id": "w0069",
+    "nl": "verkoop",
+    "en": "am selling, sale, sell"
+  },
+  {
+    "id": "w0070",
+    "nl": "contract",
+    "en": "contract"
+  },
+  {
+    "id": "w0071",
+    "nl": "zaken",
+    "en": "things, matters, business"
+  },
+  {
+    "id": "w0072",
+    "nl": "eigenaar",
+    "en": "owner"
+  },
+  {
+    "id": "w0073",
+    "nl": "verzekering",
+    "en": "insurance"
+  },
+  {
+    "id": "w0074",
+    "nl": "fabriek",
+    "en": "factory, plant's"
+  },
+  {
+    "id": "w0075",
+    "nl": "klant",
+    "en": "client, customer, customer's"
+  },
+  {
+    "id": "w0076",
+    "nl": "bedrijf",
+    "en": "company's, business, company"
+  },
+  {
+    "id": "w0077",
+    "nl": "traditioneel",
+    "en": "traditional"
+  },
+  {
+    "id": "w0078",
+    "nl": "cultureel",
+    "en": "cultural"
+  },
+  {
+    "id": "w0079",
+    "nl": "sociaal",
+    "en": "social, sociable"
+  },
+  {
+    "id": "w0080",
+    "nl": "lokaal",
+    "en": "local, classroom's"
+  },
+  {
+    "id": "w0081",
+    "nl": "modern",
+    "en": "modern"
+  },
+  {
+    "id": "w0082",
+    "nl": "openbaar",
+    "en": "public"
+  },
+  {
+    "id": "w0083",
+    "nl": "protesteren",
+    "en": "protest"
+  },
+  {
+    "id": "w0084",
+    "nl": "staken",
+    "en": "lit, striking, are striking"
+  },
+  {
+    "id": "w0085",
+    "nl": "ontwikkeling",
+    "en": "development"
+  },
+  {
+    "id": "w0086",
+    "nl": "demonstratie",
+    "en": "demonstration, protest"
+  },
+  {
+    "id": "w0087",
+    "nl": "handtekening",
+    "en": "signature"
+  },
+  {
+    "id": "w0088",
+    "nl": "petitie",
+    "en": "petition"
+  },
+  {
+    "id": "w0089",
+    "nl": "diversiteit",
+    "en": "diversity"
+  },
+  {
+    "id": "w0090",
+    "nl": "globalisering",
+    "en": "globalization"
+  },
+  {
+    "id": "w0091",
+    "nl": "beschaving",
+    "en": "civilization"
+  },
+  {
+    "id": "w0092",
+    "nl": "conflict",
+    "en": "conflict"
+  },
+  {
+    "id": "w0093",
+    "nl": "waarde",
+    "en": "value, worth"
+  },
+  {
+    "id": "w0094",
+    "nl": "crisis",
+    "en": "crisis"
+  },
+  {
+    "id": "w0095",
+    "nl": "vooruitgang",
+    "en": "progress"
+  },
+  {
+    "id": "w0096",
+    "nl": "discriminatie",
+    "en": "discrimination"
+  },
+  {
+    "id": "w0097",
+    "nl": "samenwerking",
+    "en": "cooperation"
+  },
+  {
+    "id": "w0098",
+    "nl": "ongelijkheid",
+    "en": "inequality"
+  },
+  {
+    "id": "w0099",
+    "nl": "gelijkheid",
+    "en": "equality"
+  },
+  {
+    "id": "w0100",
+    "nl": "chaos",
+    "en": "chaos"
+  },
+  {
+    "id": "w0101",
+    "nl": "welvaart",
+    "en": "prosperity"
+  },
+  {
+    "id": "w0102",
+    "nl": "armoede",
+    "en": "poverty"
+  },
+  {
+    "id": "w0103",
+    "nl": "cultuur",
+    "en": "culture"
+  },
+  {
+    "id": "w0104",
+    "nl": "samenleving",
+    "en": "society"
+  },
+  {
+    "id": "w0105",
+    "nl": "stichting",
+    "en": "foundation"
+  },
+  {
+    "id": "w0106",
+    "nl": "gemeenschap",
+    "en": "community"
+  },
+  {
+    "id": "w0107",
+    "nl": "ontdekking",
+    "en": "discovery"
+  },
+  {
+    "id": "w0108",
+    "nl": "wetenschapper",
+    "en": "scientist"
+  },
+  {
+    "id": "w0109",
+    "nl": "conclusie",
+    "en": "conclusion"
+  },
+  {
+    "id": "w0110",
+    "nl": "concept",
+    "en": "concept"
+  },
+  {
+    "id": "w0111",
+    "nl": "bewijs",
+    "en": "evidence, proof"
+  },
+  {
+    "id": "w0112",
+    "nl": "toepassen",
+    "en": "apply"
+  },
+  {
+    "id": "w0113",
+    "nl": "bewijzen",
+    "en": "evidence, prove"
+  },
+  {
+    "id": "w0114",
+    "nl": "methode",
+    "en": "method"
+  },
+  {
+    "id": "w0115",
+    "nl": "definitie",
+    "en": "definition"
+  },
+  {
+    "id": "w0116",
+    "nl": "wetenschappelijk",
+    "en": "scientific"
+  },
+  {
+    "id": "w0117",
+    "nl": "formule",
+    "en": "formula"
+  },
+  {
+    "id": "w0118",
+    "nl": "oplossing",
+    "en": "solution"
+  },
+  {
+    "id": "w0119",
+    "nl": "onderzoek",
+    "en": "investigating, study, investigation"
+  },
+  {
+    "id": "w0120",
+    "nl": "wetenschap",
+    "en": "science"
+  },
+  {
+    "id": "w0121",
+    "nl": "uitvoeren",
+    "en": "perform, performing"
+  },
+  {
+    "id": "w0122",
+    "nl": "experiment",
+    "en": "experiment"
+  },
+  {
+    "id": "w0123",
+    "nl": "theorie",
+    "en": "theory"
+  },
+  {
+    "id": "w0124",
+    "nl": "laboratorium",
+    "en": "laboratory"
+  },
+  {
+    "id": "w0125",
+    "nl": "moedervlek",
+    "en": "birthmark, mole"
+  },
+  {
+    "id": "w0126",
+    "nl": "ring",
+    "en": "ring"
+  },
+  {
+    "id": "w0127",
+    "nl": "tatoeage",
+    "en": "tattoo"
+  },
+  {
+    "id": "w0128",
+    "nl": "litteken",
+    "en": "scar"
+  },
+  {
+    "id": "w0129",
+    "nl": "horloge",
+    "en": "watch"
+  },
+  {
+    "id": "w0130",
+    "nl": "pet",
+    "en": "cap"
+  },
+  {
+    "id": "w0131",
+    "nl": "sjaal",
+    "en": "scarf"
+  },
+  {
+    "id": "w0132",
+    "nl": "handschoen",
+    "en": "glove"
+  },
+  {
+    "id": "w0133",
+    "nl": "hoofddoek",
+    "en": "headscarf"
+  },
+  {
+    "id": "w0134",
+    "nl": "muts",
+    "en": "knit cap, tuque, beanie"
+  },
+  {
+    "id": "w0135",
+    "nl": "wenkbrauw",
+    "en": "eyebrow"
+  },
+  {
+    "id": "w0136",
+    "nl": "koptelefoon",
+    "en": "headphones"
+  },
+  {
+    "id": "w0137",
+    "nl": "armband",
+    "en": "bracelet"
+  },
+  {
+    "id": "w0138",
+    "nl": "lens",
+    "en": "lens, lin's"
+  },
+  {
+    "id": "w0139",
+    "nl": "zonnebril",
+    "en": "sunglasses"
+  },
+  {
+    "id": "w0140",
+    "nl": "prachtig",
+    "en": "gorgeous, beautifully, beautiful"
+  },
+  {
+    "id": "w0141",
+    "nl": "veter",
+    "en": "shoelace"
+  },
+  {
+    "id": "w0142",
+    "nl": "knap",
+    "en": "handsome"
+  },
+  {
+    "id": "w0143",
+    "nl": "knoop",
+    "en": "knot, button, button's"
+  },
+  {
+    "id": "w0144",
+    "nl": "rits",
+    "en": "zipper"
+  },
+  {
+    "id": "w0145",
+    "nl": "snor",
+    "en": "mustache"
+  },
+  {
+    "id": "w0146",
+    "nl": "baard",
+    "en": "beard"
+  },
+  {
+    "id": "w0147",
+    "nl": "kapsel",
+    "en": "haircut, hairstyle"
+  },
+  {
+    "id": "w0148",
+    "nl": "kaal",
+    "en": "bald"
+  },
+  {
+    "id": "w0149",
+    "nl": "blond",
+    "en": "blonde"
+  },
+  {
+    "id": "w0150",
+    "nl": "uiterlijk",
+    "en": "look, appearance"
+  },
+  {
+    "id": "w0151",
+    "nl": "ongesteld",
+    "en": "menstruating"
+  },
+  {
+    "id": "w0152",
+    "nl": "depressief",
+    "en": "depressed, blue, depressive"
+  },
+  {
+    "id": "w0153",
+    "nl": "dronken",
+    "en": "drank, drunk"
+  },
+  {
+    "id": "w0154",
+    "nl": "verslaafd",
+    "en": "addicted, hooked"
+  },
+  {
+    "id": "w0155",
+    "nl": "dik",
+    "en": "fat"
+  },
+  {
+    "id": "w0156",
+    "nl": "mager",
+    "en": "skinny, lean"
+  },
+  {
+    "id": "w0157",
+    "nl": "gespierd",
+    "en": "muscular"
+  },
+  {
+    "id": "w0158",
+    "nl": "ehbo",
+    "en": "first aid"
+  },
+  {
+    "id": "w0159",
+    "nl": "lijden",
+    "en": "suffer, suffering"
+  },
+  {
+    "id": "w0160",
+    "nl": "drogisterij",
+    "en": "drugstore"
+  },
+  {
+    "id": "w0161",
+    "nl": "tandarts",
+    "en": "dentist, dentist's"
+  },
+  {
+    "id": "w0162",
+    "nl": "genezen",
+    "en": "cured, cure, heal"
+  },
+  {
+    "id": "w0163",
+    "nl": "zwanger",
+    "en": "pregnant"
+  },
+  {
+    "id": "w0164",
+    "nl": "apotheker",
+    "en": "pharmacist"
+  },
+  {
+    "id": "w0165",
+    "nl": "huisarts",
+    "en": "doctor's, general practitioner, practitioner"
+  },
+  {
+    "id": "w0166",
+    "nl": "apotheek",
+    "en": "pharmacy"
+  },
+  {
+    "id": "w0167",
+    "nl": "bloeden",
+    "en": "bleeding, bleed, are bleeding"
+  },
+  {
+    "id": "w0168",
+    "nl": "zweten",
+    "en": "sweat, sweating"
+  },
+  {
+    "id": "w0169",
+    "nl": "buikpijn",
+    "en": "stomach ache"
+  },
+  {
+    "id": "w0170",
+    "nl": "hoofdpijn",
+    "en": "headache"
+  },
+  {
+    "id": "w0171",
+    "nl": "dodelijk",
+    "en": "deadly, lethal, fatal"
+  },
+  {
+    "id": "w0172",
+    "nl": "giftig",
+    "en": "poisonous, toxic"
+  },
+  {
+    "id": "w0173",
+    "nl": "sterven",
+    "en": "die, dying"
+  },
+  {
+    "id": "w0174",
+    "nl": "duizelig",
+    "en": "dizzy"
+  },
+  {
+    "id": "w0175",
+    "nl": "verkouden",
+    "en": "cold"
+  },
+  {
+    "id": "w0176",
+    "nl": "niezen",
+    "en": "sneeze, sneezing"
+  },
+  {
+    "id": "w0177",
+    "nl": "overgeven",
+    "en": "throw up, vomit"
+  },
+  {
+    "id": "w0178",
+    "nl": "doof",
+    "en": "deaf, extinguish"
+  },
+  {
+    "id": "w0179",
+    "nl": "hoesten",
+    "en": "cough, coughing"
+  },
+  {
+    "id": "w0180",
+    "nl": "blind",
+    "en": "blind"
+  },
+  {
+    "id": "w0181",
+    "nl": "scheikunde",
+    "en": "chemistry"
+  },
+  {
+    "id": "w0182",
+    "nl": "natuurkunde",
+    "en": "physics"
+  },
+  {
+    "id": "w0183",
+    "nl": "biologie",
+    "en": "biology"
+  },
+  {
+    "id": "w0184",
+    "nl": "geneeskunde",
+    "en": "medicine"
+  },
+  {
+    "id": "w0185",
+    "nl": "afstuderen",
+    "en": "graduation, graduate, graduating"
+  },
+  {
+    "id": "w0186",
+    "nl": "taalkunde",
+    "en": "linguistics"
+  },
+  {
+    "id": "w0187",
+    "nl": "instituut",
+    "en": "institute"
+  },
+  {
+    "id": "w0188",
+    "nl": "sociologie",
+    "en": "sociology"
+  },
+  {
+    "id": "w0189",
+    "nl": "filosofie",
+    "en": "philosophy"
+  },
+  {
+    "id": "w0190",
+    "nl": "opleiding",
+    "en": "education, schooling"
+  },
+  {
+    "id": "w0191",
+    "nl": "rechten",
+    "en": "rights, law"
+  },
+  {
+    "id": "w0192",
+    "nl": "college",
+    "en": "lecture, college"
+  },
+  {
+    "id": "w0193",
+    "nl": "training",
+    "en": "training, practice, workout"
+  },
+  {
+    "id": "w0194",
+    "nl": "programma",
+    "en": "program, application, show's"
+  },
+  {
+    "id": "w0195",
+    "nl": "document",
+    "en": "document, record"
+  },
+  {
+    "id": "w0196",
+    "nl": "scriptie",
+    "en": "thesis"
+  },
+  {
+    "id": "w0197",
+    "nl": "verslag",
+    "en": "report, account"
+  },
+  {
+    "id": "w0198",
+    "nl": "aantekening",
+    "en": "note"
+  },
+  {
+    "id": "w0199",
+    "nl": "cursus",
+    "en": "course"
+  },
+  {
+    "id": "w0200",
+    "nl": "professor",
+    "en": "professor, professor's"
+  },
+  {
+    "id": "w0201",
+    "nl": "aanmelding",
+    "en": "application, entry"
+  },
+  {
+    "id": "w0202",
+    "nl": "universiteit",
+    "en": "university, college"
+  },
+  {
+    "id": "w0203",
+    "nl": "lezing",
+    "en": "lecture"
+  },
+  {
+    "id": "w0204",
+    "nl": "anders",
+    "en": "other's, else, differently"
+  },
+  {
+    "id": "w0205",
+    "nl": "lekkers",
+    "en": "tasty, good"
+  },
+  {
+    "id": "w0206",
+    "nl": "leuks",
+    "en": "fun"
+  },
+  {
+    "id": "w0207",
+    "nl": "moois",
+    "en": "beautiful"
+  },
+  {
+    "id": "w0208",
+    "nl": "sprakeloos",
+    "en": "speechless, lost for words, dumbfounded"
+  },
+  {
+    "id": "w0209",
+    "nl": "waardeloos",
+    "en": "worthless"
+  },
+  {
+    "id": "w0210",
+    "nl": "draadloos",
+    "en": "wireless"
+  },
+  {
+    "id": "w0211",
+    "nl": "eindeloos",
+    "en": "endlessly, endless, indefinitely"
+  },
+  {
+    "id": "w0212",
+    "nl": "nutteloos",
+    "en": "useless, pointless"
+  },
+  {
+    "id": "w0213",
+    "nl": "hopeloos",
+    "en": "hopeless, hopelessly"
+  },
+  {
+    "id": "w0214",
+    "nl": "verstandig",
+    "en": "sensible, wise, smart"
+  },
+  {
+    "id": "w0215",
+    "nl": "jarig",
+    "en": "birthday's"
+  },
+  {
+    "id": "w0216",
+    "nl": "grappig",
+    "en": "funny"
+  },
+  {
+    "id": "w0217",
+    "nl": "handig",
+    "en": "convenient, useful, skillful"
+  },
+  {
+    "id": "w0218",
+    "nl": "geduldig",
+    "en": "patient, patiently"
+  },
+  {
+    "id": "w0219",
+    "nl": "eeuwig",
+    "en": "eternally, eternal, forever"
+  },
+  {
+    "id": "w0220",
+    "nl": "hopelijk",
+    "en": "hopefully"
+  },
+  {
+    "id": "w0221",
+    "nl": "ongelooflijk",
+    "en": "incredible, unbelievable, incredibly"
+  },
+  {
+    "id": "w0222",
+    "nl": "tijdelijk",
+    "en": "temporary, temporarily"
+  },
+  {
+    "id": "w0223",
+    "nl": "persoonlijk",
+    "en": "personalized, personal, personally"
+  },
+  {
+    "id": "w0224",
+    "nl": "belachelijk",
+    "en": "ridiculous, ridiculously, fool"
+  },
+  {
+    "id": "w0225",
+    "nl": "letterlijk",
+    "en": "literally"
+  },
+  {
+    "id": "w0226",
+    "nl": "verwachting",
+    "en": "expectation"
+  },
+  {
+    "id": "w0227",
+    "nl": "beweging",
+    "en": "move, movement, motion"
+  },
+  {
+    "id": "w0228",
+    "nl": "verandering",
+    "en": "change"
+  },
+  {
+    "id": "w0229",
+    "nl": "opening",
+    "en": "opening"
+  },
+  {
+    "id": "w0230",
+    "nl": "bestelling",
+    "en": "order"
+  },
+  {
+    "id": "w0231",
+    "nl": "ontmoeting",
+    "en": "encounter, meeting"
+  },
+  {
+    "id": "w0232",
+    "nl": "eerlijkheid",
+    "en": "honesty"
+  },
+  {
+    "id": "w0233",
+    "nl": "vrijheid",
+    "en": "freedom"
+  },
+  {
+    "id": "w0234",
+    "nl": "schoonheid",
+    "en": "beauty"
+  },
+  {
+    "id": "w0235",
+    "nl": "mogelijkheid",
+    "en": "possibility, opportunity"
+  },
+  {
+    "id": "w0236",
+    "nl": "moeilijkheid",
+    "en": "difficulty, problem's"
+  },
+  {
+    "id": "w0237",
+    "nl": "verantwoordelijkheid",
+    "en": "charge, responsibility"
+  },
+  {
+    "id": "w0238",
+    "nl": "recensie",
+    "en": "review"
+  },
+  {
+    "id": "w0239",
+    "nl": "opbouwend",
+    "en": "constructive"
+  },
+  {
+    "id": "w0240",
+    "nl": "toestemming",
+    "en": "permission"
+  },
+  {
+    "id": "w0241",
+    "nl": "feit",
+    "en": "fact"
+  },
+  {
+    "id": "w0242",
+    "nl": "beoordelen",
+    "en": "judge, assess, reviewing"
+  },
+  {
+    "id": "w0243",
+    "nl": "kritiek",
+    "en": "criticism"
+  },
+  {
+    "id": "w0244",
+    "nl": "respect",
+    "en": "respect"
+  },
+  {
+    "id": "w0245",
+    "nl": "opmerking",
+    "en": "comment"
+  },
+  {
+    "id": "w0246",
+    "nl": "oordeel",
+    "en": "judgment, verdict"
+  },
+  {
+    "id": "w0247",
+    "nl": "kritisch",
+    "en": "critical, critically"
+  },
+  {
+    "id": "w0248",
+    "nl": "onredelijk",
+    "en": "unreasonable, unreasonably"
+  },
+  {
+    "id": "w0249",
+    "nl": "houding",
+    "en": "position, stance, attitude"
+  },
+  {
+    "id": "w0250",
+    "nl": "argument",
+    "en": "argument"
+  },
+  {
+    "id": "w0251",
+    "nl": "overtuigen",
+    "en": "convince, convincing, persuade"
+  },
+  {
+    "id": "w0252",
+    "nl": "accepteren",
+    "en": "accept, accepting"
+  },
+  {
+    "id": "w0253",
+    "nl": "kwestie",
+    "en": "matter, issue, problem's"
+  },
+  {
+    "id": "w0254",
+    "nl": "gelijk",
+    "en": "right"
+  },
+  {
+    "id": "w0255",
+    "nl": "eerlijk",
+    "en": "frankly, honest, fair"
+  },
+  {
+    "id": "w0256",
+    "nl": "aanraden",
+    "en": "recommend, suggest, advise"
+  },
+  {
+    "id": "w0257",
+    "nl": "standpunt",
+    "en": "standpoint, point of view, stance"
+  },
+  {
+    "id": "w0258",
+    "nl": "mening",
+    "en": "opinion"
+  },
+  {
+    "id": "w0259",
+    "nl": "zelfbeheersing",
+    "en": "self-control"
+  },
+  {
+    "id": "w0260",
+    "nl": "gedrag",
+    "en": "behavior"
+  },
+  {
+    "id": "w0261",
+    "nl": "intuïtie",
+    "en": "intuition"
+  },
+  {
+    "id": "w0262",
+    "nl": "vaardigheid",
+    "en": "skill, ability"
+  },
+  {
+    "id": "w0263",
+    "nl": "psychologie",
+    "en": "psychology"
+  },
+  {
+    "id": "w0264",
+    "nl": "wennen",
+    "en": "get used, get accustomed, adjusting"
+  },
+  {
+    "id": "w0265",
+    "nl": "geweten",
+    "en": "knew, known, conscience"
+  },
+  {
+    "id": "w0266",
+    "nl": "aandacht",
+    "en": "interest, attention, care's"
+  },
+  {
+    "id": "w0267",
+    "nl": "eigenschap",
+    "en": "characteristic, trait, property"
+  },
+  {
+    "id": "w0268",
+    "nl": "voorkeur",
+    "en": "preference"
+  },
+  {
+    "id": "w0269",
+    "nl": "manier",
+    "en": "way, fashion, manner"
+  },
+  {
+    "id": "w0270",
+    "nl": "bewust",
+    "en": "aware, conscious, deliberate"
+  },
+  {
+    "id": "w0271",
+    "nl": "humor",
+    "en": "humor"
+  },
+  {
+    "id": "w0272",
+    "nl": "verwarring",
+    "en": "confusion"
+  },
+  {
+    "id": "w0273",
+    "nl": "onthouden",
+    "en": "memorize, remember, remembering"
+  },
+  {
+    "id": "w0274",
+    "nl": "geheugen",
+    "en": "memory"
+  },
+  {
+    "id": "w0275",
+    "nl": "motivatie",
+    "en": "motivation"
+  },
+  {
+    "id": "w0276",
+    "nl": "persoonlijkheid",
+    "en": "personality"
+  },
+  {
+    "id": "w0277",
+    "nl": "verstand",
+    "en": "mind, understanding"
+  },
+  {
+    "id": "w0278",
+    "nl": "geduld",
+    "en": "patience"
+  },
+  {
+    "id": "w0279",
+    "nl": "verbeelding",
+    "en": "imagination"
+  },
+  {
+    "id": "w0280",
+    "nl": "twijfel",
+    "en": "doubt, hesitate"
+  },
+  {
+    "id": "w0281",
+    "nl": "reden",
+    "en": "reason, drove, rode"
+  },
+  {
+    "id": "w0282",
+    "nl": "gedachte",
+    "en": "thought"
+  },
+  {
+    "id": "w0283",
+    "nl": "kennis",
+    "en": "knowledge"
+  },
+  {
+    "id": "w0284",
+    "nl": "keuze",
+    "en": "option, choice, decision"
+  },
+  {
+    "id": "w0285",
+    "nl": "herinnering",
+    "en": "memory, reminder, reminding"
+  },
+  {
+    "id": "w0286",
+    "nl": "droom",
+    "en": "dream, dreaming"
+  },
+  {
+    "id": "w0287",
+    "nl": "plan",
+    "en": "project's, planning, plan"
+  },
+  {
+    "id": "w0288",
+    "nl": "idee",
+    "en": "idea, lisa's"
+  },
+  {
+    "id": "w0289",
+    "nl": "marathon",
+    "en": "marathon"
+  },
+  {
+    "id": "w0290",
+    "nl": "sportschool",
+    "en": "gym, gym's"
+  },
+  {
+    "id": "w0291",
+    "nl": "scheidsrechter",
+    "en": "referee, referee's"
+  },
+  {
+    "id": "w0292",
+    "nl": "kampioenschap",
+    "en": "championship"
+  },
+  {
+    "id": "w0293",
+    "nl": "atleet",
+    "en": "athlete, athlete's"
+  },
+  {
+    "id": "w0294",
+    "nl": "schaatsen",
+    "en": "ice skate, skating"
+  },
+  {
+    "id": "w0295",
+    "nl": "hockey",
+    "en": "hockey"
+  },
+  {
+    "id": "w0296",
+    "nl": "volleybal",
+    "en": "volleyball"
+  },
+  {
+    "id": "w0297",
+    "nl": "coach",
+    "en": "coach's, coach, trainer's"
+  },
+  {
+    "id": "w0298",
+    "nl": "sporten",
+    "en": "exercise, exercising"
+  },
+  {
+    "id": "w0299",
+    "nl": "skiën",
+    "en": "ski, skiing"
+  },
+  {
+    "id": "w0300",
+    "nl": "racket",
+    "en": "racket, racquet"
+  },
+  {
+    "id": "w0301",
+    "nl": "tennis",
+    "en": "tennis"
+  },
+  {
+    "id": "w0302",
+    "nl": "basketbal",
+    "en": "basketball"
+  },
+  {
+    "id": "w0303",
+    "nl": "voetbal",
+    "en": "soccer"
+  },
+  {
+    "id": "w0304",
+    "nl": "doel",
+    "en": "goal, objective, purpose"
+  },
+  {
+    "id": "w0305",
+    "nl": "scoren",
+    "en": "scoring"
+  },
+  {
+    "id": "w0306",
+    "nl": "gooien",
+    "en": "are throwing, throw"
+  },
+  {
+    "id": "w0307",
+    "nl": "schoppen",
+    "en": "kick, kicking"
+  },
+  {
+    "id": "w0308",
+    "nl": "ploeg",
+    "en": "team, team's"
+  },
+  {
+    "id": "w0309",
+    "nl": "springen",
+    "en": "jump, jumping"
+  },
+  {
+    "id": "w0310",
+    "nl": "wedstrijd",
+    "en": "match, contest, competition"
+  },
+  {
+    "id": "w0311",
+    "nl": "speler",
+    "en": "player, player's"
+  },
+  {
+    "id": "w0312",
+    "nl": "mode",
+    "en": "fashion"
+  },
+  {
+    "id": "w0313",
+    "nl": "inspiratie",
+    "en": "inspiration"
+  },
+  {
+    "id": "w0314",
+    "nl": "ontworpen",
+    "en": "designed"
+  },
+  {
+    "id": "w0315",
+    "nl": "stijl",
+    "en": "style, look"
+  },
+  {
+    "id": "w0316",
+    "nl": "ontwerpen",
+    "en": "designing, design, are designing"
+  },
+  {
+    "id": "w0317",
+    "nl": "afbeelding",
+    "en": "image, picture"
+  },
+  {
+    "id": "w0318",
+    "nl": "fotografie",
+    "en": "photography"
+  },
+  {
+    "id": "w0319",
+    "nl": "literatuur",
+    "en": "literature"
+  },
+  {
+    "id": "w0320",
+    "nl": "poëzie",
+    "en": "poetry"
+  },
+  {
+    "id": "w0321",
+    "nl": "camera",
+    "en": "camera, camera's"
+  },
+  {
+    "id": "w0322",
+    "nl": "gedicht",
+    "en": "poem"
+  },
+  {
+    "id": "w0323",
+    "nl": "filmen",
+    "en": "film"
+  },
+  {
+    "id": "w0324",
+    "nl": "publiek",
+    "en": "public, audiences, audience"
+  },
+  {
+    "id": "w0325",
+    "nl": "dans",
+    "en": "dance"
+  },
+  {
+    "id": "w0326",
+    "nl": "voorstelling",
+    "en": "show, performance, show's"
+  },
+  {
+    "id": "w0327",
+    "nl": "toeschouwer",
+    "en": "spectator"
+  },
+  {
+    "id": "w0328",
+    "nl": "podium",
+    "en": "stage, podium"
+  },
+  {
+    "id": "w0329",
+    "nl": "theater",
+    "en": "theater, theater's"
+  },
+  {
+    "id": "w0330",
+    "nl": "akkoord",
+    "en": "chord, agreement, agreeing"
+  },
+  {
+    "id": "w0331",
+    "nl": "zanger",
+    "en": "singer, singer's"
+  },
+  {
+    "id": "w0332",
+    "nl": "viool",
+    "en": "violin"
+  },
+  {
+    "id": "w0333",
+    "nl": "lied",
+    "en": "song, song's"
+  },
+  {
+    "id": "w0334",
+    "nl": "instrument",
+    "en": "instrument"
+  },
+  {
+    "id": "w0335",
+    "nl": "fascinerend",
+    "en": "fascinating"
+  },
+  {
+    "id": "w0336",
+    "nl": "levend",
+    "en": "living, alive"
+  },
+  {
+    "id": "w0337",
+    "nl": "vervelend",
+    "en": "annoying"
+  },
+  {
+    "id": "w0338",
+    "nl": "vanzelfsprekend",
+    "en": "self-evident, obvious, obviously"
+  },
+  {
+    "id": "w0339",
+    "nl": "verfrissend",
+    "en": "refreshing"
+  },
+  {
+    "id": "w0340",
+    "nl": "passend",
+    "en": "appropriate, suited, fitting"
+  },
+  {
+    "id": "w0341",
+    "nl": "verrassend",
+    "en": "surprising, surprisingly"
+  },
+  {
+    "id": "w0342",
+    "nl": "pratend",
+    "en": "talking"
+  },
+  {
+    "id": "w0343",
+    "nl": "vliegend",
+    "en": "flying"
+  },
+  {
+    "id": "w0344",
+    "nl": "groeiend",
+    "en": "growing"
+  },
+  {
+    "id": "w0345",
+    "nl": "zittend",
+    "en": "sitting"
+  },
+  {
+    "id": "w0346",
+    "nl": "spelend",
+    "en": "playing"
+  },
+  {
+    "id": "w0347",
+    "nl": "huilend",
+    "en": "crying"
+  },
+  {
+    "id": "w0348",
+    "nl": "fietsend",
+    "en": "cycling, biking, by bike"
+  },
+  {
+    "id": "w0349",
+    "nl": "slapend",
+    "en": "sleeping, asleep"
+  },
+  {
+    "id": "w0350",
+    "nl": "zingend",
+    "en": "singing"
+  },
+  {
+    "id": "w0351",
+    "nl": "gereden",
+    "en": "driven, ridden"
+  },
+  {
+    "id": "w0352",
+    "nl": "gesloten",
+    "en": "closed"
+  },
+  {
+    "id": "w0353",
+    "nl": "gevallen",
+    "en": "instances, fallen"
+  },
+  {
+    "id": "w0354",
+    "nl": "gemist",
+    "en": "missed"
+  },
+  {
+    "id": "w0355",
+    "nl": "verloren",
+    "en": "lost"
+  },
+  {
+    "id": "w0356",
+    "nl": "gebeld",
+    "en": "called"
+  },
+  {
+    "id": "w0357",
+    "nl": "beloofd",
+    "en": "promised"
+  },
+  {
+    "id": "w0358",
+    "nl": "geroepen",
+    "en": "shouted, called, cried"
+  },
+  {
+    "id": "w0359",
+    "nl": "geholpen",
+    "en": "helped"
+  },
+  {
+    "id": "w0360",
+    "nl": "verwacht",
+    "en": "expected, expects, expect"
+  },
+  {
+    "id": "w0361",
+    "nl": "besloten",
+    "en": "decided"
+  },
+  {
+    "id": "w0362",
+    "nl": "volstrekt",
+    "en": "perfectly, completely, utterly"
+  },
+  {
+    "id": "w0363",
+    "nl": "voorlopig",
+    "en": "for the time being, for now, temporarily"
+  },
+  {
+    "id": "w0364",
+    "nl": "doorgaans",
+    "en": "usually, generally, normally"
+  },
+  {
+    "id": "w0365",
+    "nl": "blijkbaar",
+    "en": "apparently"
+  },
+  {
+    "id": "w0366",
+    "nl": "stiekem",
+    "en": "secretly, stealthily, sneakily"
+  },
+  {
+    "id": "w0367",
+    "nl": "noodzakelijk",
+    "en": "necessary"
+  },
+  {
+    "id": "w0368",
+    "nl": "telkens",
+    "en": "every time, always, constantly"
+  },
+  {
+    "id": "w0369",
+    "nl": "nogal",
+    "en": "pretty, rather, quite"
+  },
+  {
+    "id": "w0370",
+    "nl": "sowieso",
+    "en": "in any case, anyhow, definitely"
+  },
+  {
+    "id": "w0371",
+    "nl": "vanzelf",
+    "en": "automatically, of its own accord, by itself"
+  },
+  {
+    "id": "w0372",
+    "nl": "voldoende",
+    "en": "enough"
+  },
+  {
+    "id": "w0373",
+    "nl": "zeer",
+    "en": "very, highly"
+  },
+  {
+    "id": "w0374",
+    "nl": "duidelijk",
+    "en": "well, obviously, clear"
+  },
+  {
+    "id": "w0375",
+    "nl": "echter",
+    "en": "however"
+  },
+  {
+    "id": "w0376",
+    "nl": "momenteel",
+    "en": "at the moment, currently"
+  },
+  {
+    "id": "w0377",
+    "nl": "intussen",
+    "en": "by now, in the meantime, meanwhile"
+  },
+  {
+    "id": "w0378",
+    "nl": "tegelijk",
+    "en": "simultaneously, at the same time"
+  },
+  {
+    "id": "w0379",
+    "nl": "nauwelijks",
+    "en": "hardly, barely"
+  },
+  {
+    "id": "w0380",
+    "nl": "perfect",
+    "en": "perfect, perfectly"
+  },
+  {
+    "id": "w0381",
+    "nl": "tenminste",
+    "en": "at least"
+  },
+  {
+    "id": "w0382",
+    "nl": "parijs",
+    "en": "Paris"
+  },
+  {
+    "id": "w0383",
+    "nl": "rijn",
+    "en": "Rhine"
+  },
+  {
+    "id": "w0384",
+    "nl": "berlijn",
+    "en": "Berlin"
+  },
+  {
+    "id": "w0385",
+    "nl": "ter wereld",
+    "en": "in the world"
+  },
+  {
+    "id": "w0386",
+    "nl": "londen",
+    "en": "London, london's"
+  },
+  {
+    "id": "w0387",
+    "nl": "china",
+    "en": "china"
+  },
+  {
+    "id": "w0388",
+    "nl": "marokko",
+    "en": "Morocco"
+  },
+  {
+    "id": "w0389",
+    "nl": "india",
+    "en": "India"
+  },
+  {
+    "id": "w0390",
+    "nl": "geboorteland",
+    "en": "native country"
+  },
+  {
+    "id": "w0391",
+    "nl": "turkije",
+    "en": "Turkey"
+  },
+  {
+    "id": "w0392",
+    "nl": "japan",
+    "en": "Japan"
+  },
+  {
+    "id": "w0393",
+    "nl": "spanje",
+    "en": "Spain"
+  },
+  {
+    "id": "w0394",
+    "nl": "italië",
+    "en": "Italy"
+  },
+  {
+    "id": "w0395",
+    "nl": "portugal",
+    "en": "Portugal"
+  },
+  {
+    "id": "w0396",
+    "nl": "griekenland",
+    "en": "Greece"
+  },
+  {
+    "id": "w0397",
+    "nl": "verenigde staten",
+    "en": "United States"
+  },
+  {
+    "id": "w0398",
+    "nl": "brazilië",
+    "en": "Brazil, brazil's"
+  },
+  {
+    "id": "w0399",
+    "nl": "zweden",
+    "en": "Sweden"
+  },
+  {
+    "id": "w0400",
+    "nl": "polen",
+    "en": "Poland, poland's"
+  },
+  {
+    "id": "w0401",
+    "nl": "ierland",
+    "en": "Ireland"
+  },
+  {
+    "id": "w0402",
+    "nl": "rusland",
+    "en": "Russia"
+  },
+  {
+    "id": "w0403",
+    "nl": "antarctica",
+    "en": "Antarctica, the Antarctic"
+  },
+  {
+    "id": "w0404",
+    "nl": "azië",
+    "en": "Asia"
+  },
+  {
+    "id": "w0405",
+    "nl": "zuid-amerika",
+    "en": "South America"
+  },
+  {
+    "id": "w0406",
+    "nl": "europa",
+    "en": "Europe"
+  },
+  {
+    "id": "w0407",
+    "nl": "afrika",
+    "en": "Africa"
+  },
+  {
+    "id": "w0408",
+    "nl": "australië",
+    "en": "Australia"
+  },
+  {
+    "id": "w0409",
+    "nl": "noord-amerika",
+    "en": "North America"
+  },
+  {
+    "id": "w0410",
+    "nl": "ontdekken",
+    "en": "discover, explore, discovering"
+  },
+  {
+    "id": "w0411",
+    "nl": "halfrond",
+    "en": "hemisphere"
+  },
+  {
+    "id": "w0412",
+    "nl": "westelijk",
+    "en": "western"
+  },
+  {
+    "id": "w0413",
+    "nl": "oostelijk",
+    "en": "eastern"
+  },
+  {
+    "id": "w0414",
+    "nl": "zuidelijk",
+    "en": "southern"
+  },
+  {
+    "id": "w0415",
+    "nl": "noordelijk",
+    "en": "northern"
+  },
+  {
+    "id": "w0416",
+    "nl": "ruimteschip",
+    "en": "spaceship, spacecraft, spaceship's"
+  },
+  {
+    "id": "w0417",
+    "nl": "buitenaards",
+    "en": "extraterrestrial"
+  },
+  {
+    "id": "w0418",
+    "nl": "satelliet",
+    "en": "satellite"
+  },
+  {
+    "id": "w0419",
+    "nl": "astronaut",
+    "en": "astronaut"
+  },
+  {
+    "id": "w0420",
+    "nl": "raket",
+    "en": "rocket"
+  },
+  {
+    "id": "w0421",
+    "nl": "atmosfeer",
+    "en": "atmosphere"
+  },
+  {
+    "id": "w0422",
+    "nl": "asteroïde",
+    "en": "asteroid, asteroid's"
+  },
+  {
+    "id": "w0423",
+    "nl": "mars",
+    "en": "Mars"
+  },
+  {
+    "id": "w0424",
+    "nl": "telescoop",
+    "en": "telescope"
+  },
+  {
+    "id": "w0425",
+    "nl": "superheld",
+    "en": "superhero, superhero's"
+  },
+  {
+    "id": "w0426",
+    "nl": "zonnestelsel",
+    "en": "Solar System"
+  },
+  {
+    "id": "w0427",
+    "nl": "universum",
+    "en": "universe"
+  },
+  {
+    "id": "w0428",
+    "nl": "melkweg",
+    "en": "Milky Way"
+  },
+  {
+    "id": "w0429",
+    "nl": "sterrenstelsel",
+    "en": "galaxy"
+  },
+  {
+    "id": "w0430",
+    "nl": "sterrenkunde",
+    "en": "astronomy"
+  },
+  {
+    "id": "w0431",
+    "nl": "planeet",
+    "en": "planet"
+  },
+  {
+    "id": "w0432",
+    "nl": "aarde",
+    "en": "earth"
+  },
+  {
+    "id": "w0433",
+    "nl": "ruimte",
+    "en": "space"
+  },
+  {
+    "id": "w0434",
+    "nl": "maan",
+    "en": "moon"
+  },
+  {
+    "id": "w0435",
+    "nl": "draaien",
+    "en": "revolve, orbit, turn"
+  },
+  {
+    "id": "w0436",
+    "nl": "ster",
+    "en": "star, star's, celebrity's"
+  },
+  {
+    "id": "w0437",
+    "nl": "zou",
+    "en": "ve, i'd, wouldn't"
+  },
+  {
+    "id": "w0438",
+    "nl": "zouden",
+    "en": "were to, wouldn't, d"
+  },
+  {
+    "id": "w0439",
+    "nl": "wachtwoord",
+    "en": "password, passwords"
+  },
+  {
+    "id": "w0440",
+    "nl": "typen",
+    "en": "type, typing"
+  },
+  {
+    "id": "w0441",
+    "nl": "bevestiging",
+    "en": "confirmation"
+  },
+  {
+    "id": "w0442",
+    "nl": "zoekmachine",
+    "en": "search engine"
+  },
+  {
+    "id": "w0443",
+    "nl": "bestand",
+    "en": "file"
+  },
+  {
+    "id": "w0444",
+    "nl": "profiel",
+    "en": "profile"
+  },
+  {
+    "id": "w0445",
+    "nl": "omroep",
+    "en": "broadcaster"
+  },
+  {
+    "id": "w0446",
+    "nl": "roman",
+    "en": "novel"
+  },
+  {
+    "id": "w0447",
+    "nl": "aflevering",
+    "en": "episode"
+  },
+  {
+    "id": "w0448",
+    "nl": "contact",
+    "en": "touch, communication, contact"
+  },
+  {
+    "id": "w0449",
+    "nl": "samenvatting",
+    "en": "summary"
+  },
+  {
+    "id": "w0450",
+    "nl": "uitnodiging",
+    "en": "invitation"
+  },
+  {
+    "id": "w0451",
+    "nl": "toegang",
+    "en": "access"
+  },
+  {
+    "id": "w0452",
+    "nl": "journaliste",
+    "en": "journalist"
+  },
+  {
+    "id": "w0453",
+    "nl": "interview",
+    "en": "interview"
+  },
+  {
+    "id": "w0454",
+    "nl": "reclame",
+    "en": "advertisement, advertising"
+  },
+  {
+    "id": "w0455",
+    "nl": "journalist",
+    "en": "journalist"
+  },
+  {
+    "id": "w0456",
+    "nl": "toespraak",
+    "en": "speech"
+  },
+  {
+    "id": "w0457",
+    "nl": "netwerk",
+    "en": "network"
+  },
+  {
+    "id": "w0458",
+    "nl": "pers",
+    "en": "press"
+  },
+  {
+    "id": "w0459",
+    "nl": "uitzending",
+    "en": "broadcast, episode"
+  },
+  {
+    "id": "w0460",
+    "nl": "website",
+    "en": "site, website, website's"
+  },
+  {
+    "id": "w0461",
+    "nl": "verbinding",
+    "en": "connection, connection's"
+  },
+  {
+    "id": "w0462",
+    "nl": "punt",
+    "en": "point, dot"
+  },
+  {
+    "id": "w0463",
+    "nl": "internet",
+    "en": "internet, internet's"
+  },
+  {
+    "id": "w0464",
+    "nl": "media",
+    "en": "media"
+  },
+  {
+    "id": "w0465",
+    "nl": "nieuws",
+    "en": "news, new"
+  },
+  {
+    "id": "w0466",
+    "nl": "tekst",
+    "en": "lyrics, text, song's"
+  },
+  {
+    "id": "w0467",
+    "nl": "artikel",
+    "en": "item, article, item's"
+  },
+  {
+    "id": "w0468",
+    "nl": "tijdschrift",
+    "en": "magazine"
+  },
+  {
+    "id": "w0469",
+    "nl": "binnenstebuiten",
+    "en": "inside out"
+  },
+  {
+    "id": "w0470",
+    "nl": "achterstevoren",
+    "en": "backwards, back to front, facing backwards"
+  },
+  {
+    "id": "w0471",
+    "nl": "binnenkant",
+    "en": "inside, interior"
+  },
+  {
+    "id": "w0472",
+    "nl": "ondersteboven",
+    "en": "upside down, upside"
+  },
+  {
+    "id": "w0473",
+    "nl": "buitenkant",
+    "en": "outside, exterior"
+  },
+  {
+    "id": "w0474",
+    "nl": "overkant",
+    "en": "other side"
+  },
+  {
+    "id": "w0475",
+    "nl": "voorkant",
+    "en": "front"
+  },
+  {
+    "id": "w0476",
+    "nl": "midden",
+    "en": "center, middle, central"
+  },
+  {
+    "id": "w0477",
+    "nl": "onderkant",
+    "en": "bottom, underside, lower part"
+  },
+  {
+    "id": "w0478",
+    "nl": "bovenkant",
+    "en": "top, upper part, upside"
+  },
+  {
+    "id": "w0479",
+    "nl": "achterkant",
+    "en": "back, backside, rear"
+  },
+  {
+    "id": "w0480",
+    "nl": "zijkant",
+    "en": "side, edge"
+  },
+  {
+    "id": "w0481",
+    "nl": "breed",
+    "en": "wide, broad"
+  },
+  {
+    "id": "w0482",
+    "nl": "dun",
+    "en": "thin"
+  },
+  {
+    "id": "w0483",
+    "nl": "rond",
+    "en": "around, round, o"
+  },
+  {
+    "id": "w0484",
+    "nl": "diep",
+    "en": "deep, deeply"
+  },
+  {
+    "id": "w0485",
+    "nl": "plat",
+    "en": "flat"
+  },
+  {
+    "id": "w0486",
+    "nl": "smal",
+    "en": "narrow"
+  },
+  {
+    "id": "w0487",
+    "nl": "vierkant",
+    "en": "square"
+  },
+  {
+    "id": "w0488",
+    "nl": "cirkel",
+    "en": "circle"
+  },
+  {
+    "id": "w0489",
+    "nl": "krom",
+    "en": "curved, bent, warped"
+  },
+  {
+    "id": "w0490",
+    "nl": "gat",
+    "en": "hole"
+  },
+  {
+    "id": "w0491",
+    "nl": "driehoek",
+    "en": "triangle"
+  },
+  {
+    "id": "w0492",
+    "nl": "recht",
+    "en": "right, straight, law's"
+  },
+  {
+    "id": "w0493",
+    "nl": "vorm",
+    "en": "shape, form"
+  },
+  {
+    "id": "w0494",
+    "nl": "maat",
+    "en": "measure, size"
+  },
+  {
+    "id": "w0495",
+    "nl": "hoog",
+    "en": "tall, high"
+  },
+  {
+    "id": "w0496",
+    "nl": "lengte",
+    "en": "height, length"
+  },
+  {
+    "id": "w0497",
+    "nl": "grootte",
+    "en": "size"
+  },
+  {
+    "id": "w0498",
+    "nl": "laag",
+    "en": "low"
+  },
+  {
+    "id": "w0499",
+    "nl": "haat",
+    "en": "hate, hates"
+  },
+  {
+    "id": "w0500",
+    "nl": "geluk",
+    "en": "luck"
+  },
+  {
+    "id": "w0501",
+    "nl": "woede",
+    "en": "anger"
+  },
+  {
+    "id": "w0502",
+    "nl": "hoop",
+    "en": "hope, hopeful"
+  },
+  {
+    "id": "w0503",
+    "nl": "geboorte",
+    "en": "birth"
+  },
+  {
+    "id": "w0504",
+    "nl": "angst",
+    "en": "fright, fear, anxiety"
+  },
+  {
+    "id": "w0505",
+    "nl": "belang",
+    "en": "interest, importance, sake"
+  },
+  {
+    "id": "w0506",
+    "nl": "moeite",
+    "en": "effort"
+  },
+  {
+    "id": "w0507",
+    "nl": "verrassing",
+    "en": "surprise"
+  },
+  {
+    "id": "w0508",
+    "nl": "gewoonte",
+    "en": "habit, custom"
+  },
+  {
+    "id": "w0509",
+    "nl": "gevaar",
+    "en": "danger"
+  },
+  {
+    "id": "w0510",
+    "nl": "voordeel",
+    "en": "benefit, advantage, upside"
+  },
+  {
+    "id": "w0511",
+    "nl": "situatie",
+    "en": "situation, situation's"
+  },
+  {
+    "id": "w0512",
+    "nl": "ervaring",
+    "en": "experience"
+  },
+  {
+    "id": "w0513",
+    "nl": "nadeel",
+    "en": "disadvantage"
+  },
+  {
+    "id": "w0514",
+    "nl": "gebeurtenis",
+    "en": "happening, occasion, event"
+  },
+  {
+    "id": "w0515",
+    "nl": "fout",
+    "en": "fault, wrong, mistake"
+  },
+  {
+    "id": "w0516",
+    "nl": "kans",
+    "en": "chance, possibility, opportunity"
+  },
+  {
+    "id": "w0517",
+    "nl": "verschil",
+    "en": "difference"
+  },
+  {
+    "id": "w0518",
+    "nl": "populair",
+    "en": "popular, hot"
+  },
+  {
+    "id": "w0519",
+    "nl": "historisch",
+    "en": "historic, historical, ancient"
+  },
+  {
+    "id": "w0520",
+    "nl": "definitief",
+    "en": "definitive, final"
+  },
+  {
+    "id": "w0521",
+    "nl": "tolerant",
+    "en": "tolerant"
+  },
+  {
+    "id": "w0522",
+    "nl": "officieel",
+    "en": "official, officially"
+  },
+  {
+    "id": "w0523",
+    "nl": "bekend",
+    "en": "familiar, known, confessed"
+  },
+  {
+    "id": "w0524",
+    "nl": "onafhankelijk",
+    "en": "independent"
+  },
+  {
+    "id": "w0525",
+    "nl": "efficiënt",
+    "en": "efficient, efficiently"
+  },
+  {
+    "id": "w0526",
+    "nl": "verantwoordelijk",
+    "en": "responsible"
+  },
+  {
+    "id": "w0527",
+    "nl": "professioneel",
+    "en": "professional, professionally"
+  },
+  {
+    "id": "w0528",
+    "nl": "toekomstig",
+    "en": "future"
+  },
+  {
+    "id": "w0529",
+    "nl": "serieus",
+    "en": "serious, seriously"
+  },
+  {
+    "id": "w0530",
+    "nl": "dood",
+    "en": "dead, death, kill"
+  },
+  {
+    "id": "w0531",
+    "nl": "uitstekend",
+    "en": "excellent, fine, admirable"
+  },
+  {
+    "id": "w0532",
+    "nl": "recent",
+    "en": "recent"
+  },
+  {
+    "id": "w0533",
+    "nl": "beschikbaar",
+    "en": "available"
+  },
+  {
+    "id": "w0534",
+    "nl": "belgisch",
+    "en": "belgian"
+  },
+  {
+    "id": "w0535",
+    "nl": "fantastisch",
+    "en": "excellent, fabulous, fantastic"
+  },
+  {
+    "id": "w0536",
+    "nl": "mogelijk",
+    "en": "possible, possibly, maybe"
+  },
+  {
+    "id": "w0537",
+    "nl": "algemeen",
+    "en": "general"
+  },
+  {
+    "id": "w0538",
+    "nl": "onmogelijk",
+    "en": "impossible"
+  },
+  {
+    "id": "w0539",
+    "nl": "beroemd",
+    "en": "famous"
+  },
+  {
+    "id": "w0540",
+    "nl": "tentoonstelling",
+    "en": "exposition, display, exhibit"
+  },
+  {
+    "id": "w0541",
+    "nl": "schaduw",
+    "en": "shadow, shade, shadow's"
+  },
+  {
+    "id": "w0542",
+    "nl": "portret",
+    "en": "portrait"
+  },
+  {
+    "id": "w0543",
+    "nl": "beeld",
+    "en": "statue, image, sculpture"
+  },
+  {
+    "id": "w0544",
+    "nl": "beeldhouwer",
+    "en": "sculptor"
+  },
+  {
+    "id": "w0545",
+    "nl": "collectie",
+    "en": "collection"
+  },
+  {
+    "id": "w0546",
+    "nl": "verf",
+    "en": "paint, paint's"
+  },
+  {
+    "id": "w0547",
+    "nl": "penseel",
+    "en": "paintbrush"
+  },
+  {
+    "id": "w0548",
+    "nl": "schilderij",
+    "en": "painting, painter's"
+  },
+  {
+    "id": "w0549",
+    "nl": "schilder",
+    "en": "painter, painting, painter's"
+  },
+  {
+    "id": "w0550",
+    "nl": "doek",
+    "en": "canvas"
+  },
+  {
+    "id": "w0551",
+    "nl": "verven",
+    "en": "painting, dyed, dye"
+  },
+  {
+    "id": "w0552",
+    "nl": "kunst",
+    "en": "art"
+  },
+  {
+    "id": "w0553",
+    "nl": "schets",
+    "en": "drawing, sketch"
+  },
+  {
+    "id": "w0554",
+    "nl": "tekenen",
+    "en": "sign, draw, drawing"
+  },
+  {
+    "id": "w0555",
+    "nl": "lijn",
+    "en": "line"
+  },
+  {
+    "id": "w0556",
+    "nl": "liniaal",
+    "en": "ruler"
+  },
+  {
+    "id": "w0557",
+    "nl": "tekening",
+    "en": "drawing, illustration"
+  },
+  {
+    "id": "w0558",
+    "nl": "werd",
+    "en": "got, became, was"
+  },
+  {
+    "id": "w0559",
+    "nl": "werden",
+    "en": "were, became, woke"
+  },
+  {
+    "id": "w0560",
+    "nl": "herkend",
+    "en": "recognized"
+  },
+  {
+    "id": "w0561",
+    "nl": "onderdeel",
+    "en": "part, component, item's"
+  },
+  {
+    "id": "w0562",
+    "nl": "in elkaar zetten",
+    "en": "put together, assemble"
+  },
+  {
+    "id": "w0563",
+    "nl": "vervangen",
+    "en": "replace, change, replacing"
+  },
+  {
+    "id": "w0564",
+    "nl": "repareren",
+    "en": "repairing, repair, fix"
+  },
+  {
+    "id": "w0565",
+    "nl": "schroef",
+    "en": "screw"
+  },
+  {
+    "id": "w0566",
+    "nl": "handleiding",
+    "en": "manual"
+  },
+  {
+    "id": "w0567",
+    "nl": "ketting",
+    "en": "chain, necklace"
+  },
+  {
+    "id": "w0568",
+    "nl": "brandstof",
+    "en": "fuel"
+  },
+  {
+    "id": "w0569",
+    "nl": "uitvinden",
+    "en": "invent"
+  },
+  {
+    "id": "w0570",
+    "nl": "wiel",
+    "en": "wheel"
+  },
+  {
+    "id": "w0571",
+    "nl": "motor",
+    "en": "car's, motorcycle, motor"
+  },
+  {
+    "id": "w0572",
+    "nl": "wasmachine",
+    "en": "washing machine"
+  },
+  {
+    "id": "w0573",
+    "nl": "computer",
+    "en": "computer, computer's"
+  },
+  {
+    "id": "w0574",
+    "nl": "luidspreker",
+    "en": "speaker, speaker's"
+  },
+  {
+    "id": "w0575",
+    "nl": "beeldscherm",
+    "en": "screen"
+  },
+  {
+    "id": "w0576",
+    "nl": "kabel",
+    "en": "cable"
+  },
+  {
+    "id": "w0577",
+    "nl": "laptop",
+    "en": "laptop"
+  },
+  {
+    "id": "w0578",
+    "nl": "toetsenbord",
+    "en": "keyboard"
+  },
+  {
+    "id": "w0579",
+    "nl": "stopcontact",
+    "en": "socket, outlet"
+  },
+  {
+    "id": "w0580",
+    "nl": "stekker",
+    "en": "plug, jack"
+  },
+  {
+    "id": "w0581",
+    "nl": "drukken",
+    "en": "press, pressing"
+  },
+  {
+    "id": "w0582",
+    "nl": "rekenmachine",
+    "en": "calculator"
+  },
+  {
+    "id": "w0583",
+    "nl": "mobiele telefoon",
+    "en": "cellphone"
+  },
+  {
+    "id": "w0584",
+    "nl": "knop",
+    "en": "button, button's"
+  },
+  {
+    "id": "w0585",
+    "nl": "batterij",
+    "en": "battery"
+  },
+  {
+    "id": "w0586",
+    "nl": "gereedschap",
+    "en": "equipment, tools"
+  },
+  {
+    "id": "w0587",
+    "nl": "apparaat",
+    "en": "device"
+  },
+  {
+    "id": "w0588",
+    "nl": "machine",
+    "en": "machine, engine's"
+  },
+  {
+    "id": "w0589",
+    "nl": "televisie",
+    "en": "television, tv"
+  },
+  {
+    "id": "w0590",
+    "nl": "radio",
+    "en": "radio, radio's"
+  },
+  {
+    "id": "w0591",
+    "nl": "bleef",
+    "en": "kept, stayed, continued"
+  },
+  {
+    "id": "w0592",
+    "nl": "bleven",
+    "en": "kept, stayed, remained"
+  },
+  {
+    "id": "w0593",
+    "nl": "keek",
+    "en": "were looking, looked, watched"
+  },
+  {
+    "id": "w0594",
+    "nl": "keken",
+    "en": "watched, looked"
+  },
+  {
+    "id": "w0595",
+    "nl": "houden",
+    "en": "like, hold, make"
+  },
+  {
+    "id": "w0596",
+    "nl": "kreeg",
+    "en": "got, awarded"
+  },
+  {
+    "id": "w0597",
+    "nl": "kregen",
+    "en": "got, received, gained"
+  },
+  {
+    "id": "w0598",
+    "nl": "gaven",
+    "en": "gave"
+  },
+  {
+    "id": "w0599",
+    "nl": "gaf",
+    "en": "gave, handed, threw"
+  },
+  {
+    "id": "w0600",
+    "nl": "schreef",
+    "en": "wrote"
+  },
+  {
+    "id": "w0601",
+    "nl": "kwamen",
+    "en": "came, faced"
+  },
+  {
+    "id": "w0602",
+    "nl": "kwam",
+    "en": "faced, joined, came"
+  },
+  {
+    "id": "w0603",
+    "nl": "schreven",
+    "en": "wrote"
+  },
+  {
+    "id": "w0604",
+    "nl": "zagen",
+    "en": "watched, saw"
+  },
+  {
+    "id": "w0605",
+    "nl": "zag",
+    "en": "saw, watched"
+  },
+  {
+    "id": "w0606",
+    "nl": "zei",
+    "en": "said, told, (did) say"
+  },
+  {
+    "id": "w0607",
+    "nl": "zeiden",
+    "en": "said, told"
+  },
+  {
+    "id": "w0608",
+    "nl": "aten",
+    "en": "ate"
+  },
+  {
+    "id": "w0609",
+    "nl": "spraken",
+    "en": "spoke, were speaking"
+  },
+  {
+    "id": "w0610",
+    "nl": "at",
+    "en": "ate"
+  },
+  {
+    "id": "w0611",
+    "nl": "sprak",
+    "en": "spoke, talked"
+  },
+  {
+    "id": "w0612",
+    "nl": "dialect",
+    "en": "dialect"
+  },
+  {
+    "id": "w0613",
+    "nl": "beschrijven",
+    "en": "describe, describing"
+  },
+  {
+    "id": "w0614",
+    "nl": "hoofdstuk",
+    "en": "chapter"
+  },
+  {
+    "id": "w0615",
+    "nl": "pagina",
+    "en": "page"
+  },
+  {
+    "id": "w0616",
+    "nl": "tweetalig",
+    "en": "bilingual"
+  },
+  {
+    "id": "w0617",
+    "nl": "uitspreken",
+    "en": "pronounce, pronouncing"
+  },
+  {
+    "id": "w0618",
+    "nl": "betekenen",
+    "en": "mean"
+  },
+  {
+    "id": "w0619",
+    "nl": "bedoelen",
+    "en": "mean"
+  },
+  {
+    "id": "w0620",
+    "nl": "verstaan",
+    "en": "understand, hear"
+  },
+  {
+    "id": "w0621",
+    "nl": "spellen",
+    "en": "spell, games"
+  },
+  {
+    "id": "w0622",
+    "nl": "vertalen",
+    "en": "translate"
+  },
+  {
+    "id": "w0623",
+    "nl": "alinea",
+    "en": "paragraph"
+  },
+  {
+    "id": "w0624",
+    "nl": "betekenis",
+    "en": "meaning"
+  },
+  {
+    "id": "w0625",
+    "nl": "woordenboek",
+    "en": "dictionary"
+  },
+  {
+    "id": "w0626",
+    "nl": "vertaling",
+    "en": "translation"
+  },
+  {
+    "id": "w0627",
+    "nl": "letter",
+    "en": "letter"
+  },
+  {
+    "id": "w0628",
+    "nl": "hebreeuws",
+    "en": "Hebrew"
+  },
+  {
+    "id": "w0629",
+    "nl": "pools",
+    "en": "Polish, poland's"
+  },
+  {
+    "id": "w0630",
+    "nl": "japans",
+    "en": "Japanese"
+  },
+  {
+    "id": "w0631",
+    "nl": "arabisch",
+    "en": "Arabic"
+  },
+  {
+    "id": "w0632",
+    "nl": "fries",
+    "en": "Frisian"
+  },
+  {
+    "id": "w0633",
+    "nl": "italiaans",
+    "en": "italian"
+  },
+  {
+    "id": "w0634",
+    "nl": "zweeds",
+    "en": "Swedish"
+  },
+  {
+    "id": "w0635",
+    "nl": "duits",
+    "en": "German"
+  },
+  {
+    "id": "w0636",
+    "nl": "russisch",
+    "en": "Russian"
+  },
+  {
+    "id": "w0637",
+    "nl": "portugees",
+    "en": "portuguese"
+  },
+  {
+    "id": "w0638",
+    "nl": "spaans",
+    "en": "Spanish"
+  },
+  {
+    "id": "w0639",
+    "nl": "frans",
+    "en": "French, france's"
+  },
+  {
+    "id": "w0640",
+    "nl": "chinees",
+    "en": "Chinese"
+  },
+  {
+    "id": "w0641",
+    "nl": "taal",
+    "en": "language"
+  },
+  {
+    "id": "w0642",
+    "nl": "op komst",
+    "en": "coming"
+  },
+  {
+    "id": "w0643",
+    "nl": "weervrouw",
+    "en": "weather forecaster (fem.), forecaster's"
+  },
+  {
+    "id": "w0644",
+    "nl": "weerbericht",
+    "en": "weather report"
+  },
+  {
+    "id": "w0645",
+    "nl": "weerman",
+    "en": "weatherman, forecaster's"
+  },
+  {
+    "id": "w0646",
+    "nl": "weersvoorspelling",
+    "en": "weather forecast"
+  },
+  {
+    "id": "w0647",
+    "nl": "voorspellen",
+    "en": "predict"
+  },
+  {
+    "id": "w0648",
+    "nl": "donder",
+    "en": "thunder"
+  },
+  {
+    "id": "w0649",
+    "nl": "onweer",
+    "en": "a thunderstorm, thunderstorm"
+  },
+  {
+    "id": "w0650",
+    "nl": "overstroming",
+    "en": "flood"
+  },
+  {
+    "id": "w0651",
+    "nl": "bliksem",
+    "en": "lightning"
+  },
+  {
+    "id": "w0652",
+    "nl": "orkaan",
+    "en": "hurricane"
+  },
+  {
+    "id": "w0653",
+    "nl": "hagelen",
+    "en": "hailing"
+  },
+  {
+    "id": "w0654",
+    "nl": "waaien",
+    "en": "blowing, blow"
+  },
+  {
+    "id": "w0655",
+    "nl": "sneeuwen",
+    "en": "snow"
+  },
+  {
+    "id": "w0656",
+    "nl": "thermometer",
+    "en": "thermometer"
+  },
+  {
+    "id": "w0657",
+    "nl": "vriezen",
+    "en": "freeze, freezing"
+  },
+  {
+    "id": "w0658",
+    "nl": "paraplu",
+    "en": "umbrella"
+  },
+  {
+    "id": "w0659",
+    "nl": "graden",
+    "en": "degrees"
+  },
+  {
+    "id": "w0660",
+    "nl": "vochtig",
+    "en": "humid"
+  },
+  {
+    "id": "w0661",
+    "nl": "heet",
+    "en": "hot, am called, is called"
+  },
+  {
+    "id": "w0662",
+    "nl": "temperatuur",
+    "en": "temperature"
+  },
+  {
+    "id": "w0663",
+    "nl": "zonnig",
+    "en": "sunny"
+  },
+  {
+    "id": "w0664",
+    "nl": "bewolkt",
+    "en": "cloudy"
+  },
+  {
+    "id": "w0665",
+    "nl": "mist",
+    "en": "misses, mist, fog"
+  },
+  {
+    "id": "w0666",
+    "nl": "hagel",
+    "en": "hail"
+  },
+  {
+    "id": "w0667",
+    "nl": "sneeuw",
+    "en": "snow"
+  },
+  {
+    "id": "w0668",
+    "nl": "sneeuwman",
+    "en": "snowman"
+  },
+  {
+    "id": "w0669",
+    "nl": "regenboog",
+    "en": "rainbow"
+  },
+  {
+    "id": "w0670",
+    "nl": "wolk",
+    "en": "cloud"
+  },
+  {
+    "id": "w0671",
+    "nl": "regen",
+    "en": "rain"
+  },
+  {
+    "id": "w0672",
+    "nl": "zon",
+    "en": "sun, sun's"
+  },
+  {
+    "id": "w0673",
+    "nl": "wind",
+    "en": "wind"
+  },
+  {
+    "id": "w0674",
+    "nl": "schijnen",
+    "en": "shine"
+  },
+  {
+    "id": "w0675",
+    "nl": "storm",
+    "en": "storm"
+  },
+  {
+    "id": "w0676",
+    "nl": "degene",
+    "en": "the one, ones"
+  },
+  {
+    "id": "w0677",
+    "nl": "datgene",
+    "en": "that thing"
+  },
+  {
+    "id": "w0678",
+    "nl": "diegene",
+    "en": "the one"
+  },
+  {
+    "id": "w0679",
+    "nl": "van wie",
+    "en": "whose"
+  },
+  {
+    "id": "w0680",
+    "nl": "aardrijkskunde",
+    "en": "geography"
+  },
+  {
+    "id": "w0681",
+    "nl": "geschiedenis",
+    "en": "history"
+  },
+  {
+    "id": "w0682",
+    "nl": "wiskunde",
+    "en": "mathematics"
+  },
+  {
+    "id": "w0683",
+    "nl": "doelstelling",
+    "en": "objective, target, purpose"
+  },
+  {
+    "id": "w0684",
+    "nl": "gedeelte",
+    "en": "section, part, piece"
+  },
+  {
+    "id": "w0685",
+    "nl": "uitleg",
+    "en": "explanation"
+  },
+  {
+    "id": "w0686",
+    "nl": "onderwerp",
+    "en": "subject"
+  },
+  {
+    "id": "w0687",
+    "nl": "lijst",
+    "en": "list, frame"
+  },
+  {
+    "id": "w0688",
+    "nl": "voorbereiding",
+    "en": "preparation, preparing"
+  },
+  {
+    "id": "w0689",
+    "nl": "cijfer",
+    "en": "number, grade, figure"
+  },
+  {
+    "id": "w0690",
+    "nl": "presentatie",
+    "en": "presentation"
+  },
+  {
+    "id": "w0691",
+    "nl": "opvoeding",
+    "en": "upbringing"
+  },
+  {
+    "id": "w0692",
+    "nl": "basisschool",
+    "en": "elementary, elementary school, primary school"
+  },
+  {
+    "id": "w0693",
+    "nl": "middelbare school",
+    "en": "secondary school"
+  },
+  {
+    "id": "w0694",
+    "nl": "opvoeden",
+    "en": "raise, raising"
+  },
+  {
+    "id": "w0695",
+    "nl": "slagen",
+    "en": "succeeding, graduate, pass"
+  },
+  {
+    "id": "w0696",
+    "nl": "examen",
+    "en": "exam"
+  },
+  {
+    "id": "w0697",
+    "nl": "plakband",
+    "en": "scotch tape, tape, sellotape"
+  },
+  {
+    "id": "w0698",
+    "nl": "lijm",
+    "en": "glue"
+  },
+  {
+    "id": "w0699",
+    "nl": "pen",
+    "en": "pen"
+  },
+  {
+    "id": "w0700",
+    "nl": "gum",
+    "en": "eraser"
+  },
+  {
+    "id": "w0701",
+    "nl": "schrift",
+    "en": "notebook, work-book"
+  },
+  {
+    "id": "w0702",
+    "nl": "krijt",
+    "en": "chalk"
+  },
+  {
+    "id": "w0703",
+    "nl": "huiswerk",
+    "en": "homework, assignment's"
+  },
+  {
+    "id": "w0704",
+    "nl": "voorbeeld",
+    "en": "example, instance"
+  },
+  {
+    "id": "w0705",
+    "nl": "oefening",
+    "en": "practice, training, exercise"
+  },
+  {
+    "id": "w0706",
+    "nl": "toets",
+    "en": "test"
+  },
+  {
+    "id": "w0707",
+    "nl": "lesgeven",
+    "en": "to teach, teaching, teach"
+  },
+  {
+    "id": "w0708",
+    "nl": "opdracht",
+    "en": "assignment, order, task"
+  },
+  {
+    "id": "w0709",
+    "nl": "onderwijs",
+    "en": "education"
+  },
+  {
+    "id": "w0710",
+    "nl": "leraar",
+    "en": "teacher, teacher's"
+  },
+  {
+    "id": "w0711",
+    "nl": "klas",
+    "en": "classroom, class, grade"
+  },
+  {
+    "id": "w0712",
+    "nl": "leerling",
+    "en": "pupil, student, learner"
+  },
+  {
+    "id": "w0713",
+    "nl": "school",
+    "en": "school, school's"
+  },
+  {
+    "id": "w0714",
+    "nl": "les",
+    "en": "class, lesson"
+  },
+  {
+    "id": "w0715",
+    "nl": "baksteen",
+    "en": "brick"
+  },
+  {
+    "id": "w0716",
+    "nl": "klei",
+    "en": "clay"
+  },
+  {
+    "id": "w0717",
+    "nl": "beton",
+    "en": "concrete"
+  },
+  {
+    "id": "w0718",
+    "nl": "staal",
+    "en": "steel"
+  },
+  {
+    "id": "w0719",
+    "nl": "karton",
+    "en": "cardboard, cartboard"
+  },
+  {
+    "id": "w0720",
+    "nl": "katoen",
+    "en": "cotton"
+  },
+  {
+    "id": "w0721",
+    "nl": "leer",
+    "en": "learn, study, am learning"
+  },
+  {
+    "id": "w0722",
+    "nl": "zijde",
+    "en": "edge, silk"
+  },
+  {
+    "id": "w0723",
+    "nl": "wol",
+    "en": "wool"
+  },
+  {
+    "id": "w0724",
+    "nl": "materiaal",
+    "en": "material"
+  },
+  {
+    "id": "w0725",
+    "nl": "hout",
+    "en": "wood"
+  },
+  {
+    "id": "w0726",
+    "nl": "metaal",
+    "en": "metal"
+  },
+  {
+    "id": "w0727",
+    "nl": "zilver",
+    "en": "silver"
+  },
+  {
+    "id": "w0728",
+    "nl": "goud",
+    "en": "gold"
+  },
+  {
+    "id": "w0729",
+    "nl": "ijzer",
+    "en": "iron"
+  },
+  {
+    "id": "w0730",
+    "nl": "plastic",
+    "en": "plastic"
+  },
+  {
+    "id": "w0731",
+    "nl": "bestek",
+    "en": "cutlery"
+  },
+  {
+    "id": "w0732",
+    "nl": "mes",
+    "en": "knife"
+  },
+  {
+    "id": "w0733",
+    "nl": "vork",
+    "en": "fork"
+  },
+  {
+    "id": "w0734",
+    "nl": "lepel",
+    "en": "spoon"
+  },
+  {
+    "id": "w0735",
+    "nl": "beker",
+    "en": "cup"
+  },
+  {
+    "id": "w0736",
+    "nl": "snijplank",
+    "en": "cutting board"
+  },
+  {
+    "id": "w0737",
+    "nl": "pan",
+    "en": "pan, pot"
+  },
+  {
+    "id": "w0738",
+    "nl": "aanrecht",
+    "en": "countertop"
+  },
+  {
+    "id": "w0739",
+    "nl": "deksel",
+    "en": "lid"
+  },
+  {
+    "id": "w0740",
+    "nl": "recept",
+    "en": "recipe, prescription"
+  },
+  {
+    "id": "w0741",
+    "nl": "rauw",
+    "en": "raw, uncooked"
+  },
+  {
+    "id": "w0742",
+    "nl": "ingrediënt",
+    "en": "ingredient"
+  },
+  {
+    "id": "w0743",
+    "nl": "gaar",
+    "en": "done, cooked"
+  },
+  {
+    "id": "w0744",
+    "nl": "kookboek",
+    "en": "cookbook"
+  },
+  {
+    "id": "w0745",
+    "nl": "saus",
+    "en": "sauce"
+  },
+  {
+    "id": "w0746",
+    "nl": "toetje",
+    "en": "dessert"
+  },
+  {
+    "id": "w0747",
+    "nl": "kruid",
+    "en": "herb"
+  },
+  {
+    "id": "w0748",
+    "nl": "voorgerecht",
+    "en": "starter, entrée, appetizer"
+  },
+  {
+    "id": "w0749",
+    "nl": "specerij",
+    "en": "spice"
+  },
+  {
+    "id": "w0750",
+    "nl": "hoofdgerecht",
+    "en": "main course"
+  },
+  {
+    "id": "w0751",
+    "nl": "gerecht",
+    "en": "dish"
+  },
+  {
+    "id": "w0752",
+    "nl": "lusten",
+    "en": "like (food), like"
+  },
+  {
+    "id": "w0753",
+    "nl": "snijden",
+    "en": "cutting, chop, cut"
+  },
+  {
+    "id": "w0754",
+    "nl": "bijten",
+    "en": "bite, biting"
+  },
+  {
+    "id": "w0755",
+    "nl": "afwassen",
+    "en": "do the dishes, wash (dishes)"
+  },
+  {
+    "id": "w0756",
+    "nl": "bakken",
+    "en": "baking, bake, fry"
+  },
+  {
+    "id": "w0757",
+    "nl": "roeren",
+    "en": "stir, stirring"
+  },
+  {
+    "id": "w0758",
+    "nl": "koelkast",
+    "en": "fridge, refrigerator, refrigerator's"
+  },
+  {
+    "id": "w0759",
+    "nl": "oven",
+    "en": "oven"
+  },
+  {
+    "id": "w0760",
+    "nl": "vriezer",
+    "en": "freezer, deepfreeze"
+  },
+  {
+    "id": "w0761",
+    "nl": "fornuis",
+    "en": "stove, cooker, stovetop"
+  },
+  {
+    "id": "w0762",
+    "nl": "magnetron",
+    "en": "microwave oven, microwave, microwave's"
+  },
+  {
+    "id": "w0763",
+    "nl": "hap",
+    "en": "bite"
+  },
+  {
+    "id": "w0764",
+    "nl": "liever",
+    "en": "prefer, rather, like (...) more"
+  },
+  {
+    "id": "w0765",
+    "nl": "liefst",
+    "en": "like (...) the most, preferably"
+  },
+  {
+    "id": "w0766",
+    "nl": "minst",
+    "en": "least, least amount of"
+  },
+  {
+    "id": "w0767",
+    "nl": "meest",
+    "en": "most"
+  },
+  {
+    "id": "w0768",
+    "nl": "aller",
+    "en": "all, every, entire"
+  },
+  {
+    "id": "w0769",
+    "nl": "duurst",
+    "en": "most expensive"
+  },
+  {
+    "id": "w0770",
+    "nl": "best",
+    "en": "reasonably, quite, fairly"
+  },
+  {
+    "id": "w0771",
+    "nl": "beter",
+    "en": "better, appropriately"
+  },
+  {
+    "id": "w0772",
+    "nl": "langst",
+    "en": "longest"
+  },
+  {
+    "id": "w0773",
+    "nl": "snelst",
+    "en": "fastest"
+  },
+  {
+    "id": "w0774",
+    "nl": "belangrijkst",
+    "en": "most important"
+  },
+  {
+    "id": "w0775",
+    "nl": "kleinst",
+    "en": "smallest"
+  },
+  {
+    "id": "w0776",
+    "nl": "sterkst",
+    "en": "strongest"
+  },
+  {
+    "id": "w0777",
+    "nl": "grootst",
+    "en": "biggest, largest"
+  },
+  {
+    "id": "w0778",
+    "nl": "vaker",
+    "en": "more often, regularly"
+  },
+  {
+    "id": "w0779",
+    "nl": "jonger",
+    "en": "younger"
+  },
+  {
+    "id": "w0780",
+    "nl": "zwakker",
+    "en": "weaker"
+  },
+  {
+    "id": "w0781",
+    "nl": "sterker",
+    "en": "stronger"
+  },
+  {
+    "id": "w0782",
+    "nl": "kleiner",
+    "en": "smaller, shorter"
+  },
+  {
+    "id": "w0783",
+    "nl": "groter",
+    "en": "bigger, larger, greater"
+  },
+  {
+    "id": "w0784",
+    "nl": "langer",
+    "en": "taller, longer"
+  },
+  {
+    "id": "w0785",
+    "nl": "duurder",
+    "en": "more expensive"
+  },
+  {
+    "id": "w0786",
+    "nl": "sneller",
+    "en": "faster, quicker"
+  },
+  {
+    "id": "w0787",
+    "nl": "belangrijker",
+    "en": "more important"
+  },
+  {
+    "id": "w0788",
+    "nl": "vrije tijd",
+    "en": "spare time"
+  },
+  {
+    "id": "w0789",
+    "nl": "ontspannen",
+    "en": "relax, relaxing, relaxed"
+  },
+  {
+    "id": "w0790",
+    "nl": "spel",
+    "en": "spelling, game, game's"
+  },
+  {
+    "id": "w0791",
+    "nl": "wandeling",
+    "en": "walk, hike"
+  },
+  {
+    "id": "w0792",
+    "nl": "verzamelen",
+    "en": "gather, collecting, collect"
+  },
+  {
+    "id": "w0793",
+    "nl": "sport",
+    "en": "work out, sports, sport"
+  },
+  {
+    "id": "w0794",
+    "nl": "speelgoed",
+    "en": "toys, toy"
+  },
+  {
+    "id": "w0795",
+    "nl": "zwembad",
+    "en": "pool, swimming pool"
+  },
+  {
+    "id": "w0796",
+    "nl": "pop",
+    "en": "cocoon, doll, puppet"
+  },
+  {
+    "id": "w0797",
+    "nl": "kermis",
+    "en": "fair"
+  },
+  {
+    "id": "w0798",
+    "nl": "hobby",
+    "en": "hobby"
+  },
+  {
+    "id": "w0799",
+    "nl": "dierentuin",
+    "en": "zoo"
+  },
+  {
+    "id": "w0800",
+    "nl": "pretpark",
+    "en": "amusement park, theme park"
+  },
+  {
+    "id": "w0801",
+    "nl": "toren",
+    "en": "tower"
+  },
+  {
+    "id": "w0802",
+    "nl": "kasteel",
+    "en": "castle, castle's"
+  },
+  {
+    "id": "w0803",
+    "nl": "paleis",
+    "en": "palace, palace's"
+  },
+  {
+    "id": "w0804",
+    "nl": "museum",
+    "en": "museum, museum's"
+  },
+  {
+    "id": "w0805",
+    "nl": "film",
+    "en": "movie, film, movie's"
+  },
+  {
+    "id": "w0806",
+    "nl": "concert",
+    "en": "concert, concert's"
+  },
+  {
+    "id": "w0807",
+    "nl": "band",
+    "en": "tire, band, band's"
+  },
+  {
+    "id": "w0808",
+    "nl": "bioscoop",
+    "en": "cinema, movies"
+  },
+  {
+    "id": "w0809",
+    "nl": "toneel",
+    "en": "stage"
+  },
+  {
+    "id": "w0810",
+    "nl": "festival",
+    "en": "festival"
+  },
+  {
+    "id": "w0811",
+    "nl": "bedekken",
+    "en": "cover"
+  },
+  {
+    "id": "w0812",
+    "nl": "vallen",
+    "en": "fall"
+  },
+  {
+    "id": "w0813",
+    "nl": "missen",
+    "en": "miss, missing"
+  },
+  {
+    "id": "w0814",
+    "nl": "verliezen",
+    "en": "lose"
+  },
+  {
+    "id": "w0815",
+    "nl": "overmorgen",
+    "en": "the day after tomorrow"
+  },
+  {
+    "id": "w0816",
+    "nl": "winnen",
+    "en": "to win, win, winning"
+  },
+  {
+    "id": "w0817",
+    "nl": "ooit",
+    "en": "ever"
+  },
+  {
+    "id": "w0818",
+    "nl": "zullen",
+    "en": "let's, we'll, will"
+  },
+  {
+    "id": "w0819",
+    "nl": "breken",
+    "en": "break, breaking"
+  },
+  {
+    "id": "w0820",
+    "nl": "verwarming",
+    "en": "heating"
+  },
+  {
+    "id": "w0821",
+    "nl": "begane grond",
+    "en": "ground floor"
+  },
+  {
+    "id": "w0822",
+    "nl": "garage",
+    "en": "garage"
+  },
+  {
+    "id": "w0823",
+    "nl": "kelder",
+    "en": "cellar, basement, basements"
+  },
+  {
+    "id": "w0824",
+    "nl": "zolder",
+    "en": "attic, loft"
+  },
+  {
+    "id": "w0825",
+    "nl": "uitgang",
+    "en": "exit, exits"
+  },
+  {
+    "id": "w0826",
+    "nl": "gang",
+    "en": "hallway, corridor, passage"
+  },
+  {
+    "id": "w0827",
+    "nl": "balkon",
+    "en": "balcony"
+  },
+  {
+    "id": "w0828",
+    "nl": "plafond",
+    "en": "ceiling"
+  },
+  {
+    "id": "w0829",
+    "nl": "ingang",
+    "en": "entry, entrance"
+  },
+  {
+    "id": "w0830",
+    "nl": "dak",
+    "en": "roof"
+  },
+  {
+    "id": "w0831",
+    "nl": "trap",
+    "en": "stairs, kick, stairway"
+  },
+  {
+    "id": "w0832",
+    "nl": "bouwen",
+    "en": "building, build, to build"
+  },
+  {
+    "id": "w0833",
+    "nl": "lift",
+    "en": "hitchhiking, elevator, lift"
+  },
+  {
+    "id": "w0834",
+    "nl": "verdieping",
+    "en": "floor, level"
+  },
+  {
+    "id": "w0835",
+    "nl": "ontvangen",
+    "en": "receive, received, receiving"
+  },
+  {
+    "id": "w0836",
+    "nl": "telefoonnummer",
+    "en": "phone number"
+  },
+  {
+    "id": "w0837",
+    "nl": "ansichtkaart",
+    "en": "postcard"
+  },
+  {
+    "id": "w0838",
+    "nl": "sms",
+    "en": "sms, text message"
+  },
+  {
+    "id": "w0839",
+    "nl": "verzenden",
+    "en": "ship, send"
+  },
+  {
+    "id": "w0840",
+    "nl": "symbool",
+    "en": "symbol"
+  },
+  {
+    "id": "w0841",
+    "nl": "postzegel",
+    "en": "stamps"
+  },
+  {
+    "id": "w0842",
+    "nl": "bedanken",
+    "en": "thank"
+  },
+  {
+    "id": "w0843",
+    "nl": "negeren",
+    "en": "ignoring, ignore, are ignoring"
+  },
+  {
+    "id": "w0844",
+    "nl": "waarschuwen",
+    "en": "warn"
+  },
+  {
+    "id": "w0845",
+    "nl": "liegen",
+    "en": "lying, lie, lied"
+  },
+  {
+    "id": "w0846",
+    "nl": "presenteren",
+    "en": "present, presenting"
+  },
+  {
+    "id": "w0847",
+    "nl": "schreeuwen",
+    "en": "yelled, screaming, yelling"
+  },
+  {
+    "id": "w0848",
+    "nl": "communicatie",
+    "en": "communication, communicate"
+  },
+  {
+    "id": "w0849",
+    "nl": "e-mail",
+    "en": "email"
+  },
+  {
+    "id": "w0850",
+    "nl": "ruzie",
+    "en": "disagreement, argument, fight"
+  },
+  {
+    "id": "w0851",
+    "nl": "gesprek",
+    "en": "schedule, conversation, chat"
+  },
+  {
+    "id": "w0852",
+    "nl": "discussie",
+    "en": "discussion"
+  },
+  {
+    "id": "w0853",
+    "nl": "bericht",
+    "en": "communication, message, post"
+  },
+  {
+    "id": "w0854",
+    "nl": "informatie",
+    "en": "information, data's"
+  },
+  {
+    "id": "w0855",
+    "nl": "post",
+    "en": "mail"
+  },
+  {
+    "id": "w0856",
+    "nl": "verhaal",
+    "en": "tale, story, plots"
+  },
+  {
+    "id": "w0857",
+    "nl": "brief",
+    "en": "letter"
+  },
+  {
+    "id": "w0858",
+    "nl": "sturen",
+    "en": "mailing, send, sending"
+  },
+  {
+    "id": "w0859",
+    "nl": "vertellen",
+    "en": "tell, telling"
+  },
+  {
+    "id": "w0860",
+    "nl": "verkeersinformatie",
+    "en": "traffic report"
+  },
+  {
+    "id": "w0861",
+    "nl": "spits",
+    "en": "rush hour"
+  },
+  {
+    "id": "w0862",
+    "nl": "vertraging",
+    "en": "delays, delay, delay's"
+  },
+  {
+    "id": "w0863",
+    "nl": "snelweg",
+    "en": "highway"
+  },
+  {
+    "id": "w0864",
+    "nl": "file",
+    "en": "traffic's, traffic jam, traffic queue"
+  },
+  {
+    "id": "w0865",
+    "nl": "tankstation",
+    "en": "gas station"
+  },
+  {
+    "id": "w0866",
+    "nl": "voorrang",
+    "en": "right of way, priority"
+  },
+  {
+    "id": "w0867",
+    "nl": "stoplicht",
+    "en": "traffic light, stoplight"
+  },
+  {
+    "id": "w0868",
+    "nl": "verkeersbord",
+    "en": "traffic sign, road sign"
+  },
+  {
+    "id": "w0869",
+    "nl": "oversteken",
+    "en": "cross, crossing"
+  },
+  {
+    "id": "w0870",
+    "nl": "zebrapad",
+    "en": "crosswalk, pedestrian crossing, zebra crossing"
+  },
+  {
+    "id": "w0871",
+    "nl": "kruispunt",
+    "en": "intersection, crossing"
+  },
+  {
+    "id": "w0872",
+    "nl": "stoep",
+    "en": "sidewalk"
+  },
+  {
+    "id": "w0873",
+    "nl": "openbaar vervoer",
+    "en": "public transport"
+  },
+  {
+    "id": "w0874",
+    "nl": "automobilist",
+    "en": "car driver, motorist"
+  },
+  {
+    "id": "w0875",
+    "nl": "voetganger",
+    "en": "pedestrian"
+  },
+  {
+    "id": "w0876",
+    "nl": "fietspad",
+    "en": "bike path"
+  },
+  {
+    "id": "w0877",
+    "nl": "fietser",
+    "en": "cyclist"
+  },
+  {
+    "id": "w0878",
+    "nl": "verkeer",
+    "en": "traffic"
+  },
+  {
+    "id": "w0879",
+    "nl": "vrachtwagen",
+    "en": "truck, truck's"
+  },
+  {
+    "id": "w0880",
+    "nl": "parkeren",
+    "en": "park, parking"
+  },
+  {
+    "id": "w0881",
+    "nl": "rijbewijs",
+    "en": "driver's license, driver's"
+  },
+  {
+    "id": "w0882",
+    "nl": "taxi",
+    "en": "taxi, cab"
+  },
+  {
+    "id": "w0883",
+    "nl": "rijden",
+    "en": "drive, riding, driving"
+  },
+  {
+    "id": "w0884",
+    "nl": "fiets",
+    "en": "am biking, bike, bicycle"
+  },
+  {
+    "id": "w0885",
+    "nl": "bus",
+    "en": "bus, van"
+  },
+  {
+    "id": "w0886",
+    "nl": "metro",
+    "en": "underground, subway, metro"
+  },
+  {
+    "id": "w0887",
+    "nl": "tram",
+    "en": "tram"
+  },
+  {
+    "id": "w0888",
+    "nl": "motorfiets",
+    "en": "motorcycle"
+  },
+  {
+    "id": "w0889",
+    "nl": "elektriciteit",
+    "en": "electricity"
+  },
+  {
+    "id": "w0890",
+    "nl": "stof",
+    "en": "dust"
+  },
+  {
+    "id": "w0891",
+    "nl": "vuur",
+    "en": "fire, fires"
+  },
+  {
+    "id": "w0892",
+    "nl": "rook",
+    "en": "smoke, smelled"
+  },
+  {
+    "id": "w0893",
+    "nl": "gas",
+    "en": "gas, natural gas"
+  },
+  {
+    "id": "w0894",
+    "nl": "milieu",
+    "en": "environment"
+  },
+  {
+    "id": "w0895",
+    "nl": "klimaat",
+    "en": "climate, climate's, weather's"
+  },
+  {
+    "id": "w0896",
+    "nl": "hitte",
+    "en": "heat"
+  },
+  {
+    "id": "w0897",
+    "nl": "ijs",
+    "en": "ice"
+  },
+  {
+    "id": "w0898",
+    "nl": "kou",
+    "en": "cold"
+  },
+  {
+    "id": "w0899",
+    "nl": "lucht",
+    "en": "air"
+  },
+  {
+    "id": "w0900",
+    "nl": "grot",
+    "en": "cave"
+  },
+  {
+    "id": "w0901",
+    "nl": "kloof",
+    "en": "gorge, canyon"
+  },
+  {
+    "id": "w0902",
+    "nl": "steen",
+    "en": "stone"
+  },
+  {
+    "id": "w0903",
+    "nl": "regenwoud",
+    "en": "rainforest"
+  },
+  {
+    "id": "w0904",
+    "nl": "vulkaan",
+    "en": "volcano"
+  },
+  {
+    "id": "w0905",
+    "nl": "gletsjer",
+    "en": "glacier, glacier's"
+  },
+  {
+    "id": "w0906",
+    "nl": "zand",
+    "en": "sand"
+  },
+  {
+    "id": "w0907",
+    "nl": "soort",
+    "en": "kind, type, sort"
+  },
+  {
+    "id": "w0908",
+    "nl": "gewas",
+    "en": "crop"
+  },
+  {
+    "id": "w0909",
+    "nl": "leven",
+    "en": "lifetime, are alive, live"
+  },
+  {
+    "id": "w0910",
+    "nl": "natuur",
+    "en": "nature, wildlife"
+  },
+  {
+    "id": "w0911",
+    "nl": "gras",
+    "en": "grass"
+  },
+  {
+    "id": "w0912",
+    "nl": "groeien",
+    "en": "grow, are growing, growing"
+  },
+  {
+    "id": "w0913",
+    "nl": "bloem",
+    "en": "flower, flour"
+  },
+  {
+    "id": "w0914",
+    "nl": "tulp",
+    "en": "tulip"
+  },
+  {
+    "id": "w0915",
+    "nl": "plant",
+    "en": "plant, plant's"
+  },
+  {
+    "id": "w0916",
+    "nl": "ontmoet",
+    "en": "meets, met, meet"
+  },
+  {
+    "id": "w0917",
+    "nl": "gestolen",
+    "en": "stolen, stole"
+  },
+  {
+    "id": "w0918",
+    "nl": "meegenomen",
+    "en": "taken, brought (along)"
+  },
+  {
+    "id": "w0919",
+    "nl": "opgestaan",
+    "en": "got up, stood up, gotten up"
+  },
+  {
+    "id": "w0920",
+    "nl": "gepakt",
+    "en": "catch, taken, caught"
+  },
+  {
+    "id": "w0921",
+    "nl": "geteld",
+    "en": "counted"
+  },
+  {
+    "id": "w0922",
+    "nl": "veranderd",
+    "en": "switched, transformed, changed"
+  },
+  {
+    "id": "w0923",
+    "nl": "getoond",
+    "en": "shown, displayed"
+  },
+  {
+    "id": "w0924",
+    "nl": "gezongen",
+    "en": "sung, singing"
+  },
+  {
+    "id": "w0925",
+    "nl": "gereisd",
+    "en": "traveled"
+  },
+  {
+    "id": "w0926",
+    "nl": "afgesproken",
+    "en": "agreed, agreed on, decided on"
+  },
+  {
+    "id": "w0927",
+    "nl": "gevolgd",
+    "en": "followed, follow"
+  },
+  {
+    "id": "w0928",
+    "nl": "bezocht",
+    "en": "visited, attended"
+  },
+  {
+    "id": "w0929",
+    "nl": "gesproken",
+    "en": "spoken, speak, talked"
+  },
+  {
+    "id": "w0930",
+    "nl": "verkocht",
+    "en": "sold, was selling"
+  },
+  {
+    "id": "w0931",
+    "nl": "genomen",
+    "en": "taken"
+  },
+  {
+    "id": "w0932",
+    "nl": "betaald",
+    "en": "paid, paid for"
+  },
+  {
+    "id": "w0933",
+    "nl": "gebeurd",
+    "en": "happened"
+  },
+  {
+    "id": "w0934",
+    "nl": "vertrokken",
+    "en": "left, departed, leave"
+  },
+  {
+    "id": "w0935",
+    "nl": "eergisteren",
+    "en": "the day before yesterday, two days ago"
+  },
+  {
+    "id": "w0936",
+    "nl": "geopend",
+    "en": "opened, open"
+  },
+  {
+    "id": "w0937",
+    "nl": "gebleven",
+    "en": "stayed, remained"
+  },
+  {
+    "id": "w0938",
+    "nl": "zakdoek",
+    "en": "tissue, handkerchief"
+  },
+  {
+    "id": "w0939",
+    "nl": "emmer",
+    "en": "bucket"
+  },
+  {
+    "id": "w0940",
+    "nl": "nagellak",
+    "en": "nail polish"
+  },
+  {
+    "id": "w0941",
+    "nl": "lippenstift",
+    "en": "lipstick"
+  },
+  {
+    "id": "w0942",
+    "nl": "scheermes",
+    "en": "razor"
+  },
+  {
+    "id": "w0943",
+    "nl": "spons",
+    "en": "sponge"
+  },
+  {
+    "id": "w0944",
+    "nl": "afdrogen",
+    "en": "dry, dry off, drying"
+  },
+  {
+    "id": "w0945",
+    "nl": "tandpasta",
+    "en": "toothpaste"
+  },
+  {
+    "id": "w0946",
+    "nl": "schaar",
+    "en": "scissors"
+  },
+  {
+    "id": "w0947",
+    "nl": "schoonmaken",
+    "en": "clean, cleaning"
+  },
+  {
+    "id": "w0948",
+    "nl": "poetsen",
+    "en": "scrub, brush"
+  },
+  {
+    "id": "w0949",
+    "nl": "tandenborstel",
+    "en": "toothbrush"
+  },
+  {
+    "id": "w0950",
+    "nl": "zeep",
+    "en": "soap"
+  },
+  {
+    "id": "w0951",
+    "nl": "shampoo",
+    "en": "shampoo"
+  },
+  {
+    "id": "w0952",
+    "nl": "droog",
+    "en": "dry"
+  },
+  {
+    "id": "w0953",
+    "nl": "nat",
+    "en": "wet"
+  },
+  {
+    "id": "w0954",
+    "nl": "kam",
+    "en": "comb"
+  },
+  {
+    "id": "w0955",
+    "nl": "borstel",
+    "en": "brush"
+  },
+  {
+    "id": "w0956",
+    "nl": "toilet",
+    "en": "bathroom, toilet, restroom"
+  },
+  {
+    "id": "w0957",
+    "nl": "handdoek",
+    "en": "towel"
+  },
+  {
+    "id": "w0958",
+    "nl": "kraan",
+    "en": "tap, crane, faucet"
+  },
+  {
+    "id": "w0959",
+    "nl": "douche",
+    "en": "shower"
+  },
+  {
+    "id": "w0960",
+    "nl": "bad",
+    "en": "bathtub, bath, tub"
+  },
+  {
+    "id": "w0961",
+    "nl": "gootsteen",
+    "en": "sink"
+  },
+  {
+    "id": "w0962",
+    "nl": "voorkomen",
+    "en": "avoid, avoiding, appear"
+  },
+  {
+    "id": "w0963",
+    "nl": "bepalen",
+    "en": "determine"
+  },
+  {
+    "id": "w0964",
+    "nl": "verbeteren",
+    "en": "improve, boost, improving"
+  },
+  {
+    "id": "w0965",
+    "nl": "genieten",
+    "en": "enjoy"
+  },
+  {
+    "id": "w0966",
+    "nl": "eruitzien",
+    "en": "look, look like"
+  },
+  {
+    "id": "w0967",
+    "nl": "interesseren",
+    "en": "interest"
+  },
+  {
+    "id": "w0968",
+    "nl": "klagen",
+    "en": "complain, complained"
+  },
+  {
+    "id": "w0969",
+    "nl": "oplossen",
+    "en": "resolve, solving, solve"
+  },
+  {
+    "id": "w0970",
+    "nl": "vullen",
+    "en": "filling, fill, filled"
+  },
+  {
+    "id": "w0971",
+    "nl": "verbergen",
+    "en": "hide, hiding"
+  },
+  {
+    "id": "w0972",
+    "nl": "verplaatsen",
+    "en": "move, moving"
+  },
+  {
+    "id": "w0973",
+    "nl": "eindigen",
+    "en": "finish, finishing"
+  },
+  {
+    "id": "w0974",
+    "nl": "bewaren",
+    "en": "save, keep, store"
+  },
+  {
+    "id": "w0975",
+    "nl": "bieden",
+    "en": "provide, offer, offering"
+  },
+  {
+    "id": "w0976",
+    "nl": "steunen",
+    "en": "support, supports, supporting"
+  },
+  {
+    "id": "w0977",
+    "nl": "verwachten",
+    "en": "expect, expecting"
+  },
+  {
+    "id": "w0978",
+    "nl": "haten",
+    "en": "hate, hating"
+  },
+  {
+    "id": "w0979",
+    "nl": "bestaan",
+    "en": "existence, are, exist"
+  },
+  {
+    "id": "w0980",
+    "nl": "antwoorden",
+    "en": "answer, reply, answers"
+  },
+  {
+    "id": "w0981",
+    "nl": "delen",
+    "en": "parts, sharing, share"
+  },
+  {
+    "id": "w0982",
+    "nl": "veroorzaken",
+    "en": "cause, causing"
+  },
+  {
+    "id": "w0983",
+    "nl": "verdwijnen",
+    "en": "are disappearing, disappearing, vanish"
+  },
+  {
+    "id": "w0984",
+    "nl": "amerikaanse",
+    "en": "American (female), American, u.s."
+  },
+  {
+    "id": "w0985",
+    "nl": "spaanse",
+    "en": "Spaniard (female), Spanish"
+  },
+  {
+    "id": "w0986",
+    "nl": "nederlandse",
+    "en": "Dutch, Dutchwoman"
+  },
+  {
+    "id": "w0987",
+    "nl": "nederlander",
+    "en": "Dutch, Dutchman"
+  },
+  {
+    "id": "w0988",
+    "nl": "belg",
+    "en": "Belgian"
+  },
+  {
+    "id": "w0989",
+    "nl": "spanjaard",
+    "en": "Spaniard, Spanish man"
+  },
+  {
+    "id": "w0990",
+    "nl": "amerikaan",
+    "en": "American"
+  },
+  {
+    "id": "w0991",
+    "nl": "herkennen",
+    "en": "recognize, recognizes"
+  },
+  {
+    "id": "w0992",
+    "nl": "aardig",
+    "en": "kind, nice, friendly"
+  },
+  {
+    "id": "w0993",
+    "nl": "individu",
+    "en": "individual"
+  },
+  {
+    "id": "w0994",
+    "nl": "vriendschap",
+    "en": "friendship"
+  },
+  {
+    "id": "w0995",
+    "nl": "ontmoeten",
+    "en": "meet, meeting"
+  },
+  {
+    "id": "w0996",
+    "nl": "gast",
+    "en": "boy, guest, guy's"
+  },
+  {
+    "id": "w0997",
+    "nl": "volwassene",
+    "en": "adult, adult's"
+  },
+  {
+    "id": "w0998",
+    "nl": "koppel",
+    "en": "couple, duo's"
+  },
+  {
+    "id": "w0999",
+    "nl": "heer",
+    "en": "Mr., gentleman, lord"
+  },
+  {
+    "id": "w1000",
+    "nl": "bejaard",
+    "en": "elderly, aged"
+  },
+  {
+    "id": "w1001",
+    "nl": "dame",
+    "en": "ma'am, lady, lady's"
+  },
+  {
+    "id": "w1002",
+    "nl": "jeugd",
+    "en": "youth"
+  },
+  {
+    "id": "w1003",
+    "nl": "persoon",
+    "en": "individual, person, person's"
+  },
+  {
+    "id": "w1004",
+    "nl": "buur",
+    "en": "neighbor, neighbor's"
+  },
+  {
+    "id": "w1005",
+    "nl": "burger",
+    "en": "citizen, civilian"
+  },
+  {
+    "id": "w1006",
+    "nl": "bevolking",
+    "en": "population"
+  },
+  {
+    "id": "w1007",
+    "nl": "groep",
+    "en": "band's, crowd's, team's"
+  },
+  {
+    "id": "w1008",
+    "nl": "mezelf",
+    "en": "myself"
+  },
+  {
+    "id": "w1009",
+    "nl": "zichzelf",
+    "en": "himself, herself, itself"
+  },
+  {
+    "id": "w1010",
+    "nl": "jezelf",
+    "en": "yourself, yourselves"
+  },
+  {
+    "id": "w1011",
+    "nl": "ergeren",
+    "en": "annoy, irritate, bother"
+  },
+  {
+    "id": "w1012",
+    "nl": "schamen",
+    "en": "ashamed, shame"
+  },
+  {
+    "id": "w1013",
+    "nl": "omkleden",
+    "en": "to change clothes, to dress, to undress"
+  },
+  {
+    "id": "w1014",
+    "nl": "vervelen",
+    "en": "to bore, to annoy, to be boring"
+  },
+  {
+    "id": "w1015",
+    "nl": "verbazen",
+    "en": "amaze, surprise, astonish"
+  },
+  {
+    "id": "w1016",
+    "nl": "veroorloven",
+    "en": "afford"
+  },
+  {
+    "id": "w1017",
+    "nl": "scheren",
+    "en": "shave, shaving"
+  },
+  {
+    "id": "w1018",
+    "nl": "realiseren",
+    "en": "realize"
+  },
+  {
+    "id": "w1019",
+    "nl": "voorstellen",
+    "en": "introduce, imagine, present"
+  },
+  {
+    "id": "w1020",
+    "nl": "aankleden",
+    "en": "get dressed"
+  },
+  {
+    "id": "w1021",
+    "nl": "bevinden",
+    "en": "to be located, to find oneself, to be situated"
+  },
+  {
+    "id": "w1022",
+    "nl": "elkaar",
+    "en": "each other, one another"
+  },
+  {
+    "id": "w1023",
+    "nl": "haasten",
+    "en": "rush, hurrying"
+  },
+  {
+    "id": "w1024",
+    "nl": "gedragen",
+    "en": "worn"
+  },
+  {
+    "id": "w1025",
+    "nl": "zich",
+    "en": "himself, herself, themselves"
+  },
+  {
+    "id": "w1026",
+    "nl": "herinneren",
+    "en": "remember, remembering, remind"
+  },
+  {
+    "id": "w1027",
+    "nl": "wassen",
+    "en": "wash, washing"
+  },
+  {
+    "id": "w1028",
+    "nl": "bewegen",
+    "en": "move, moving, exercising"
+  },
+  {
+    "id": "w1029",
+    "nl": "vroeger",
+    "en": "earlier, used to ..., back then"
+  },
+  {
+    "id": "w1030",
+    "nl": "toen",
+    "en": "then, when, back then"
+  },
+  {
+    "id": "w1031",
+    "nl": "deden",
+    "en": "did"
+  },
+  {
+    "id": "w1032",
+    "nl": "had",
+    "en": "i'd, had, would've"
+  },
+  {
+    "id": "w1033",
+    "nl": "waren",
+    "en": "were, would be, had"
+  },
+  {
+    "id": "w1034",
+    "nl": "was",
+    "en": "i'd, wash, were"
+  },
+  {
+    "id": "w1035",
+    "nl": "hadden",
+    "en": "had, didn't, we'd"
+  },
+  {
+    "id": "w1036",
+    "nl": "deed",
+    "en": "were, was doing, put on"
+  },
+  {
+    "id": "w1037",
+    "nl": "visum",
+    "en": "visa"
+  },
+  {
+    "id": "w1038",
+    "nl": "ambassade",
+    "en": "embassy"
+  },
+  {
+    "id": "w1039",
+    "nl": "paspoort",
+    "en": "passport"
+  },
+  {
+    "id": "w1040",
+    "nl": "bezienswaardigheid",
+    "en": "sight, attraction"
+  },
+  {
+    "id": "w1041",
+    "nl": "aanvragen",
+    "en": "applying, apply for, applications"
+  },
+  {
+    "id": "w1042",
+    "nl": "internationaal",
+    "en": "international, internationally"
+  },
+  {
+    "id": "w1043",
+    "nl": "schepen",
+    "en": "ships"
+  },
+  {
+    "id": "w1044",
+    "nl": "schip",
+    "en": "ship, ship's"
+  },
+  {
+    "id": "w1045",
+    "nl": "veerboot",
+    "en": "ferry"
+  },
+  {
+    "id": "w1046",
+    "nl": "boot",
+    "en": "boat, ship's"
+  },
+  {
+    "id": "w1047",
+    "nl": "varen",
+    "en": "sail"
+  },
+  {
+    "id": "w1048",
+    "nl": "zeilboot",
+    "en": "sailboat"
+  },
+  {
+    "id": "w1049",
+    "nl": "bezoek",
+    "en": "visit, visit's"
+  },
+  {
+    "id": "w1050",
+    "nl": "vakantie",
+    "en": "holiday, holidays, vacation"
+  },
+  {
+    "id": "w1051",
+    "nl": "vliegen",
+    "en": "flying, fly, flies"
+  },
+  {
+    "id": "w1052",
+    "nl": "ver",
+    "en": "far"
+  },
+  {
+    "id": "w1053",
+    "nl": "vliegtuig",
+    "en": "airplane, plane's"
+  },
+  {
+    "id": "w1054",
+    "nl": "kaartje",
+    "en": "ticket"
+  },
+  {
+    "id": "w1055",
+    "nl": "toerist",
+    "en": "tourist"
+  },
+  {
+    "id": "w1056",
+    "nl": "vertrekken",
+    "en": "departures, leave, depart"
+  },
+  {
+    "id": "w1057",
+    "nl": "gids",
+    "en": "guide, tour"
+  },
+  {
+    "id": "w1058",
+    "nl": "bezoeken",
+    "en": "visiting, visits, visit"
+  },
+  {
+    "id": "w1059",
+    "nl": "avontuur",
+    "en": "adventure"
+  },
+  {
+    "id": "w1060",
+    "nl": "rugzak",
+    "en": "backpack"
+  },
+  {
+    "id": "w1061",
+    "nl": "bagage",
+    "en": "luggage"
+  },
+  {
+    "id": "w1062",
+    "nl": "vlucht",
+    "en": "flight, flee, flight's"
+  },
+  {
+    "id": "w1063",
+    "nl": "trein",
+    "en": "train, train's"
+  },
+  {
+    "id": "w1064",
+    "nl": "koffer",
+    "en": "suitcase, bag's"
+  },
+  {
+    "id": "w1065",
+    "nl": "aankomst",
+    "en": "arrival"
+  },
+  {
+    "id": "w1066",
+    "nl": "duitsland",
+    "en": "Germany, germany's"
+  },
+  {
+    "id": "w1067",
+    "nl": "reist",
+    "en": "travels, is traveling, travel"
+  },
+  {
+    "id": "w1068",
+    "nl": "amerika",
+    "en": "America"
+  },
+  {
+    "id": "w1069",
+    "nl": "reizen",
+    "en": "travel"
+  },
+  {
+    "id": "w1070",
+    "nl": "buitenland",
+    "en": "abroad"
+  },
+  {
+    "id": "w1071",
+    "nl": "reis",
+    "en": "am traveling, trip, travel"
+  },
+  {
+    "id": "w1072",
+    "nl": "frankrijk",
+    "en": "France"
+  },
+  {
+    "id": "w1073",
+    "nl": "omaatje",
+    "en": "(little) grandmother, granny, grandma"
+  },
+  {
+    "id": "w1074",
+    "nl": "telefoontje",
+    "en": "call"
+  },
+  {
+    "id": "w1075",
+    "nl": "baby'tje",
+    "en": "(little) baby, baby's"
+  },
+  {
+    "id": "w1076",
+    "nl": "vriendje",
+    "en": "little friend, boyfriend, boyfriend's"
+  },
+  {
+    "id": "w1077",
+    "nl": "dingetje",
+    "en": "(little) thing"
+  },
+  {
+    "id": "w1078",
+    "nl": "biertje",
+    "en": "a beer, beer"
+  },
+  {
+    "id": "w1079",
+    "nl": "glaasje",
+    "en": "(small) glass, glass"
+  },
+  {
+    "id": "w1080",
+    "nl": "autootje",
+    "en": "(little) car"
+  },
+  {
+    "id": "w1081",
+    "nl": "eitje",
+    "en": "(little) egg, egg"
+  },
+  {
+    "id": "w1082",
+    "nl": "jongetje",
+    "en": "(little) boy"
+  },
+  {
+    "id": "w1083",
+    "nl": "kopje",
+    "en": "cup"
+  },
+  {
+    "id": "w1084",
+    "nl": "boompje",
+    "en": "(little) tree"
+  },
+  {
+    "id": "w1085",
+    "nl": "zusje",
+    "en": "(little) sister, sister's"
+  },
+  {
+    "id": "w1086",
+    "nl": "vrouwtje",
+    "en": "(little) woman, female (animal), female"
+  },
+  {
+    "id": "w1087",
+    "nl": "broertje",
+    "en": "(little) brother"
+  },
+  {
+    "id": "w1088",
+    "nl": "raampje",
+    "en": "(little) window"
+  },
+  {
+    "id": "w1089",
+    "nl": "mannetje",
+    "en": "male (animal), (little) man, male"
+  },
+  {
+    "id": "w1090",
+    "nl": "blaadje",
+    "en": "leaf"
+  },
+  {
+    "id": "w1091",
+    "nl": "lampje",
+    "en": "(little) lamp, lightbulb, (little) light"
+  },
+  {
+    "id": "w1092",
+    "nl": "huisje",
+    "en": "(little) house, cottage, house"
+  },
+  {
+    "id": "w1093",
+    "nl": "briefje",
+    "en": "note"
+  },
+  {
+    "id": "w1094",
+    "nl": "doosje",
+    "en": "(little) box"
+  },
+  {
+    "id": "w1095",
+    "nl": "kastje",
+    "en": "(little) cupboard, cabinet"
+  },
+  {
+    "id": "w1096",
+    "nl": "mandje",
+    "en": "(little) basket"
+  },
+  {
+    "id": "w1097",
+    "nl": "knoflook",
+    "en": "garlic"
+  },
+  {
+    "id": "w1098",
+    "nl": "gehakt",
+    "en": "minced meat"
+  },
+  {
+    "id": "w1099",
+    "nl": "spek",
+    "en": "bacon"
+  },
+  {
+    "id": "w1100",
+    "nl": "boon",
+    "en": "bean"
+  },
+  {
+    "id": "w1101",
+    "nl": "biefstuk",
+    "en": "steak"
+  },
+  {
+    "id": "w1102",
+    "nl": "worst",
+    "en": "sausage"
+  },
+  {
+    "id": "w1103",
+    "nl": "wortel",
+    "en": "root, carrot"
+  },
+  {
+    "id": "w1104",
+    "nl": "champignon",
+    "en": "mushroom"
+  },
+  {
+    "id": "w1105",
+    "nl": "aardappel",
+    "en": "potato"
+  },
+  {
+    "id": "w1106",
+    "nl": "ui",
+    "en": "onion"
+  },
+  {
+    "id": "w1107",
+    "nl": "bloemkool",
+    "en": "cauliflower"
+  },
+  {
+    "id": "w1108",
+    "nl": "paprika",
+    "en": "bell pepper, pepper's"
+  },
+  {
+    "id": "w1109",
+    "nl": "kers",
+    "en": "cherry"
+  },
+  {
+    "id": "w1110",
+    "nl": "peer",
+    "en": "pear"
+  },
+  {
+    "id": "w1111",
+    "nl": "bes",
+    "en": "berry"
+  },
+  {
+    "id": "w1112",
+    "nl": "noot",
+    "en": "note, nut"
+  },
+  {
+    "id": "w1113",
+    "nl": "rijp",
+    "en": "ripe"
+  },
+  {
+    "id": "w1114",
+    "nl": "druif",
+    "en": "grape"
+  },
+  {
+    "id": "w1115",
+    "nl": "citroen",
+    "en": "lemon"
+  },
+  {
+    "id": "w1116",
+    "nl": "zuur",
+    "en": "sour"
+  },
+  {
+    "id": "w1117",
+    "nl": "bitter",
+    "en": "bitter"
+  },
+  {
+    "id": "w1118",
+    "nl": "zoet",
+    "en": "sweet"
+  },
+  {
+    "id": "w1119",
+    "nl": "pittig",
+    "en": "spicy"
+  },
+  {
+    "id": "w1120",
+    "nl": "hartig",
+    "en": "savory"
+  },
+  {
+    "id": "w1121",
+    "nl": "slagroom",
+    "en": "whipped cream"
+  },
+  {
+    "id": "w1122",
+    "nl": "snoep",
+    "en": "candy"
+  },
+  {
+    "id": "w1123",
+    "nl": "gebak",
+    "en": "pastry"
+  },
+  {
+    "id": "w1124",
+    "nl": "pannenkoek",
+    "en": "pancake"
+  },
+  {
+    "id": "w1125",
+    "nl": "taart",
+    "en": "cake, pie"
+  },
+  {
+    "id": "w1126",
+    "nl": "koekje",
+    "en": "cookie, biscuit"
+  },
+  {
+    "id": "w1127",
+    "nl": "chocolade",
+    "en": "chocolate"
+  },
+  {
+    "id": "w1128",
+    "nl": "olie",
+    "en": "oil"
+  },
+  {
+    "id": "w1129",
+    "nl": "boter",
+    "en": "butter"
+  },
+  {
+    "id": "w1130",
+    "nl": "pindakaas",
+    "en": "peanut butter"
+  },
+  {
+    "id": "w1131",
+    "nl": "frisdrank",
+    "en": "soda, soft drink, pop"
+  },
+  {
+    "id": "w1132",
+    "nl": "salade",
+    "en": "salad, salad's"
+  },
+  {
+    "id": "w1133",
+    "nl": "geworden",
+    "en": "became, become"
+  },
+  {
+    "id": "w1134",
+    "nl": "gegeven",
+    "en": "gave, provide, handed"
+  },
+  {
+    "id": "w1135",
+    "nl": "gezocht",
+    "en": "searched, searched for"
+  },
+  {
+    "id": "w1136",
+    "nl": "aangekomen",
+    "en": "(did) arrive, arrived, gained"
+  },
+  {
+    "id": "w1137",
+    "nl": "gedacht",
+    "en": "thought, remember, imagined"
+  },
+  {
+    "id": "w1138",
+    "nl": "vorig",
+    "en": "last, previous, year's"
+  },
+  {
+    "id": "w1139",
+    "nl": "gehad",
+    "en": "had, influenced"
+  },
+  {
+    "id": "w1140",
+    "nl": "gekocht",
+    "en": "bought, purchased"
+  },
+  {
+    "id": "w1141",
+    "nl": "gekregen",
+    "en": "awarded, got, gotten"
+  },
+  {
+    "id": "w1142",
+    "nl": "begonnen",
+    "en": "started, began"
+  },
+  {
+    "id": "w1143",
+    "nl": "gedaan",
+    "en": "done, put"
+  },
+  {
+    "id": "w1144",
+    "nl": "geleden",
+    "en": "ago"
+  },
+  {
+    "id": "w1145",
+    "nl": "gelopen",
+    "en": "walked"
+  },
+  {
+    "id": "w1146",
+    "nl": "gedronken",
+    "en": "drink, drank, drunk"
+  },
+  {
+    "id": "w1147",
+    "nl": "gezwommen",
+    "en": "swum"
+  },
+  {
+    "id": "w1148",
+    "nl": "vanochtend",
+    "en": "this morning"
+  },
+  {
+    "id": "w1149",
+    "nl": "gekozen",
+    "en": "elected, chosen, picked"
+  },
+  {
+    "id": "w1150",
+    "nl": "gebracht",
+    "en": "taken, brought"
+  },
+  {
+    "id": "w1151",
+    "nl": "gegaan",
+    "en": "went, go, gone"
+  },
+  {
+    "id": "w1152",
+    "nl": "geweest",
+    "en": "been, it'd"
+  },
+  {
+    "id": "w1153",
+    "nl": "nadat",
+    "en": "after"
+  },
+  {
+    "id": "w1154",
+    "nl": "geslapen",
+    "en": "slept"
+  },
+  {
+    "id": "w1155",
+    "nl": "begrepen",
+    "en": "understood, gotten"
+  },
+  {
+    "id": "w1156",
+    "nl": "gestaan",
+    "en": "stood"
+  },
+  {
+    "id": "w1157",
+    "nl": "gekomen",
+    "en": "come, came"
+  },
+  {
+    "id": "w1158",
+    "nl": "gezien",
+    "en": "seen, considering"
+  },
+  {
+    "id": "w1159",
+    "nl": "gegeten",
+    "en": "eaten"
+  },
+  {
+    "id": "w1160",
+    "nl": "geschreven",
+    "en": "wrote, written, write"
+  },
+  {
+    "id": "w1161",
+    "nl": "gelezen",
+    "en": "read"
+  },
+  {
+    "id": "w1162",
+    "nl": "net",
+    "en": "like, just, as"
+  },
+  {
+    "id": "w1163",
+    "nl": "rolstoel",
+    "en": "wheelchair"
+  },
+  {
+    "id": "w1164",
+    "nl": "pleister",
+    "en": "band-aid, aids, plaster"
+  },
+  {
+    "id": "w1165",
+    "nl": "afspraak",
+    "en": "schedule, appointment, agreement"
+  },
+  {
+    "id": "w1166",
+    "nl": "verpleegkundige",
+    "en": "nurse, nurse's"
+  },
+  {
+    "id": "w1167",
+    "nl": "arts",
+    "en": "surgeon, doctor's, doctor"
+  },
+  {
+    "id": "w1168",
+    "nl": "verband",
+    "en": "a bandage, band's, bandage"
+  },
+  {
+    "id": "w1169",
+    "nl": "pil",
+    "en": "pill"
+  },
+  {
+    "id": "w1170",
+    "nl": "dieet",
+    "en": "diet"
+  },
+  {
+    "id": "w1171",
+    "nl": "toestand",
+    "en": "condition, situation's"
+  },
+  {
+    "id": "w1172",
+    "nl": "zalf",
+    "en": "salve, cream, ointment"
+  },
+  {
+    "id": "w1173",
+    "nl": "geneesmiddel",
+    "en": "drug, medication, drug's"
+  },
+  {
+    "id": "w1174",
+    "nl": "griep",
+    "en": "(the) flu"
+  },
+  {
+    "id": "w1175",
+    "nl": "koorts",
+    "en": "(a) fever"
+  },
+  {
+    "id": "w1176",
+    "nl": "ernstig",
+    "en": "serious, severely, seriously"
+  },
+  {
+    "id": "w1177",
+    "nl": "operatie",
+    "en": "operation, surgery"
+  },
+  {
+    "id": "w1178",
+    "nl": "virus",
+    "en": "virus"
+  },
+  {
+    "id": "w1179",
+    "nl": "allergisch",
+    "en": "allergic, allergy"
+  },
+  {
+    "id": "w1180",
+    "nl": "pijn",
+    "en": "pain, sore, aches"
+  },
+  {
+    "id": "w1181",
+    "nl": "gezondheid",
+    "en": "health"
+  },
+  {
+    "id": "w1182",
+    "nl": "pijn doen",
+    "en": "hurt"
+  },
+  {
+    "id": "w1183",
+    "nl": "ziekte",
+    "en": "disease, illness"
+  },
+  {
+    "id": "w1184",
+    "nl": "wond",
+    "en": "wound"
+  },
+  {
+    "id": "w1185",
+    "nl": "behandeling",
+    "en": "treatment"
+  },
+  {
+    "id": "w1186",
+    "nl": "zorg",
+    "en": "care, concern, healthcare"
+  },
+  {
+    "id": "w1187",
+    "nl": "medicijn",
+    "en": "medicine, drugs, drug's"
+  },
+  {
+    "id": "w1188",
+    "nl": "ziek",
+    "en": "sick, ill"
+  },
+  {
+    "id": "w1189",
+    "nl": "ongeluk",
+    "en": "accident, crash"
+  },
+  {
+    "id": "w1190",
+    "nl": "patiënt",
+    "en": "patient, patient's"
+  },
+  {
+    "id": "w1191",
+    "nl": "gezond",
+    "en": "healthy"
+  },
+  {
+    "id": "w1192",
+    "nl": "waarover",
+    "en": "about what"
+  },
+  {
+    "id": "w1193",
+    "nl": "waarvoor",
+    "en": "for what"
+  },
+  {
+    "id": "w1194",
+    "nl": "waarnaartoe",
+    "en": "where to, where (direction)"
+  },
+  {
+    "id": "w1195",
+    "nl": "hierbij",
+    "en": "with this, hereby, in this case"
+  },
+  {
+    "id": "w1196",
+    "nl": "daarom",
+    "en": "that is why, because of that, therefore"
+  },
+  {
+    "id": "w1197",
+    "nl": "daarna",
+    "en": "after that, afterwards, afterward"
+  },
+  {
+    "id": "w1198",
+    "nl": "eruit",
+    "en": "out, out of it"
+  },
+  {
+    "id": "w1199",
+    "nl": "erheen",
+    "en": "there"
+  },
+  {
+    "id": "w1200",
+    "nl": "ervandaan",
+    "en": "from there, from it, away from it"
+  },
+  {
+    "id": "w1201",
+    "nl": "ertussen",
+    "en": "in between, among/between them"
+  },
+  {
+    "id": "w1202",
+    "nl": "ernaar",
+    "en": "at it, to it"
+  },
+  {
+    "id": "w1203",
+    "nl": "ermee",
+    "en": "with it"
+  },
+  {
+    "id": "w1204",
+    "nl": "erop",
+    "en": "on them, on it, to it"
+  },
+  {
+    "id": "w1205",
+    "nl": "erin",
+    "en": "in it, with it, therein"
+  },
+  {
+    "id": "w1206",
+    "nl": "ernaast",
+    "en": "next to it, beside it"
+  },
+  {
+    "id": "w1207",
+    "nl": "behoorlijk",
+    "en": "quite"
+  },
+  {
+    "id": "w1208",
+    "nl": "dichtbij",
+    "en": "near"
+  },
+  {
+    "id": "w1209",
+    "nl": "helaas",
+    "en": "unfortunately, sadly"
+  },
+  {
+    "id": "w1210",
+    "nl": "onmiddellijk",
+    "en": "immediately"
+  },
+  {
+    "id": "w1211",
+    "nl": "eens",
+    "en": "even, sometime, once"
+  },
+  {
+    "id": "w1212",
+    "nl": "gemakkelijk",
+    "en": "easily, easygoing"
+  },
+  {
+    "id": "w1213",
+    "nl": "bijvoorbeeld",
+    "en": "for instance, for example"
+  },
+  {
+    "id": "w1214",
+    "nl": "precies",
+    "en": "exactly"
+  },
+  {
+    "id": "w1215",
+    "nl": "waarschijnlijk",
+    "en": "likely, probably, ly"
+  },
+  {
+    "id": "w1216",
+    "nl": "toch",
+    "en": "yet, anyway, after all"
+  },
+  {
+    "id": "w1217",
+    "nl": "binnenkort",
+    "en": "soon"
+  },
+  {
+    "id": "w1218",
+    "nl": "eigenlijk",
+    "en": "by the way, even, actually"
+  },
+  {
+    "id": "w1219",
+    "nl": "gewoon",
+    "en": "simply, normal, ordinary"
+  },
+  {
+    "id": "w1220",
+    "nl": "opnieuw",
+    "en": "again"
+  },
+  {
+    "id": "w1221",
+    "nl": "zelfs",
+    "en": "even"
+  },
+  {
+    "id": "w1222",
+    "nl": "even",
+    "en": "even, briefly, quickly"
+  },
+  {
+    "id": "w1223",
+    "nl": "vooral",
+    "en": "mostly, in particular, especially"
+  },
+  {
+    "id": "w1224",
+    "nl": "natuurlijk",
+    "en": "of course, naturally, natural"
+  },
+  {
+    "id": "w1225",
+    "nl": "ongeveer",
+    "en": "approximately"
+  },
+  {
+    "id": "w1226",
+    "nl": "de rest",
+    "en": "the rest, the remainder, the others"
+  },
+  {
+    "id": "w1227",
+    "nl": "gefeliciteerd",
+    "en": "congratulations"
+  },
+  {
+    "id": "w1228",
+    "nl": "veel plezier",
+    "en": "Have fun!"
+  },
+  {
+    "id": "w1229",
+    "nl": "van harte",
+    "en": "sincere, warmly, sincerely"
+  },
+  {
+    "id": "w1230",
+    "nl": "kloppen",
+    "en": "are right, are correct, knocking"
+  },
+  {
+    "id": "w1231",
+    "nl": "hoera",
+    "en": "hurray, yay"
+  },
+  {
+    "id": "w1232",
+    "nl": "hoogachtend",
+    "en": "sincerely, yours sincerely"
+  },
+  {
+    "id": "w1233",
+    "nl": "liefs",
+    "en": "Regards, Yours, Love"
+  },
+  {
+    "id": "w1234",
+    "nl": "beste",
+    "en": "best, dear"
+  },
+  {
+    "id": "w1235",
+    "nl": "groet",
+    "en": "greeting"
+  },
+  {
+    "id": "w1236",
+    "nl": "wensen",
+    "en": "wishes, wish"
+  },
+  {
+    "id": "w1237",
+    "nl": "vriendelijk",
+    "en": "friendly, kind, ly"
+  },
+  {
+    "id": "w1238",
+    "nl": "welkom",
+    "en": "welcome"
+  },
+  {
+    "id": "w1239",
+    "nl": "vaarwel",
+    "en": "so long, farewell"
+  },
+  {
+    "id": "w1240",
+    "nl": "succes",
+    "en": "success, good luck"
+  },
+  {
+    "id": "w1241",
+    "nl": "pas op",
+    "en": "watch out, attention, take care"
+  },
+  {
+    "id": "w1242",
+    "nl": "zin",
+    "en": "purpose, sentence, phrase"
+  },
+  {
+    "id": "w1243",
+    "nl": "prima",
+    "en": "fine, great—it's"
+  },
+  {
+    "id": "w1244",
+    "nl": "graag gedaan",
+    "en": "you're welcome, my pleasure"
+  },
+  {
+    "id": "w1245",
+    "nl": "inderdaad",
+    "en": "indeed, that's right"
+  },
+  {
+    "id": "w1246",
+    "nl": "jammer",
+    "en": "a shame, unfortunate, a pity"
+  },
+  {
+    "id": "w1247",
+    "nl": "geen probleem",
+    "en": "no problem, not a problem, no issue"
+  },
+  {
+    "id": "w1248",
+    "nl": "eet smakelijk",
+    "en": "Bon appetit, Enjoy your meal"
+  },
+  {
+    "id": "w1249",
+    "nl": "fijn",
+    "en": "pleasant, fine, nice"
+  },
+  {
+    "id": "w1250",
+    "nl": "einde",
+    "en": "end, ending"
+  },
+  {
+    "id": "w1251",
+    "nl": "kant",
+    "en": "edge, side, kim's"
+  },
+  {
+    "id": "w1252",
+    "nl": "beneden",
+    "en": "downstairs, bottom, down"
+  },
+  {
+    "id": "w1253",
+    "nl": "stap",
+    "en": "step"
+  },
+  {
+    "id": "w1254",
+    "nl": "wijzen",
+    "en": "point"
+  },
+  {
+    "id": "w1255",
+    "nl": "richting",
+    "en": "towards, course, direction"
+  },
+  {
+    "id": "w1256",
+    "nl": "pijl",
+    "en": "arrow"
+  },
+  {
+    "id": "w1257",
+    "nl": "boven",
+    "en": "top, over, above"
+  },
+  {
+    "id": "w1258",
+    "nl": "rechtsaf",
+    "en": "right, to the right"
+  },
+  {
+    "id": "w1259",
+    "nl": "rechtdoor",
+    "en": "straight, straight ahead"
+  },
+  {
+    "id": "w1260",
+    "nl": "opzij",
+    "en": "to the side, aside"
+  },
+  {
+    "id": "w1261",
+    "nl": "linksaf",
+    "en": "left"
+  },
+  {
+    "id": "w1262",
+    "nl": "afslaan",
+    "en": "turn"
+  },
+  {
+    "id": "w1263",
+    "nl": "rechter",
+    "en": "judge, judge's"
+  },
+  {
+    "id": "w1264",
+    "nl": "linker",
+    "en": "left"
+  },
+  {
+    "id": "w1265",
+    "nl": "rechts",
+    "en": "right, on the right"
+  },
+  {
+    "id": "w1266",
+    "nl": "omhoog",
+    "en": "upwards, up, go up"
+  },
+  {
+    "id": "w1267",
+    "nl": "links",
+    "en": "left"
+  },
+  {
+    "id": "w1268",
+    "nl": "achteruit",
+    "en": "backward, backwards, back"
+  },
+  {
+    "id": "w1269",
+    "nl": "omlaag",
+    "en": "down, downward"
+  },
+  {
+    "id": "w1270",
+    "nl": "vooruit",
+    "en": "forward, ahead"
+  },
+  {
+    "id": "w1271",
+    "nl": "ten",
+    "en": "by"
+  },
+  {
+    "id": "w1272",
+    "nl": "noorden",
+    "en": "north"
+  },
+  {
+    "id": "w1273",
+    "nl": "westen",
+    "en": "west"
+  },
+  {
+    "id": "w1274",
+    "nl": "oosten",
+    "en": "east"
+  },
+  {
+    "id": "w1275",
+    "nl": "engeland",
+    "en": "England, england's"
+  },
+  {
+    "id": "w1276",
+    "nl": "zuiden",
+    "en": "south"
+  },
+  {
+    "id": "w1277",
+    "nl": "wereld",
+    "en": "world"
+  },
+  {
+    "id": "w1278",
+    "nl": "grens",
+    "en": "border, limit"
+  },
+  {
+    "id": "w1279",
+    "nl": "kaart",
+    "en": "menu, map, card"
+  },
+  {
+    "id": "w1280",
+    "nl": "hoofdstad",
+    "en": "city's, capital, capital's"
+  },
+  {
+    "id": "w1281",
+    "nl": "continent",
+    "en": "continent"
+  },
+  {
+    "id": "w1282",
+    "nl": "regio",
+    "en": "area's, region, region's"
+  },
+  {
+    "id": "w1283",
+    "nl": "gebied",
+    "en": "territory, area's, area"
+  },
+  {
+    "id": "w1284",
+    "nl": "vallei",
+    "en": "valley, valley's"
+  },
+  {
+    "id": "w1285",
+    "nl": "kanaal",
+    "en": "channel, canal, channels"
+  },
+  {
+    "id": "w1286",
+    "nl": "brug",
+    "en": "bridge"
+  },
+  {
+    "id": "w1287",
+    "nl": "rots",
+    "en": "rock"
+  },
+  {
+    "id": "w1288",
+    "nl": "heuvel",
+    "en": "hill"
+  },
+  {
+    "id": "w1289",
+    "nl": "kust",
+    "en": "shore, kiss, coast"
+  },
+  {
+    "id": "w1290",
+    "nl": "veld",
+    "en": "field"
+  },
+  {
+    "id": "w1291",
+    "nl": "landschap",
+    "en": "landscape, scenery"
+  },
+  {
+    "id": "w1292",
+    "nl": "woestijn",
+    "en": "desert, desert's"
+  },
+  {
+    "id": "w1293",
+    "nl": "berg",
+    "en": "mountain, pile, mount"
+  },
+  {
+    "id": "w1294",
+    "nl": "oceaan",
+    "en": "ocean"
+  },
+  {
+    "id": "w1295",
+    "nl": "land",
+    "en": "land, country, country's"
+  },
+  {
+    "id": "w1296",
+    "nl": "zee",
+    "en": "sea"
+  },
+  {
+    "id": "w1297",
+    "nl": "eiland",
+    "en": "island"
+  },
+  {
+    "id": "w1298",
+    "nl": "rivier",
+    "en": "river"
+  },
+  {
+    "id": "w1299",
+    "nl": "bos",
+    "en": "woods, forest"
+  },
+  {
+    "id": "w1300",
+    "nl": "diezelfde",
+    "en": "that same, those same"
+  },
+  {
+    "id": "w1301",
+    "nl": "datzelfde",
+    "en": "that same"
+  },
+  {
+    "id": "w1302",
+    "nl": "hetzelfde",
+    "en": "same, the same"
+  },
+  {
+    "id": "w1303",
+    "nl": "dezelfde",
+    "en": "the same, equal"
+  },
+  {
+    "id": "w1304",
+    "nl": "andere",
+    "en": "others, other, different"
+  },
+  {
+    "id": "w1305",
+    "nl": "zo'n",
+    "en": "such a, such an"
+  },
+  {
+    "id": "w1306",
+    "nl": "zulke",
+    "en": "such"
+  },
+  {
+    "id": "w1307",
+    "nl": "zulk",
+    "en": "such, like that"
+  },
+  {
+    "id": "w1308",
+    "nl": "zoiets",
+    "en": "such a thing"
+  },
+  {
+    "id": "w1309",
+    "nl": "dit",
+    "en": "this, these"
+  },
+  {
+    "id": "w1310",
+    "nl": "deze",
+    "en": "this one, this, these"
+  },
+  {
+    "id": "w1311",
+    "nl": "die",
+    "en": "that, those, ones"
+  },
+  {
+    "id": "w1312",
+    "nl": "beide",
+    "en": "both"
+  },
+  {
+    "id": "w1313",
+    "nl": "roken",
+    "en": "smoking, smoke, smoked"
+  },
+  {
+    "id": "w1314",
+    "nl": "dansen",
+    "en": "are dancing, dances, dance"
+  },
+  {
+    "id": "w1315",
+    "nl": "zingen",
+    "en": "sing, singing"
+  },
+  {
+    "id": "w1316",
+    "nl": "wees",
+    "en": "be, orphan"
+  },
+  {
+    "id": "w1317",
+    "nl": "wacht",
+    "en": "am waiting, waits, wait"
+  },
+  {
+    "id": "w1318",
+    "nl": "opruimen",
+    "en": "tidy, cleaning, clearing"
+  },
+  {
+    "id": "w1319",
+    "nl": "varkensvlees",
+    "en": "pork"
+  },
+  {
+    "id": "w1320",
+    "nl": "wc-papier",
+    "en": "toilet paper"
+  },
+  {
+    "id": "w1321",
+    "nl": "hoofdkantoor",
+    "en": "headquarters, main office"
+  },
+  {
+    "id": "w1322",
+    "nl": "winkelcentrum",
+    "en": "shopping mall, shopping center, mall"
+  },
+  {
+    "id": "w1323",
+    "nl": "zwembroek",
+    "en": "swimming trunks, trunks"
+  },
+  {
+    "id": "w1324",
+    "nl": "open",
+    "en": "open, checking"
+  },
+  {
+    "id": "w1325",
+    "nl": "speciaal",
+    "en": "special, specially, especially"
+  },
+  {
+    "id": "w1326",
+    "nl": "geweldig",
+    "en": "amazing, excellent, wonderful"
+  },
+  {
+    "id": "w1327",
+    "nl": "geheim",
+    "en": "secret"
+  },
+  {
+    "id": "w1328",
+    "nl": "kapot",
+    "en": "broken"
+  },
+  {
+    "id": "w1329",
+    "nl": "stout",
+    "en": "naughty"
+  },
+  {
+    "id": "w1330",
+    "nl": "normaal",
+    "en": "normal, usually, normally"
+  },
+  {
+    "id": "w1331",
+    "nl": "slim",
+    "en": "smart, clever, intelligent"
+  },
+  {
+    "id": "w1332",
+    "nl": "bijzonder",
+    "en": "special, particular"
+  },
+  {
+    "id": "w1333",
+    "nl": "lief",
+    "en": "kind, nice, sweet"
+  },
+  {
+    "id": "w1334",
+    "nl": "ingewikkeld",
+    "en": "wraps, wrap, complicated"
+  },
+  {
+    "id": "w1335",
+    "nl": "eigen",
+    "en": "own, one's"
+  },
+  {
+    "id": "w1336",
+    "nl": "klaar",
+    "en": "done, ready, clear"
+  },
+  {
+    "id": "w1337",
+    "nl": "stil",
+    "en": "quiet, quietly, silent"
+  },
+  {
+    "id": "w1338",
+    "nl": "gek",
+    "en": "silly, crazy, fool"
+  },
+  {
+    "id": "w1339",
+    "nl": "stom",
+    "en": "stupid"
+  },
+  {
+    "id": "w1340",
+    "nl": "volgend",
+    "en": "next, following"
+  },
+  {
+    "id": "w1341",
+    "nl": "voorzichtig",
+    "en": "cautious, careful, carefully"
+  },
+  {
+    "id": "w1342",
+    "nl": "favoriet",
+    "en": "favorite"
+  },
+  {
+    "id": "w1343",
+    "nl": "raar",
+    "en": "weird, strange, weirder"
+  },
+  {
+    "id": "w1344",
+    "nl": "gevaarlijk",
+    "en": "dangerous, dangerously"
+  },
+  {
+    "id": "w1345",
+    "nl": "schattig",
+    "en": "cute, adorable"
+  },
+  {
+    "id": "w1346",
+    "nl": "verkeerd",
+    "en": "wrong, incorrect, incorrectly"
+  },
+  {
+    "id": "w1347",
+    "nl": "saai",
+    "en": "boring"
+  },
+  {
+    "id": "w1348",
+    "nl": "rijk",
+    "en": "empire, wealthy, rich"
+  },
+  {
+    "id": "w1349",
+    "nl": "echt",
+    "en": "real, truly, really"
+  },
+  {
+    "id": "w1350",
+    "nl": "eng",
+    "en": "scary"
+  },
+  {
+    "id": "w1351",
+    "nl": "moe",
+    "en": "tired"
+  },
+  {
+    "id": "w1352",
+    "nl": "verliefd",
+    "en": "in love"
+  },
+  {
+    "id": "w1353",
+    "nl": "koppig",
+    "en": "stubborn"
+  },
+  {
+    "id": "w1354",
+    "nl": "veilig",
+    "en": "secure, safe, safely"
+  },
+  {
+    "id": "w1355",
+    "nl": "bedroefd",
+    "en": "sad"
+  },
+  {
+    "id": "w1356",
+    "nl": "verrast",
+    "en": "surprised"
+  },
+  {
+    "id": "w1357",
+    "nl": "zeker",
+    "en": "surely, definitely, certain"
+  },
+  {
+    "id": "w1358",
+    "nl": "onzeker",
+    "en": "unsure"
+  },
+  {
+    "id": "w1359",
+    "nl": "verlegen",
+    "en": "shy"
+  },
+  {
+    "id": "w1360",
+    "nl": "jaloers",
+    "en": "jealous"
+  },
+  {
+    "id": "w1361",
+    "nl": "vrolijk",
+    "en": "happy, cheerful, merry"
+  },
+  {
+    "id": "w1362",
+    "nl": "humeur",
+    "en": "mood, temper, tempers"
+  },
+  {
+    "id": "w1363",
+    "nl": "gevoel",
+    "en": "feeling"
+  },
+  {
+    "id": "w1364",
+    "nl": "trots",
+    "en": "proud, proudly"
+  },
+  {
+    "id": "w1365",
+    "nl": "verdrietig",
+    "en": "sad"
+  },
+  {
+    "id": "w1366",
+    "nl": "gelukkig",
+    "en": "happy, luckily, fortunately"
+  },
+  {
+    "id": "w1367",
+    "nl": "bezorgd",
+    "en": "concerned, worried, delivered"
+  },
+  {
+    "id": "w1368",
+    "nl": "lachen",
+    "en": "laughing, smiling, smile"
+  },
+  {
+    "id": "w1369",
+    "nl": "huilen",
+    "en": "cry, crying"
+  },
+  {
+    "id": "w1370",
+    "nl": "bang",
+    "en": "afraid, scared"
+  },
+  {
+    "id": "w1371",
+    "nl": "emotie",
+    "en": "emotion"
+  },
+  {
+    "id": "w1372",
+    "nl": "boos",
+    "en": "mad, angry"
+  },
+  {
+    "id": "w1373",
+    "nl": "blij",
+    "en": "happy, glad, pleased"
+  },
+  {
+    "id": "w1374",
+    "nl": "gewond",
+    "en": "wounded, hurt, injured"
+  },
+  {
+    "id": "w1375",
+    "nl": "noodgeval",
+    "en": "emergency"
+  },
+  {
+    "id": "w1376",
+    "nl": "ambulance",
+    "en": "ambulance"
+  },
+  {
+    "id": "w1377",
+    "nl": "ramp",
+    "en": "disaster"
+  },
+  {
+    "id": "w1378",
+    "nl": "slachtoffer",
+    "en": "victim, victim's"
+  },
+  {
+    "id": "w1379",
+    "nl": "ziekenhuis",
+    "en": "hospital, hospital's"
+  },
+  {
+    "id": "w1380",
+    "nl": "schade",
+    "en": "damage"
+  },
+  {
+    "id": "w1381",
+    "nl": "brandblusser",
+    "en": "fire extinguisher, extinguisher"
+  },
+  {
+    "id": "w1382",
+    "nl": "brandweer",
+    "en": "fire department, fire brigade"
+  },
+  {
+    "id": "w1383",
+    "nl": "blussen",
+    "en": "extinguish, put out"
+  },
+  {
+    "id": "w1384",
+    "nl": "brandweerman",
+    "en": "firefighter, fireman"
+  },
+  {
+    "id": "w1385",
+    "nl": "redden",
+    "en": "rescue, saving, save"
+  },
+  {
+    "id": "w1386",
+    "nl": "brand",
+    "en": "fire"
+  },
+  {
+    "id": "w1387",
+    "nl": "arrestatie",
+    "en": "arrest"
+  },
+  {
+    "id": "w1388",
+    "nl": "waarschuwing",
+    "en": "warning"
+  },
+  {
+    "id": "w1389",
+    "nl": "stelen",
+    "en": "steal, stems"
+  },
+  {
+    "id": "w1390",
+    "nl": "dief",
+    "en": "thief, robber's, thief's"
+  },
+  {
+    "id": "w1391",
+    "nl": "plegen",
+    "en": "commit, committing"
+  },
+  {
+    "id": "w1392",
+    "nl": "misdaad",
+    "en": "crime"
+  },
+  {
+    "id": "w1393",
+    "nl": "politie",
+    "en": "police, police's"
+  },
+  {
+    "id": "w1394",
+    "nl": "hulp",
+    "en": "aid, help, aids"
+  },
+  {
+    "id": "w1395",
+    "nl": "beschermen",
+    "en": "protect, protecting"
+  },
+  {
+    "id": "w1396",
+    "nl": "bellen",
+    "en": "calling, bubble, call"
+  },
+  {
+    "id": "w1397",
+    "nl": "taak",
+    "en": "duty, job, task"
+  },
+  {
+    "id": "w1398",
+    "nl": "politieagent",
+    "en": "policewoman, policeman, police officer"
+  },
+  {
+    "id": "w1399",
+    "nl": "blijken",
+    "en": "appear"
+  },
+  {
+    "id": "w1400",
+    "nl": "hoeven",
+    "en": "have, need"
+  },
+  {
+    "id": "w1401",
+    "nl": "durven",
+    "en": "dare"
+  },
+  {
+    "id": "w1402",
+    "nl": "bevelen",
+    "en": "order, command"
+  },
+  {
+    "id": "w1403",
+    "nl": "besluiten",
+    "en": "decide, decisions, deciding"
+  },
+  {
+    "id": "w1404",
+    "nl": "beloven",
+    "en": "promise"
+  },
+  {
+    "id": "w1405",
+    "nl": "weigeren",
+    "en": "refuse, refusing"
+  },
+  {
+    "id": "w1406",
+    "nl": "dwingen",
+    "en": "force"
+  },
+  {
+    "id": "w1407",
+    "nl": "proberen",
+    "en": "try, trying, attempting"
+  },
+  {
+    "id": "w1408",
+    "nl": "terugkeren",
+    "en": "return, returned, returning"
+  },
+  {
+    "id": "w1409",
+    "nl": "ophalen",
+    "en": "recover, pick up, retrieve"
+  },
+  {
+    "id": "w1410",
+    "nl": "samenwerken",
+    "en": "cooperate, work together, cooperating"
+  },
+  {
+    "id": "w1411",
+    "nl": "toevoegen",
+    "en": "include, add, adding"
+  },
+  {
+    "id": "w1412",
+    "nl": "aanraken",
+    "en": "touch, touching"
+  },
+  {
+    "id": "w1413",
+    "nl": "uitleggen",
+    "en": "explain, explaining"
+  },
+  {
+    "id": "w1414",
+    "nl": "loslaten",
+    "en": "let go, let go of"
+  },
+  {
+    "id": "w1415",
+    "nl": "meedoen",
+    "en": "participating, joining, join"
+  },
+  {
+    "id": "w1416",
+    "nl": "nadenken",
+    "en": "think, thinking"
+  },
+  {
+    "id": "w1417",
+    "nl": "omvallen",
+    "en": "fall over"
+  },
+  {
+    "id": "w1418",
+    "nl": "doorgaan",
+    "en": "go on, continue, couldn't"
+  },
+  {
+    "id": "w1419",
+    "nl": "vasthouden",
+    "en": "hold, hold on to, holding"
+  },
+  {
+    "id": "w1420",
+    "nl": "tegenkomen",
+    "en": "encountering"
+  },
+  {
+    "id": "w1421",
+    "nl": "meenemen",
+    "en": "take, take with you, take with them"
+  },
+  {
+    "id": "w1422",
+    "nl": "ophouden",
+    "en": "stop"
+  },
+  {
+    "id": "w1423",
+    "nl": "afspreken",
+    "en": "agree on, agree, arrange"
+  },
+  {
+    "id": "w1424",
+    "nl": "voorlezen",
+    "en": "read, read to"
+  },
+  {
+    "id": "w1425",
+    "nl": "aankomen",
+    "en": "arrive, arriving"
+  },
+  {
+    "id": "w1426",
+    "nl": "opstaan",
+    "en": "get up, stand up"
+  },
+  {
+    "id": "w1427",
+    "nl": "weggaan",
+    "en": "go away, leaving, leave"
+  },
+  {
+    "id": "w1428",
+    "nl": "neerzetten",
+    "en": "place, put down"
+  },
+  {
+    "id": "w1429",
+    "nl": "uitgaan",
+    "en": "go out"
+  },
+  {
+    "id": "w1430",
+    "nl": "opschrijven",
+    "en": "write down"
+  },
+  {
+    "id": "w1431",
+    "nl": "invullen",
+    "en": "fill in, enter, fill out"
+  },
+  {
+    "id": "w1432",
+    "nl": "pinpas",
+    "en": "debit card"
+  },
+  {
+    "id": "w1433",
+    "nl": "contant",
+    "en": "cash"
+  },
+  {
+    "id": "w1434",
+    "nl": "portemonnee",
+    "en": "wallet, purse"
+  },
+  {
+    "id": "w1435",
+    "nl": "bon",
+    "en": "receipt, receipt's"
+  },
+  {
+    "id": "w1436",
+    "nl": "creditcard",
+    "en": "credit card"
+  },
+  {
+    "id": "w1437",
+    "nl": "rekening",
+    "en": "account, check, bill"
+  },
+  {
+    "id": "w1438",
+    "nl": "pinnen",
+    "en": "pay with debit card, pay with a debit card, pay with my debit card"
+  },
+  {
+    "id": "w1439",
+    "nl": "paskamer",
+    "en": "fitting room"
+  },
+  {
+    "id": "w1440",
+    "nl": "warenhuis",
+    "en": "warehouse, department store"
+  },
+  {
+    "id": "w1441",
+    "nl": "merk",
+    "en": "brand"
+  },
+  {
+    "id": "w1442",
+    "nl": "kledingzaak",
+    "en": "clothing store"
+  },
+  {
+    "id": "w1443",
+    "nl": "passen",
+    "en": "fit, try on, babysit"
+  },
+  {
+    "id": "w1444",
+    "nl": "afdeling",
+    "en": "department, section"
+  },
+  {
+    "id": "w1445",
+    "nl": "waard",
+    "en": "worth"
+  },
+  {
+    "id": "w1446",
+    "nl": "procent",
+    "en": "percent"
+  },
+  {
+    "id": "w1447",
+    "nl": "kassa",
+    "en": "cash register, checkout counter, checkout"
+  },
+  {
+    "id": "w1448",
+    "nl": "korting",
+    "en": "discount"
+  },
+  {
+    "id": "w1449",
+    "nl": "rij",
+    "en": "line, queue, row"
+  },
+  {
+    "id": "w1450",
+    "nl": "uitverkoop",
+    "en": "sale, sales"
+  },
+  {
+    "id": "w1451",
+    "nl": "ruilen",
+    "en": "return (a purchase), exchange, swap"
+  },
+  {
+    "id": "w1452",
+    "nl": "bestellen",
+    "en": "order, ordering"
+  },
+  {
+    "id": "w1453",
+    "nl": "lenen",
+    "en": "borrowing, borrow, lend"
+  },
+  {
+    "id": "w1454",
+    "nl": "huren",
+    "en": "hiring, renting, rent"
+  },
+  {
+    "id": "w1455",
+    "nl": "betalen",
+    "en": "pay, paying"
+  },
+  {
+    "id": "w1456",
+    "nl": "prijs",
+    "en": "award, prize, price"
+  },
+  {
+    "id": "w1457",
+    "nl": "boodschappen",
+    "en": "groceries, errands"
+  },
+  {
+    "id": "w1458",
+    "nl": "winkelwagen",
+    "en": "shopping cart, cart"
+  },
+  {
+    "id": "w1459",
+    "nl": "slagerij",
+    "en": "butcher shop"
+  },
+  {
+    "id": "w1460",
+    "nl": "bakkerij",
+    "en": "bakery"
+  },
+  {
+    "id": "w1461",
+    "nl": "markt",
+    "en": "market, market's"
+  },
+  {
+    "id": "w1462",
+    "nl": "supermarkt",
+    "en": "supermarket"
+  },
+  {
+    "id": "w1463",
+    "nl": "cent",
+    "en": "pennies, cents, cent"
+  },
+  {
+    "id": "w1464",
+    "nl": "te koop",
+    "en": "for sale"
+  },
+  {
+    "id": "w1465",
+    "nl": "kosten",
+    "en": "fees, cost, costs"
+  },
+  {
+    "id": "w1466",
+    "nl": "winkel",
+    "en": "shop, store's, store"
+  },
+  {
+    "id": "w1467",
+    "nl": "gratis",
+    "en": "free, for free"
+  },
+  {
+    "id": "w1468",
+    "nl": "verkopen",
+    "en": "selling, sell, sales"
+  },
+  {
+    "id": "w1469",
+    "nl": "euro",
+    "en": "euro, euros"
+  },
+  {
+    "id": "w1470",
+    "nl": "nog nooit",
+    "en": "never ... before"
+  },
+  {
+    "id": "w1471",
+    "nl": "geleerd",
+    "en": "learned, taught"
+  },
+  {
+    "id": "w1472",
+    "nl": "gebruikt",
+    "en": "using, used, uses"
+  },
+  {
+    "id": "w1473",
+    "nl": "gewoond",
+    "en": "lived"
+  },
+  {
+    "id": "w1474",
+    "nl": "geprobeerd",
+    "en": "tried, attempted"
+  },
+  {
+    "id": "w1475",
+    "nl": "gelegd",
+    "en": "laid, put, lay"
+  },
+  {
+    "id": "w1476",
+    "nl": "gestopt",
+    "en": "stopped, quit"
+  },
+  {
+    "id": "w1477",
+    "nl": "gezegd",
+    "en": "said, told, (did) say"
+  },
+  {
+    "id": "w1478",
+    "nl": "gefietst",
+    "en": "biked, cycled"
+  },
+  {
+    "id": "w1479",
+    "nl": "gerend",
+    "en": "run"
+  },
+  {
+    "id": "w1480",
+    "nl": "gehoord",
+    "en": "hear, heard, hearing"
+  },
+  {
+    "id": "w1481",
+    "nl": "gevraagd",
+    "en": "asked, ask, requested"
+  },
+  {
+    "id": "w1482",
+    "nl": "gekookt",
+    "en": "cooked, boiled"
+  },
+  {
+    "id": "w1483",
+    "nl": "gewacht",
+    "en": "waited"
+  },
+  {
+    "id": "w1484",
+    "nl": "gezet",
+    "en": "established, put"
+  },
+  {
+    "id": "w1485",
+    "nl": "gemaakt",
+    "en": "made, produced, scoring"
+  },
+  {
+    "id": "w1486",
+    "nl": "geregend",
+    "en": "rained"
+  },
+  {
+    "id": "w1487",
+    "nl": "gewerkt",
+    "en": "worked"
+  },
+  {
+    "id": "w1488",
+    "nl": "geluisterd",
+    "en": "listened"
+  },
+  {
+    "id": "w1489",
+    "nl": "gespeeld",
+    "en": "play, played, starred"
+  },
+  {
+    "id": "w1490",
+    "nl": "gisteren",
+    "en": "yesterday"
+  },
+  {
+    "id": "w1491",
+    "nl": "stamboom",
+    "en": "family tree"
+  },
+  {
+    "id": "w1492",
+    "nl": "ex",
+    "en": "ex, ex-partner, ex-wife"
+  },
+  {
+    "id": "w1493",
+    "nl": "geboren",
+    "en": "born"
+  },
+  {
+    "id": "w1494",
+    "nl": "neef",
+    "en": "cousin's, nephew, cousin"
+  },
+  {
+    "id": "w1495",
+    "nl": "tante",
+    "en": "aunt, aunt's"
+  },
+  {
+    "id": "w1496",
+    "nl": "generatie",
+    "en": "generation"
+  },
+  {
+    "id": "w1497",
+    "nl": "oom",
+    "en": "uncle, uncle's"
+  },
+  {
+    "id": "w1498",
+    "nl": "nicht",
+    "en": "cousin's, niece, cousin"
+  },
+  {
+    "id": "w1499",
+    "nl": "ma",
+    "en": "mom, ma"
+  },
+  {
+    "id": "w1500",
+    "nl": "pa",
+    "en": "dad, dad's"
+  },
+  {
+    "id": "w1501",
+    "nl": "opa",
+    "en": "grandpa, grandfather's, grandfather"
+  },
+  {
+    "id": "w1502",
+    "nl": "grootouders",
+    "en": "grandparents, grandparents'"
+  },
+  {
+    "id": "w1503",
+    "nl": "grootmoeder",
+    "en": "grandma's, grandmother, grandmother's"
+  },
+  {
+    "id": "w1504",
+    "nl": "grootvader",
+    "en": "grandpa's, grandfather, grandfather's"
+  },
+  {
+    "id": "w1505",
+    "nl": "oma",
+    "en": "grandmother, grandma, grandma's"
+  },
+  {
+    "id": "w1506",
+    "nl": "gescheiden",
+    "en": "divorced, separated"
+  },
+  {
+    "id": "w1507",
+    "nl": "getrouwd",
+    "en": "married"
+  },
+  {
+    "id": "w1508",
+    "nl": "bruiloft",
+    "en": "wedding"
+  },
+  {
+    "id": "w1509",
+    "nl": "echtgenoot",
+    "en": "husband, husband's, spouse's"
+  },
+  {
+    "id": "w1510",
+    "nl": "echtgenote",
+    "en": "spouse, wife's, wife"
+  },
+  {
+    "id": "w1511",
+    "nl": "huwelijk",
+    "en": "marriage, marriages"
+  },
+  {
+    "id": "w1512",
+    "nl": "overheen",
+    "en": "across"
+  },
+  {
+    "id": "w1513",
+    "nl": "doorheen",
+    "en": "through"
+  },
+  {
+    "id": "w1514",
+    "nl": "naartoe",
+    "en": "to, approach"
+  },
+  {
+    "id": "w1515",
+    "nl": "tot en met",
+    "en": "to, up to and including"
+  },
+  {
+    "id": "w1516",
+    "nl": "door middel van",
+    "en": "by means of"
+  },
+  {
+    "id": "w1517",
+    "nl": "dicht bij",
+    "en": "near, close to"
+  },
+  {
+    "id": "w1518",
+    "nl": "in tegenstelling tot",
+    "en": "unlike, as opposed to"
+  },
+  {
+    "id": "w1519",
+    "nl": "in plaats van",
+    "en": "instead of, rather than"
+  },
+  {
+    "id": "w1520",
+    "nl": "tegenover",
+    "en": "opposite, facing, across from"
+  },
+  {
+    "id": "w1521",
+    "nl": "voorbij",
+    "en": "past, passed, over"
+  },
+  {
+    "id": "w1522",
+    "nl": "rondom",
+    "en": "around, surrounding"
+  },
+  {
+    "id": "w1523",
+    "nl": "vanaf",
+    "en": "from"
+  },
+  {
+    "id": "w1524",
+    "nl": "langs",
+    "en": "along"
+  },
+  {
+    "id": "w1525",
+    "nl": "ondanks",
+    "en": "in spite of, despite, spite"
+  },
+  {
+    "id": "w1526",
+    "nl": "dankzij",
+    "en": "thanks to"
+  },
+  {
+    "id": "w1527",
+    "nl": "volgens",
+    "en": "according to"
+  },
+  {
+    "id": "w1528",
+    "nl": "sinds",
+    "en": "since, as of, ever since"
+  },
+  {
+    "id": "w1529",
+    "nl": "behalve",
+    "en": "except"
+  },
+  {
+    "id": "w1530",
+    "nl": "aan het",
+    "en": "at the"
+  },
+  {
+    "id": "w1531",
+    "nl": "toekomst",
+    "en": "future"
+  },
+  {
+    "id": "w1532",
+    "nl": "verleden",
+    "en": "past"
+  },
+  {
+    "id": "w1533",
+    "nl": "leeftijd",
+    "en": "age"
+  },
+  {
+    "id": "w1534",
+    "nl": "decennium",
+    "en": "decade"
+  },
+  {
+    "id": "w1535",
+    "nl": "eeuw",
+    "en": "century, century's"
+  },
+  {
+    "id": "w1536",
+    "nl": "verjaardag",
+    "en": "maria's, birthday, birthday's"
+  },
+  {
+    "id": "w1537",
+    "nl": "juli",
+    "en": "July"
+  },
+  {
+    "id": "w1538",
+    "nl": "september",
+    "en": "September"
+  },
+  {
+    "id": "w1539",
+    "nl": "oktober",
+    "en": "October"
+  },
+  {
+    "id": "w1540",
+    "nl": "december",
+    "en": "December"
+  },
+  {
+    "id": "w1541",
+    "nl": "november",
+    "en": "November"
+  },
+  {
+    "id": "w1542",
+    "nl": "augustus",
+    "en": "August"
+  },
+  {
+    "id": "w1543",
+    "nl": "lente",
+    "en": "spring, springtime"
+  },
+  {
+    "id": "w1544",
+    "nl": "periode",
+    "en": "period"
+  },
+  {
+    "id": "w1545",
+    "nl": "herfst",
+    "en": "fall, autumn"
+  },
+  {
+    "id": "w1546",
+    "nl": "winter",
+    "en": "winter, winter's"
+  },
+  {
+    "id": "w1547",
+    "nl": "seizoen",
+    "en": "season"
+  },
+  {
+    "id": "w1548",
+    "nl": "zomer",
+    "en": "summer, summertime"
+  },
+  {
+    "id": "w1549",
+    "nl": "januari",
+    "en": "January"
+  },
+  {
+    "id": "w1550",
+    "nl": "maart",
+    "en": "March"
+  },
+  {
+    "id": "w1551",
+    "nl": "april",
+    "en": "April"
+  },
+  {
+    "id": "w1552",
+    "nl": "mei",
+    "en": "May"
+  },
+  {
+    "id": "w1553",
+    "nl": "februari",
+    "en": "February"
+  },
+  {
+    "id": "w1554",
+    "nl": "juni",
+    "en": "June"
+  },
+  {
+    "id": "w1555",
+    "nl": "maand",
+    "en": "month, month's"
+  },
+  {
+    "id": "w1556",
+    "nl": "kalender",
+    "en": "calendar"
+  },
+  {
+    "id": "w1557",
+    "nl": "jaar",
+    "en": "years, year, year's"
+  },
+  {
+    "id": "w1558",
+    "nl": "datum",
+    "en": "date, date's"
+  },
+  {
+    "id": "w1559",
+    "nl": "week",
+    "en": "week, week's"
+  },
+  {
+    "id": "w1560",
+    "nl": "weekend",
+    "en": "weekend, weekends"
+  },
+  {
+    "id": "w1561",
+    "nl": "donderdag",
+    "en": "Thursday"
+  },
+  {
+    "id": "w1562",
+    "nl": "maandag",
+    "en": "Monday, on Monday, monday's"
+  },
+  {
+    "id": "w1563",
+    "nl": "woensdag",
+    "en": "Wednesday"
+  },
+  {
+    "id": "w1564",
+    "nl": "zaterdag",
+    "en": "Saturday"
+  },
+  {
+    "id": "w1565",
+    "nl": "zondag",
+    "en": "Sunday"
+  },
+  {
+    "id": "w1566",
+    "nl": "dinsdag",
+    "en": "Tuesday, tuesday's"
+  },
+  {
+    "id": "w1567",
+    "nl": "vrijdag",
+    "en": "Friday, friday's"
+  },
+  {
+    "id": "w1568",
+    "nl": "meerderheid",
+    "en": "majority"
+  },
+  {
+    "id": "w1569",
+    "nl": "zoveel",
+    "en": "that much, so much, that many"
+  },
+  {
+    "id": "w1570",
+    "nl": "helft",
+    "en": "half"
+  },
+  {
+    "id": "w1571",
+    "nl": "totaal",
+    "en": "completely, entirely, totally"
+  },
+  {
+    "id": "w1572",
+    "nl": "gemiddelde",
+    "en": "average"
+  },
+  {
+    "id": "w1573",
+    "nl": "honderd",
+    "en": "(a/one) hundred"
+  },
+  {
+    "id": "w1574",
+    "nl": "miljoen",
+    "en": "million"
+  },
+  {
+    "id": "w1575",
+    "nl": "som",
+    "en": "sum"
+  },
+  {
+    "id": "w1576",
+    "nl": "tellen",
+    "en": "count"
+  },
+  {
+    "id": "w1577",
+    "nl": "duizend",
+    "en": "a thousand, one thousand, 1000"
+  },
+  {
+    "id": "w1578",
+    "nl": "veertig",
+    "en": "forty"
+  },
+  {
+    "id": "w1579",
+    "nl": "vijftig",
+    "en": "fifty"
+  },
+  {
+    "id": "w1580",
+    "nl": "tachtig",
+    "en": "eighty"
+  },
+  {
+    "id": "w1581",
+    "nl": "zeventig",
+    "en": "seventy"
+  },
+  {
+    "id": "w1582",
+    "nl": "zestig",
+    "en": "sixty"
+  },
+  {
+    "id": "w1583",
+    "nl": "negentig",
+    "en": "ninety"
+  },
+  {
+    "id": "w1584",
+    "nl": "negenentwintig",
+    "en": "twenty-nine"
+  },
+  {
+    "id": "w1585",
+    "nl": "achtentwintig",
+    "en": "twenty-eight"
+  },
+  {
+    "id": "w1586",
+    "nl": "zesentwintig",
+    "en": "twenty-six"
+  },
+  {
+    "id": "w1587",
+    "nl": "dertig",
+    "en": "thirty"
+  },
+  {
+    "id": "w1588",
+    "nl": "zevenentwintig",
+    "en": "twenty-seven"
+  },
+  {
+    "id": "w1589",
+    "nl": "vierentwintig",
+    "en": "twenty-four"
+  },
+  {
+    "id": "w1590",
+    "nl": "vijfentwintig",
+    "en": "twenty-five"
+  },
+  {
+    "id": "w1591",
+    "nl": "tweeëntwintig",
+    "en": "twenty-two"
+  },
+  {
+    "id": "w1592",
+    "nl": "drieëntwintig",
+    "en": "twenty-three"
+  },
+  {
+    "id": "w1593",
+    "nl": "eenentwintig",
+    "en": "twenty-one"
+  },
+  {
+    "id": "w1594",
+    "nl": "gebeuren",
+    "en": "happen, happening"
+  },
+  {
+    "id": "w1595",
+    "nl": "openen",
+    "en": "checking, open"
+  },
+  {
+    "id": "w1596",
+    "nl": "trekken",
+    "en": "pull, pulling, trekking"
+  },
+  {
+    "id": "w1597",
+    "nl": "duwen",
+    "en": "pushing, push, pushed"
+  },
+  {
+    "id": "w1598",
+    "nl": "leiden",
+    "en": "Leiden (city), guide, lead"
+  },
+  {
+    "id": "w1599",
+    "nl": "hangen",
+    "en": "hang, hanging"
+  },
+  {
+    "id": "w1600",
+    "nl": "vergeten",
+    "en": "forgotten, forget, forgot"
+  },
+  {
+    "id": "w1601",
+    "nl": "beginnen",
+    "en": "starting, begin, start"
+  },
+  {
+    "id": "w1602",
+    "nl": "veranderen",
+    "en": "change, changing"
+  },
+  {
+    "id": "w1603",
+    "nl": "geloven",
+    "en": "believe, believing"
+  },
+  {
+    "id": "w1604",
+    "nl": "tonen",
+    "en": "show, displaying"
+  },
+  {
+    "id": "w1605",
+    "nl": "hopen",
+    "en": "hope, piles, hoping"
+  },
+  {
+    "id": "w1606",
+    "nl": "volgen",
+    "en": "follow, following, observing"
+  },
+  {
+    "id": "w1607",
+    "nl": "halen",
+    "en": "obtain, reach, get"
+  },
+  {
+    "id": "w1608",
+    "nl": "pakken",
+    "en": "packs, are taking, take"
+  },
+  {
+    "id": "w1609",
+    "nl": "begrijpen",
+    "en": "understand, didn't"
+  },
+  {
+    "id": "w1610",
+    "nl": "rennen",
+    "en": "run, running"
+  },
+  {
+    "id": "w1611",
+    "nl": "praten",
+    "en": "are talking, speak, talk"
+  },
+  {
+    "id": "w1612",
+    "nl": "brengen",
+    "en": "bringing, take, taking"
+  },
+  {
+    "id": "w1613",
+    "nl": "studeren",
+    "en": "study, to study, studying"
+  },
+  {
+    "id": "w1614",
+    "nl": "wachten",
+    "en": "waiting, wait, are waiting"
+  },
+  {
+    "id": "w1615",
+    "nl": "kiezen",
+    "en": "pick, choose, choosing"
+  },
+  {
+    "id": "w1616",
+    "nl": "buik",
+    "en": "tummy, belly"
+  },
+  {
+    "id": "w1617",
+    "nl": "knie",
+    "en": "knee"
+  },
+  {
+    "id": "w1618",
+    "nl": "bot",
+    "en": "bone"
+  },
+  {
+    "id": "w1619",
+    "nl": "schouder",
+    "en": "shoulder, shoulder's"
+  },
+  {
+    "id": "w1620",
+    "nl": "teen",
+    "en": "toe"
+  },
+  {
+    "id": "w1621",
+    "nl": "maag",
+    "en": "stomach, stomach's"
+  },
+  {
+    "id": "w1622",
+    "nl": "tand",
+    "en": "tooth"
+  },
+  {
+    "id": "w1623",
+    "nl": "borst",
+    "en": "chest"
+  },
+  {
+    "id": "w1624",
+    "nl": "keel",
+    "en": "throat, throat's"
+  },
+  {
+    "id": "w1625",
+    "nl": "lichaamsdeel",
+    "en": "body part, limb, part of the body"
+  },
+  {
+    "id": "w1626",
+    "nl": "lip",
+    "en": "lip"
+  },
+  {
+    "id": "w1627",
+    "nl": "rug",
+    "en": "back, backs"
+  },
+  {
+    "id": "w1628",
+    "nl": "hersenen",
+    "en": "brain, brains, a brain"
+  },
+  {
+    "id": "w1629",
+    "nl": "arm",
+    "en": "poor, arm"
+  },
+  {
+    "id": "w1630",
+    "nl": "been",
+    "en": "leg"
+  },
+  {
+    "id": "w1631",
+    "nl": "vinger",
+    "en": "finger"
+  },
+  {
+    "id": "w1632",
+    "nl": "voet",
+    "en": "foot"
+  },
+  {
+    "id": "w1633",
+    "nl": "huid",
+    "en": "skin"
+  },
+  {
+    "id": "w1634",
+    "nl": "hart",
+    "en": "heart"
+  },
+  {
+    "id": "w1635",
+    "nl": "gezicht",
+    "en": "face, facial"
+  },
+  {
+    "id": "w1636",
+    "nl": "nek",
+    "en": "neck"
+  },
+  {
+    "id": "w1637",
+    "nl": "bloed",
+    "en": "blood"
+  },
+  {
+    "id": "w1638",
+    "nl": "hand",
+    "en": "hand"
+  },
+  {
+    "id": "w1639",
+    "nl": "hoofd",
+    "en": "main, head, chef's"
+  },
+  {
+    "id": "w1640",
+    "nl": "zorgen",
+    "en": "take care, concern, concerns"
+  },
+  {
+    "id": "w1641",
+    "nl": "lichaam",
+    "en": "body, body's"
+  },
+  {
+    "id": "w1642",
+    "nl": "spiegel",
+    "en": "mirror"
+  },
+  {
+    "id": "w1643",
+    "nl": "vuilnisbak",
+    "en": "trash can"
+  },
+  {
+    "id": "w1644",
+    "nl": "stofzuiger",
+    "en": "vacuum cleaner, vacuum"
+  },
+  {
+    "id": "w1645",
+    "nl": "bel",
+    "en": "bell, calling, call"
+  },
+  {
+    "id": "w1646",
+    "nl": "bezem",
+    "en": "broom"
+  },
+  {
+    "id": "w1647",
+    "nl": "afval",
+    "en": "garbage, trash"
+  },
+  {
+    "id": "w1648",
+    "nl": "bed",
+    "en": "bed"
+  },
+  {
+    "id": "w1649",
+    "nl": "tapijt",
+    "en": "carpet, rug"
+  },
+  {
+    "id": "w1650",
+    "nl": "kussen",
+    "en": "kiss, pillow, cushion"
+  },
+  {
+    "id": "w1651",
+    "nl": "laken",
+    "en": "bedsheet, sheet"
+  },
+  {
+    "id": "w1652",
+    "nl": "gordijn",
+    "en": "curtain"
+  },
+  {
+    "id": "w1653",
+    "nl": "kast",
+    "en": "closet, cabinet, cupboard"
+  },
+  {
+    "id": "w1654",
+    "nl": "voorwerp",
+    "en": "object"
+  },
+  {
+    "id": "w1655",
+    "nl": "meubel",
+    "en": "furniture, piece of furniture, item of furniture"
+  },
+  {
+    "id": "w1656",
+    "nl": "lade",
+    "en": "drawer"
+  },
+  {
+    "id": "w1657",
+    "nl": "bureau",
+    "en": "desk, agencies, agency"
+  },
+  {
+    "id": "w1658",
+    "nl": "lamp",
+    "en": "lamp"
+  },
+  {
+    "id": "w1659",
+    "nl": "keuken",
+    "en": "kitchen, cuisine"
+  },
+  {
+    "id": "w1660",
+    "nl": "slaapkamer",
+    "en": "bedroom, bedroom's"
+  },
+  {
+    "id": "w1661",
+    "nl": "woonkamer",
+    "en": "living room"
+  },
+  {
+    "id": "w1662",
+    "nl": "badkamer",
+    "en": "bathroom"
+  },
+  {
+    "id": "w1663",
+    "nl": "muur",
+    "en": "wall"
+  },
+  {
+    "id": "w1664",
+    "nl": "vloer",
+    "en": "floor, floor's"
+  },
+  {
+    "id": "w1665",
+    "nl": "raam",
+    "en": "window, window's"
+  },
+  {
+    "id": "w1666",
+    "nl": "slot",
+    "en": "lock, castle, castle's"
+  },
+  {
+    "id": "w1667",
+    "nl": "sleutel",
+    "en": "key"
+  },
+  {
+    "id": "w1668",
+    "nl": "kamer",
+    "en": "room, chamber, room's"
+  },
+  {
+    "id": "w1669",
+    "nl": "tuin",
+    "en": "garden, yard, garden's"
+  },
+  {
+    "id": "w1670",
+    "nl": "deur",
+    "en": "door"
+  },
+  {
+    "id": "w1671",
+    "nl": "laten",
+    "en": "let, leave, leaving"
+  },
+  {
+    "id": "w1672",
+    "nl": "mag",
+    "en": "am allowed, can, i'd"
+  },
+  {
+    "id": "w1673",
+    "nl": "mogen",
+    "en": "may"
+  },
+  {
+    "id": "w1674",
+    "nl": "moeten",
+    "en": "have to, need to, must"
+  },
+  {
+    "id": "w1675",
+    "nl": "kan",
+    "en": "can, might, is able to"
+  },
+  {
+    "id": "w1676",
+    "nl": "kunt",
+    "en": "can, ve"
+  },
+  {
+    "id": "w1677",
+    "nl": "kunnen",
+    "en": "can"
+  },
+  {
+    "id": "w1678",
+    "nl": "piloot",
+    "en": "pilot"
+  },
+  {
+    "id": "w1679",
+    "nl": "bakker",
+    "en": "baker"
+  },
+  {
+    "id": "w1680",
+    "nl": "dierenarts",
+    "en": "veterinarian, vet, vets"
+  },
+  {
+    "id": "w1681",
+    "nl": "directeur",
+    "en": "director's, manager's, principal"
+  },
+  {
+    "id": "w1682",
+    "nl": "slager",
+    "en": "butcher"
+  },
+  {
+    "id": "w1683",
+    "nl": "soldaat",
+    "en": "soldier"
+  },
+  {
+    "id": "w1684",
+    "nl": "acteur",
+    "en": "actor, actor's"
+  },
+  {
+    "id": "w1685",
+    "nl": "bewaker",
+    "en": "guard"
+  },
+  {
+    "id": "w1686",
+    "nl": "ingenieur",
+    "en": "engineer"
+  },
+  {
+    "id": "w1687",
+    "nl": "actrice",
+    "en": "actress, actress's"
+  },
+  {
+    "id": "w1688",
+    "nl": "kapitein",
+    "en": "captain, captain's"
+  },
+  {
+    "id": "w1689",
+    "nl": "kok",
+    "en": "cook, chef, chef's"
+  },
+  {
+    "id": "w1690",
+    "nl": "ober",
+    "en": "waiter, waiter's"
+  },
+  {
+    "id": "w1691",
+    "nl": "beroep",
+    "en": "profession, occupation"
+  },
+  {
+    "id": "w1692",
+    "nl": "architect",
+    "en": "architect, architect's"
+  },
+  {
+    "id": "w1693",
+    "nl": "serveerster",
+    "en": "waitress, waiter's"
+  },
+  {
+    "id": "w1694",
+    "nl": "boer",
+    "en": "farmer, farmer's"
+  },
+  {
+    "id": "w1695",
+    "nl": "baas",
+    "en": "owner, manager's, boss's"
+  },
+  {
+    "id": "w1696",
+    "nl": "advocaat",
+    "en": "lawyer, attorney, lawyer's"
+  },
+  {
+    "id": "w1697",
+    "nl": "secretaresse",
+    "en": "secretary (female), secretary's"
+  },
+  {
+    "id": "w1698",
+    "nl": "burgemeester",
+    "en": "mayor, mayor's"
+  },
+  {
+    "id": "w1699",
+    "nl": "secretaris",
+    "en": "secretary, secretary's"
+  },
+  {
+    "id": "w1700",
+    "nl": "dokter",
+    "en": "doctor's, doctor, smith's"
+  },
+  {
+    "id": "w1701",
+    "nl": "personeel",
+    "en": "staff, personnel, staff's"
+  },
+  {
+    "id": "w1702",
+    "nl": "carrière",
+    "en": "career, careers"
+  },
+  {
+    "id": "w1703",
+    "nl": "model",
+    "en": "model"
+  },
+  {
+    "id": "w1704",
+    "nl": "kunstenares",
+    "en": "artist (female), artist"
+  },
+  {
+    "id": "w1705",
+    "nl": "werkgever",
+    "en": "boss's, employer, employer's"
+  },
+  {
+    "id": "w1706",
+    "nl": "kunstenaar",
+    "en": "artist, artist's"
+  },
+  {
+    "id": "w1707",
+    "nl": "werknemer",
+    "en": "worker, worker's, employee"
+  },
+  {
+    "id": "w1708",
+    "nl": "schrijver",
+    "en": "writer's, writer, author"
+  },
+  {
+    "id": "w1709",
+    "nl": "studente",
+    "en": "student, student's"
+  },
+  {
+    "id": "w1710",
+    "nl": "student",
+    "en": "student, student's"
+  },
+  {
+    "id": "w1711",
+    "nl": "werk",
+    "en": "am working, work, jobs"
+  },
+  {
+    "id": "w1712",
+    "nl": "schrijfster",
+    "en": "writer (female), author (female), author"
+  },
+  {
+    "id": "w1713",
+    "nl": "baan",
+    "en": "job, orbit, track"
+  },
+  {
+    "id": "w1714",
+    "nl": "potlood",
+    "en": "pencil"
+  },
+  {
+    "id": "w1715",
+    "nl": "telefoon",
+    "en": "telephone, phone, phone's"
+  },
+  {
+    "id": "w1716",
+    "nl": "stoel",
+    "en": "chair, seat, chair's"
+  },
+  {
+    "id": "w1717",
+    "nl": "wc",
+    "en": "toilet, restroom, lavatory"
+  },
+  {
+    "id": "w1718",
+    "nl": "ding",
+    "en": "thing, object"
+  },
+  {
+    "id": "w1719",
+    "nl": "stukje",
+    "en": "bit, piece"
+  },
+  {
+    "id": "w1720",
+    "nl": "fles",
+    "en": "bottle"
+  },
+  {
+    "id": "w1721",
+    "nl": "geld",
+    "en": "money"
+  },
+  {
+    "id": "w1722",
+    "nl": "er",
+    "en": "necessary for unspecified subject, around, there"
+  },
+  {
+    "id": "w1723",
+    "nl": "feest",
+    "en": "celebration, party, party's"
+  },
+  {
+    "id": "w1724",
+    "nl": "probleem",
+    "en": "difficulty, problem's, problem"
+  },
+  {
+    "id": "w1725",
+    "nl": "mooi",
+    "en": "nicely, fine, beautiful"
+  },
+  {
+    "id": "w1726",
+    "nl": "voelen",
+    "en": "feel"
+  },
+  {
+    "id": "w1727",
+    "nl": "lelijk",
+    "en": "ugly"
+  },
+  {
+    "id": "w1728",
+    "nl": "hard",
+    "en": "hard, quickly"
+  },
+  {
+    "id": "w1729",
+    "nl": "zacht",
+    "en": "soft, gentle"
+  },
+  {
+    "id": "w1730",
+    "nl": "neus",
+    "en": "nose, nosed"
+  },
+  {
+    "id": "w1731",
+    "nl": "stinken",
+    "en": "stink, smell (bad)"
+  },
+  {
+    "id": "w1732",
+    "nl": "ruiken",
+    "en": "smell, smelling"
+  },
+  {
+    "id": "w1733",
+    "nl": "parfum",
+    "en": "perfume, fragrance"
+  },
+  {
+    "id": "w1734",
+    "nl": "geur",
+    "en": "smell, scent, odor"
+  },
+  {
+    "id": "w1735",
+    "nl": "smaak",
+    "en": "flavor, taste"
+  },
+  {
+    "id": "w1736",
+    "nl": "tong",
+    "en": "tongue"
+  },
+  {
+    "id": "w1737",
+    "nl": "proeven",
+    "en": "try, taste, tests"
+  },
+  {
+    "id": "w1738",
+    "nl": "smaken",
+    "en": "flavors, taste"
+  },
+  {
+    "id": "w1739",
+    "nl": "vies",
+    "en": "dirty, gross, bad"
+  },
+  {
+    "id": "w1740",
+    "nl": "mond",
+    "en": "mouth, mouths"
+  },
+  {
+    "id": "w1741",
+    "nl": "lawaai",
+    "en": "commotion, noise"
+  },
+  {
+    "id": "w1742",
+    "nl": "muziek",
+    "en": "music"
+  },
+  {
+    "id": "w1743",
+    "nl": "klinken",
+    "en": "sound"
+  },
+  {
+    "id": "w1744",
+    "nl": "stem",
+    "en": "voice, vote"
+  },
+  {
+    "id": "w1745",
+    "nl": "luisteren",
+    "en": "listen, are listening, listening"
+  },
+  {
+    "id": "w1746",
+    "nl": "oor",
+    "en": "ear, ear's"
+  },
+  {
+    "id": "w1747",
+    "nl": "geluid",
+    "en": "sound, noise"
+  },
+  {
+    "id": "w1748",
+    "nl": "uitzicht",
+    "en": "view"
+  },
+  {
+    "id": "w1749",
+    "nl": "oog",
+    "en": "eye"
+  },
+  {
+    "id": "w1750",
+    "nl": "kijken",
+    "en": "looking, watching, look"
+  },
+  {
+    "id": "w1751",
+    "nl": "lijken",
+    "en": "seem, look like, appear"
+  },
+  {
+    "id": "w1752",
+    "nl": "foto",
+    "en": "picture, photograph, photo"
+  },
+  {
+    "id": "w1753",
+    "nl": "bekijken",
+    "en": "view, watching, look at"
+  },
+  {
+    "id": "w1754",
+    "nl": "niet eens",
+    "en": "not even"
+  },
+  {
+    "id": "w1755",
+    "nl": "niks",
+    "en": "nothing, not anything"
+  },
+  {
+    "id": "w1756",
+    "nl": "nog niet",
+    "en": "not yet"
+  },
+  {
+    "id": "w1757",
+    "nl": "geen enkel",
+    "en": "no, not a single"
+  },
+  {
+    "id": "w1758",
+    "nl": "helemaal niet",
+    "en": "not at all"
+  },
+  {
+    "id": "w1759",
+    "nl": "niets",
+    "en": "not ... anything, nothing, nothing's"
+  },
+  {
+    "id": "w1760",
+    "nl": "nooit",
+    "en": "never"
+  },
+  {
+    "id": "w1761",
+    "nl": "noch",
+    "en": "nor, neither (...) nor, neither"
+  },
+  {
+    "id": "w1762",
+    "nl": "niemand",
+    "en": "nobody, none, not anyone"
+  },
+  {
+    "id": "w1763",
+    "nl": "nergens",
+    "en": "not anything (with prep.), nothing (with prep.), nowhere"
+  },
+  {
+    "id": "w1764",
+    "nl": "hoelang",
+    "en": "how long, for how long"
+  },
+  {
+    "id": "w1765",
+    "nl": "duren",
+    "en": "take, are, last"
+  },
+  {
+    "id": "w1766",
+    "nl": "later",
+    "en": "later"
+  },
+  {
+    "id": "w1767",
+    "nl": "moment",
+    "en": "moment, time"
+  },
+  {
+    "id": "w1768",
+    "nl": "eerder",
+    "en": "earlier, previously, sooner"
+  },
+  {
+    "id": "w1769",
+    "nl": "per",
+    "en": "by, per, a"
+  },
+  {
+    "id": "w1770",
+    "nl": "laat",
+    "en": "late, let, lets"
+  },
+  {
+    "id": "w1771",
+    "nl": "vroeg",
+    "en": "asked, wondering, early"
+  },
+  {
+    "id": "w1772",
+    "nl": "minuut",
+    "en": "minute"
+  },
+  {
+    "id": "w1773",
+    "nl": "seconde",
+    "en": "second, seconds"
+  },
+  {
+    "id": "w1774",
+    "nl": "keer",
+    "en": "time, times, turn"
+  },
+  {
+    "id": "w1775",
+    "nl": "half",
+    "en": "half"
+  },
+  {
+    "id": "w1776",
+    "nl": "kwart",
+    "en": "(a) quarter"
+  },
+  {
+    "id": "w1777",
+    "nl": "tot",
+    "en": "until, to, till"
+  },
+  {
+    "id": "w1778",
+    "nl": "overdag",
+    "en": "in the daytime, during the day, daytime"
+  },
+  {
+    "id": "w1779",
+    "nl": "hoe laat",
+    "en": "(at) what time"
+  },
+  {
+    "id": "w1780",
+    "nl": "kwartier",
+    "en": "quarter"
+  },
+  {
+    "id": "w1781",
+    "nl": "klok",
+    "en": "clock"
+  },
+  {
+    "id": "w1782",
+    "nl": "uur",
+    "en": "hour, o'clock, hours"
+  },
+  {
+    "id": "w1783",
+    "nl": "'s",
+    "en": "on"
+  },
+  {
+    "id": "w1784",
+    "nl": "altijd",
+    "en": "always"
+  },
+  {
+    "id": "w1785",
+    "nl": "vanmiddag",
+    "en": "this afternoon"
+  },
+  {
+    "id": "w1786",
+    "nl": "morgen",
+    "en": "morning, tomorrow, tomorrow's"
+  },
+  {
+    "id": "w1787",
+    "nl": "vanavond",
+    "en": "tonight"
+  },
+  {
+    "id": "w1788",
+    "nl": "vandaag",
+    "en": "today"
+  },
+  {
+    "id": "w1789",
+    "nl": "tijd",
+    "en": "time"
+  },
+  {
+    "id": "w1790",
+    "nl": "avond",
+    "en": "night, evening, evenings"
+  },
+  {
+    "id": "w1791",
+    "nl": "ochtend",
+    "en": "morning, morning's"
+  },
+  {
+    "id": "w1792",
+    "nl": "nacht",
+    "en": "night, night time, night's"
+  },
+  {
+    "id": "w1793",
+    "nl": "middag",
+    "en": "afternoon, noon, afternoon's"
+  },
+  {
+    "id": "w1794",
+    "nl": "zelf",
+    "en": "himself, myself, ourselves"
+  },
+  {
+    "id": "w1795",
+    "nl": "eindelijk",
+    "en": "finally"
+  },
+  {
+    "id": "w1796",
+    "nl": "meteen",
+    "en": "immediately"
+  },
+  {
+    "id": "w1797",
+    "nl": "weg",
+    "en": "path, road, gone"
+  },
+  {
+    "id": "w1798",
+    "nl": "opeens",
+    "en": "suddenly"
+  },
+  {
+    "id": "w1799",
+    "nl": "allemaal",
+    "en": "all, everybody"
+  },
+  {
+    "id": "w1800",
+    "nl": "alleen",
+    "en": "only, just, alone"
+  },
+  {
+    "id": "w1801",
+    "nl": "straks",
+    "en": "soon"
+  },
+  {
+    "id": "w1802",
+    "nl": "graag",
+    "en": "like to, please, with pleasure"
+  },
+  {
+    "id": "w1803",
+    "nl": "weer",
+    "en": "again"
+  },
+  {
+    "id": "w1804",
+    "nl": "samen",
+    "en": "together"
+  },
+  {
+    "id": "w1805",
+    "nl": "vaak",
+    "en": "often"
+  },
+  {
+    "id": "w1806",
+    "nl": "helemaal",
+    "en": "completely"
+  },
+  {
+    "id": "w1807",
+    "nl": "meestal",
+    "en": "usually"
+  },
+  {
+    "id": "w1808",
+    "nl": "bijna",
+    "en": "almost"
+  },
+  {
+    "id": "w1809",
+    "nl": "zo",
+    "en": "like, so, like this"
+  },
+  {
+    "id": "w1810",
+    "nl": "heel",
+    "en": "all, entire, really"
+  },
+  {
+    "id": "w1811",
+    "nl": "steeds",
+    "en": "always, constantly, every time"
+  },
+  {
+    "id": "w1812",
+    "nl": "al",
+    "en": "have already been, yet, while"
+  },
+  {
+    "id": "w1813",
+    "nl": "buiten",
+    "en": "outside"
+  },
+  {
+    "id": "w1814",
+    "nl": "binnen",
+    "en": "inside"
+  },
+  {
+    "id": "w1815",
+    "nl": "buurt",
+    "en": "vicinity, area, neighborhood"
+  },
+  {
+    "id": "w1816",
+    "nl": "vliegveld",
+    "en": "airport, airport's"
+  },
+  {
+    "id": "w1817",
+    "nl": "gevangenis",
+    "en": "prison, jail"
+  },
+  {
+    "id": "w1818",
+    "nl": "ergens",
+    "en": "somewhere"
+  },
+  {
+    "id": "w1819",
+    "nl": "overal",
+    "en": "everywhere"
+  },
+  {
+    "id": "w1820",
+    "nl": "windmolen",
+    "en": "windmill"
+  },
+  {
+    "id": "w1821",
+    "nl": "grond",
+    "en": "ground, floor, soil"
+  },
+  {
+    "id": "w1822",
+    "nl": "hoek",
+    "en": "corner"
+  },
+  {
+    "id": "w1823",
+    "nl": "boerderij",
+    "en": "farm"
+  },
+  {
+    "id": "w1824",
+    "nl": "haven",
+    "en": "port"
+  },
+  {
+    "id": "w1825",
+    "nl": "bibliotheek",
+    "en": "library, library's"
+  },
+  {
+    "id": "w1826",
+    "nl": "plein",
+    "en": "square"
+  },
+  {
+    "id": "w1827",
+    "nl": "bank",
+    "en": "bench, bank, sofa"
+  },
+  {
+    "id": "w1828",
+    "nl": "bar",
+    "en": "bar, bar's, café's"
+  },
+  {
+    "id": "w1829",
+    "nl": "landgoed",
+    "en": "property, estate"
+  },
+  {
+    "id": "w1830",
+    "nl": "thuis",
+    "en": "home"
+  },
+  {
+    "id": "w1831",
+    "nl": "locatie",
+    "en": "site, scene, location"
+  },
+  {
+    "id": "w1832",
+    "nl": "station",
+    "en": "station"
+  },
+  {
+    "id": "w1833",
+    "nl": "plaats",
+    "en": "town, place, post"
+  },
+  {
+    "id": "w1834",
+    "nl": "kantoor",
+    "en": "lawyer's, smith's, kim's"
+  },
+  {
+    "id": "w1835",
+    "nl": "centrum",
+    "en": "center, downtown, city center"
+  },
+  {
+    "id": "w1836",
+    "nl": "om",
+    "en": "for, around, at"
+  },
+  {
+    "id": "w1837",
+    "nl": "route",
+    "en": "route, itinerary"
+  },
+  {
+    "id": "w1838",
+    "nl": "dorp",
+    "en": "village, town's"
+  },
+  {
+    "id": "w1839",
+    "nl": "straat",
+    "en": "street, st."
+  },
+  {
+    "id": "w1840",
+    "nl": "plek",
+    "en": "place, spot"
+  },
+  {
+    "id": "w1841",
+    "nl": "adres",
+    "en": "address, residence"
+  },
+  {
+    "id": "w1842",
+    "nl": "steden",
+    "en": "cities, towns, city's"
+  },
+  {
+    "id": "w1843",
+    "nl": "restaurant",
+    "en": "restaurant, restaurant's"
+  },
+  {
+    "id": "w1844",
+    "nl": "stad",
+    "en": "city's, town, city"
+  },
+  {
+    "id": "w1845",
+    "nl": "strand",
+    "en": "beach"
+  },
+  {
+    "id": "w1846",
+    "nl": "hotel",
+    "en": "hotel, hotel's"
+  },
+  {
+    "id": "w1847",
+    "nl": "gebouw",
+    "en": "building, building's"
+  },
+  {
+    "id": "w1848",
+    "nl": "leggen",
+    "en": "put, place, lay"
+  },
+  {
+    "id": "w1849",
+    "nl": "zetten",
+    "en": "putting, place, put"
+  },
+  {
+    "id": "w1850",
+    "nl": "stoppen",
+    "en": "quit, plugging, put"
+  },
+  {
+    "id": "w1851",
+    "nl": "woord",
+    "en": "word"
+  },
+  {
+    "id": "w1852",
+    "nl": "boom",
+    "en": "tree, tree's"
+  },
+  {
+    "id": "w1853",
+    "nl": "papier",
+    "en": "paper"
+  },
+  {
+    "id": "w1854",
+    "nl": "amsterdam",
+    "en": "Amsterdam"
+  },
+  {
+    "id": "w1855",
+    "nl": "liggen",
+    "en": "lying, lie, are"
+  },
+  {
+    "id": "w1856",
+    "nl": "park",
+    "en": "park, park's"
+  },
+  {
+    "id": "w1857",
+    "nl": "bal",
+    "en": "ball"
+  },
+  {
+    "id": "w1858",
+    "nl": "deken",
+    "en": "blanket"
+  },
+  {
+    "id": "w1859",
+    "nl": "zitten",
+    "en": "sitting, seated, are sitting"
+  },
+  {
+    "id": "w1860",
+    "nl": "doos",
+    "en": "box"
+  },
+  {
+    "id": "w1861",
+    "nl": "mand",
+    "en": "basket"
+  },
+  {
+    "id": "w1862",
+    "nl": "auto",
+    "en": "car, car's, neighbor's"
+  },
+  {
+    "id": "w1863",
+    "nl": "voordat",
+    "en": "before, until, prior"
+  },
+  {
+    "id": "w1864",
+    "nl": "zodra",
+    "en": "as soon as"
+  },
+  {
+    "id": "w1865",
+    "nl": "doordat",
+    "en": "because, since, due to the fact that"
+  },
+  {
+    "id": "w1866",
+    "nl": "zowel",
+    "en": "both"
+  },
+  {
+    "id": "w1867",
+    "nl": "zodat",
+    "en": "so, so that"
+  },
+  {
+    "id": "w1868",
+    "nl": "totdat",
+    "en": "until"
+  },
+  {
+    "id": "w1869",
+    "nl": "omdat",
+    "en": "because"
+  },
+  {
+    "id": "w1870",
+    "nl": "terwijl",
+    "en": "while, as"
+  },
+  {
+    "id": "w1871",
+    "nl": "tenzij",
+    "en": "unless"
+  },
+  {
+    "id": "w1872",
+    "nl": "hoewel",
+    "en": "although, though, even though"
+  },
+  {
+    "id": "w1873",
+    "nl": "als",
+    "en": "like, for, as"
+  },
+  {
+    "id": "w1874",
+    "nl": "te",
+    "en": "too, to"
+  },
+  {
+    "id": "w1875",
+    "nl": "kilometer",
+    "en": "kilometer, kilometers"
+  },
+  {
+    "id": "w1876",
+    "nl": "meter",
+    "en": "meter, meters"
+  },
+  {
+    "id": "w1877",
+    "nl": "nog",
+    "en": "yet, even, still"
+  },
+  {
+    "id": "w1878",
+    "nl": "hoeveelheid",
+    "en": "amount"
+  },
+  {
+    "id": "w1879",
+    "nl": "achttien",
+    "en": "eighteen"
+  },
+  {
+    "id": "w1880",
+    "nl": "zeventien",
+    "en": "seventeen"
+  },
+  {
+    "id": "w1881",
+    "nl": "twintig",
+    "en": "twenty"
+  },
+  {
+    "id": "w1882",
+    "nl": "negentien",
+    "en": "nineteen"
+  },
+  {
+    "id": "w1883",
+    "nl": "nul",
+    "en": "zero"
+  },
+  {
+    "id": "w1884",
+    "nl": "zestien",
+    "en": "sixteen"
+  },
+  {
+    "id": "w1885",
+    "nl": "elf",
+    "en": "eleven"
+  },
+  {
+    "id": "w1886",
+    "nl": "twaalf",
+    "en": "twelve"
+  },
+  {
+    "id": "w1887",
+    "nl": "veertien",
+    "en": "fourteen"
+  },
+  {
+    "id": "w1888",
+    "nl": "vijftien",
+    "en": "fifteen"
+  },
+  {
+    "id": "w1889",
+    "nl": "dertien",
+    "en": "thirteen"
+  },
+  {
+    "id": "w1890",
+    "nl": "vierde",
+    "en": "fourth"
+  },
+  {
+    "id": "w1891",
+    "nl": "tweede",
+    "en": "second"
+  },
+  {
+    "id": "w1892",
+    "nl": "derde",
+    "en": "third"
+  },
+  {
+    "id": "w1893",
+    "nl": "nummer",
+    "en": "number, song, record"
+  },
+  {
+    "id": "w1894",
+    "nl": "eerst",
+    "en": "first, primary"
+  },
+  {
+    "id": "w1895",
+    "nl": "zeven",
+    "en": "seven"
+  },
+  {
+    "id": "w1896",
+    "nl": "zes",
+    "en": "six"
+  },
+  {
+    "id": "w1897",
+    "nl": "tien",
+    "en": "ten"
+  },
+  {
+    "id": "w1898",
+    "nl": "acht",
+    "en": "eight"
+  },
+  {
+    "id": "w1899",
+    "nl": "minder",
+    "en": "less, fewer"
+  },
+  {
+    "id": "w1900",
+    "nl": "negen",
+    "en": "nine"
+  },
+  {
+    "id": "w1901",
+    "nl": "vier",
+    "en": "four"
+  },
+  {
+    "id": "w1902",
+    "nl": "meer",
+    "en": "more"
+  },
+  {
+    "id": "w1903",
+    "nl": "vijf",
+    "en": "five"
+  },
+  {
+    "id": "w1904",
+    "nl": "één",
+    "en": "one"
+  },
+  {
+    "id": "w1905",
+    "nl": "dan",
+    "en": "than, but, then"
+  },
+  {
+    "id": "w1906",
+    "nl": "drie",
+    "en": "three"
+  },
+  {
+    "id": "w1907",
+    "nl": "zoeken",
+    "en": "look for, seek, are looking for"
+  },
+  {
+    "id": "w1908",
+    "nl": "houden van",
+    "en": "love"
+  },
+  {
+    "id": "w1909",
+    "nl": "vinden",
+    "en": "find, recover, finding"
+  },
+  {
+    "id": "w1910",
+    "nl": "regenen",
+    "en": "raining, rain"
+  },
+  {
+    "id": "w1911",
+    "nl": "blijven",
+    "en": "stay, kept, remain"
+  },
+  {
+    "id": "w1912",
+    "nl": "fietsen",
+    "en": "cycling, bikes, biking"
+  },
+  {
+    "id": "w1913",
+    "nl": "kopen",
+    "en": "buy, buying, purchase"
+  },
+  {
+    "id": "w1914",
+    "nl": "weten",
+    "en": "know, knowing, know—i'll"
+  },
+  {
+    "id": "w1915",
+    "nl": "worden",
+    "en": "become, being, getting"
+  },
+  {
+    "id": "w1916",
+    "nl": "gebruiken",
+    "en": "use, using"
+  },
+  {
+    "id": "w1917",
+    "nl": "nodig hebben",
+    "en": "need"
+  },
+  {
+    "id": "w1918",
+    "nl": "nemen",
+    "en": "take, are taking"
+  },
+  {
+    "id": "w1919",
+    "nl": "staan",
+    "en": "are, stand, suit"
+  },
+  {
+    "id": "w1920",
+    "nl": "denken",
+    "en": "think, thinking"
+  },
+  {
+    "id": "w1921",
+    "nl": "werken",
+    "en": "working, work, are working"
+  },
+  {
+    "id": "w1922",
+    "nl": "zeggen",
+    "en": "say, tell, saying"
+  },
+  {
+    "id": "w1923",
+    "nl": "leren",
+    "en": "learning, learn, studies"
+  },
+  {
+    "id": "w1924",
+    "nl": "heten",
+    "en": "are called, named, name's"
+  },
+  {
+    "id": "w1925",
+    "nl": "helpen",
+    "en": "help, are helping, helping"
+  },
+  {
+    "id": "w1926",
+    "nl": "antwoord",
+    "en": "answer"
+  },
+  {
+    "id": "w1927",
+    "nl": "vraag",
+    "en": "question"
+  },
+  {
+    "id": "w1928",
+    "nl": "vragen",
+    "en": "ask, we'll, asking"
+  },
+  {
+    "id": "w1929",
+    "nl": "stellen",
+    "en": "we'll, put, lay down"
+  },
+  {
+    "id": "w1930",
+    "nl": "doen",
+    "en": "are doing, do, putting"
+  },
+  {
+    "id": "w1931",
+    "nl": "wiens",
+    "en": "whose"
+  },
+  {
+    "id": "w1932",
+    "nl": "welk",
+    "en": "which, what, whichever"
+  },
+  {
+    "id": "w1933",
+    "nl": "welke",
+    "en": "whichever, which, what"
+  },
+  {
+    "id": "w1934",
+    "nl": "wanneer",
+    "en": "when"
+  },
+  {
+    "id": "w1935",
+    "nl": "hoeveel",
+    "en": "how many"
+  },
+  {
+    "id": "w1936",
+    "nl": "waarom",
+    "en": "why"
+  },
+  {
+    "id": "w1937",
+    "nl": "wie",
+    "en": "whom, who, whoever"
+  },
+  {
+    "id": "w1938",
+    "nl": "hoe",
+    "en": "the (+ comp.), how"
+  },
+  {
+    "id": "w1939",
+    "nl": "waar",
+    "en": "where"
+  },
+  {
+    "id": "w1940",
+    "nl": "tijdens",
+    "en": "during"
+  },
+  {
+    "id": "w1941",
+    "nl": "vanwege",
+    "en": "because of, due to"
+  },
+  {
+    "id": "w1942",
+    "nl": "tegen",
+    "en": "against"
+  },
+  {
+    "id": "w1943",
+    "nl": "achter",
+    "en": "behind"
+  },
+  {
+    "id": "w1944",
+    "nl": "zonder",
+    "en": "without"
+  },
+  {
+    "id": "w1945",
+    "nl": "onder",
+    "en": "under, among, between"
+  },
+  {
+    "id": "w1946",
+    "nl": "aan",
+    "en": "along, at, on"
+  },
+  {
+    "id": "w1947",
+    "nl": "over",
+    "en": "about, above, over"
+  },
+  {
+    "id": "w1948",
+    "nl": "door",
+    "en": "through, because of, by"
+  },
+  {
+    "id": "w1949",
+    "nl": "tafel",
+    "en": "table"
+  },
+  {
+    "id": "w1950",
+    "nl": "bij",
+    "en": "with, near, among"
+  },
+  {
+    "id": "w1951",
+    "nl": "na",
+    "en": "after"
+  },
+  {
+    "id": "w1952",
+    "nl": "tussen",
+    "en": "between"
+  },
+  {
+    "id": "w1953",
+    "nl": "krijgen",
+    "en": "are getting, gaining, provided"
+  },
+  {
+    "id": "w1954",
+    "nl": "voor",
+    "en": "with, for, in front of"
+  },
+  {
+    "id": "w1955",
+    "nl": "met",
+    "en": "with"
+  },
+  {
+    "id": "w1956",
+    "nl": "belgië",
+    "en": "Belgium"
+  },
+  {
+    "id": "w1957",
+    "nl": "naast",
+    "en": "next to"
+  },
+  {
+    "id": "w1958",
+    "nl": "uit",
+    "en": "out, off, express"
+  },
+  {
+    "id": "w1959",
+    "nl": "nederland",
+    "en": "the Netherlands, netherlands"
+  },
+  {
+    "id": "w1960",
+    "nl": "op",
+    "en": "for, up, at"
+  },
+  {
+    "id": "w1961",
+    "nl": "naar",
+    "en": "for, towards, at"
+  },
+  {
+    "id": "w1962",
+    "nl": "in",
+    "en": "in, inside, within"
+  },
+  {
+    "id": "w1963",
+    "nl": "wonen",
+    "en": "live, living, attending"
+  },
+  {
+    "id": "w1964",
+    "nl": "donker",
+    "en": "dark, darkness"
+  },
+  {
+    "id": "w1965",
+    "nl": "kleurrijk",
+    "en": "colorful"
+  },
+  {
+    "id": "w1966",
+    "nl": "vlag",
+    "en": "flag"
+  },
+  {
+    "id": "w1967",
+    "nl": "rood",
+    "en": "red"
+  },
+  {
+    "id": "w1968",
+    "nl": "paars",
+    "en": "purple"
+  },
+  {
+    "id": "w1969",
+    "nl": "bruin",
+    "en": "brown"
+  },
+  {
+    "id": "w1970",
+    "nl": "blauw",
+    "en": "blue"
+  },
+  {
+    "id": "w1971",
+    "nl": "zwart",
+    "en": "black"
+  },
+  {
+    "id": "w1972",
+    "nl": "kleur",
+    "en": "color"
+  },
+  {
+    "id": "w1973",
+    "nl": "geel",
+    "en": "yellow"
+  },
+  {
+    "id": "w1974",
+    "nl": "roze",
+    "en": "pink"
+  },
+  {
+    "id": "w1975",
+    "nl": "oranje",
+    "en": "orange"
+  },
+  {
+    "id": "w1976",
+    "nl": "grijs",
+    "en": "gray, gray's"
+  },
+  {
+    "id": "w1977",
+    "nl": "groen",
+    "en": "green"
+  },
+  {
+    "id": "w1978",
+    "nl": "wit",
+    "en": "white, white's"
+  },
+  {
+    "id": "w1979",
+    "nl": "daar",
+    "en": "there"
+  },
+  {
+    "id": "w1980",
+    "nl": "nu",
+    "en": "now"
+  },
+  {
+    "id": "w1981",
+    "nl": "misschien",
+    "en": "maybe"
+  },
+  {
+    "id": "w1982",
+    "nl": "soms",
+    "en": "sometimes"
+  },
+  {
+    "id": "w1983",
+    "nl": "hier",
+    "en": "here, this (with preposition)"
+  },
+  {
+    "id": "w1984",
+    "nl": "huisdier",
+    "en": "pet"
+  },
+  {
+    "id": "w1985",
+    "nl": "gezin",
+    "en": "family, (family unit), (household)"
+  },
+  {
+    "id": "w1986",
+    "nl": "vriend",
+    "en": "boyfriend's, friend, friend's"
+  },
+  {
+    "id": "w1987",
+    "nl": "vriendin",
+    "en": "girlfriend, friend, friend's"
+  },
+  {
+    "id": "w1988",
+    "nl": "broer",
+    "en": "brother, brother's"
+  },
+  {
+    "id": "w1989",
+    "nl": "zoon",
+    "en": "son, son's"
+  },
+  {
+    "id": "w1990",
+    "nl": "zus",
+    "en": "sister, sister's"
+  },
+  {
+    "id": "w1991",
+    "nl": "baby",
+    "en": "baby, baby's"
+  },
+  {
+    "id": "w1992",
+    "nl": "dochter",
+    "en": "daughter, daughter's"
+  },
+  {
+    "id": "w1993",
+    "nl": "vader",
+    "en": "father, dad's, father's"
+  },
+  {
+    "id": "w1994",
+    "nl": "huis",
+    "en": "kim's, family's, neighbor's"
+  },
+  {
+    "id": "w1995",
+    "nl": "ouder",
+    "en": "older, parent"
+  },
+  {
+    "id": "w1996",
+    "nl": "moeder",
+    "en": "mother, mom's, mother's"
+  },
+  {
+    "id": "w1997",
+    "nl": "familie",
+    "en": "family, family's, maria's"
+  },
+  {
+    "id": "w1998",
+    "nl": "dank u wel",
+    "en": "thanks, thank you"
+  },
+  {
+    "id": "w1999",
+    "nl": "alstublieft",
+    "en": "please"
+  },
+  {
+    "id": "w2000",
+    "nl": "meneer",
+    "en": "sir"
+  },
+  {
+    "id": "w2001",
+    "nl": "uw",
+    "en": "your"
+  },
+  {
+    "id": "w2002",
+    "nl": "u",
+    "en": "you (formal), you, you're"
+  },
+  {
+    "id": "w2003",
+    "nl": "mevrouw",
+    "en": "madam, Miss, Mrs."
+  },
+  {
+    "id": "w2004",
+    "nl": "paar",
+    "en": "pairs, pair, some"
+  },
+  {
+    "id": "w2005",
+    "nl": "wat",
+    "en": "something, that, such"
+  },
+  {
+    "id": "w2006",
+    "nl": "enig",
+    "en": "any"
+  },
+  {
+    "id": "w2007",
+    "nl": "ieder",
+    "en": "any, all, each"
+  },
+  {
+    "id": "w2008",
+    "nl": "enkel",
+    "en": "only, ankle, single"
+  },
+  {
+    "id": "w2009",
+    "nl": "elk",
+    "en": "any, all, each"
+  },
+  {
+    "id": "w2010",
+    "nl": "alle",
+    "en": "all, everything, all the"
+  },
+  {
+    "id": "w2011",
+    "nl": "allerlei",
+    "en": "all kinds of"
+  },
+  {
+    "id": "w2012",
+    "nl": "sommige",
+    "en": "some"
+  },
+  {
+    "id": "w2013",
+    "nl": "verschillende",
+    "en": "various, several, diverse"
+  },
+  {
+    "id": "w2014",
+    "nl": "veel",
+    "en": "a lot of, a lot, lots"
+  },
+  {
+    "id": "w2015",
+    "nl": "weinig",
+    "en": "not (...) much, little, few"
+  },
+  {
+    "id": "w2016",
+    "nl": "genoeg",
+    "en": "enough"
+  },
+  {
+    "id": "w2017",
+    "nl": "alles",
+    "en": "everything"
+  },
+  {
+    "id": "w2018",
+    "nl": "men",
+    "en": "one, you (generic you), they"
+  },
+  {
+    "id": "w2019",
+    "nl": "iets",
+    "en": "something"
+  },
+  {
+    "id": "w2020",
+    "nl": "iemand",
+    "en": "someone"
+  },
+  {
+    "id": "w2021",
+    "nl": "iedereen",
+    "en": "everyone"
+  },
+  {
+    "id": "w2022",
+    "nl": "dus",
+    "en": "so, therefore, consequently"
+  },
+  {
+    "id": "w2023",
+    "nl": "want",
+    "en": "because, mitten"
+  },
+  {
+    "id": "w2024",
+    "nl": "van",
+    "en": "made of, off, for"
+  },
+  {
+    "id": "w2025",
+    "nl": "naam",
+    "en": "name, name's"
+  },
+  {
+    "id": "w2026",
+    "nl": "mijn",
+    "en": "my"
+  },
+  {
+    "id": "w2027",
+    "nl": "jouw",
+    "en": "your"
+  },
+  {
+    "id": "w2028",
+    "nl": "onze",
+    "en": "our"
+  },
+  {
+    "id": "w2029",
+    "nl": "ons",
+    "en": "our, us, ourselves"
+  },
+  {
+    "id": "w2030",
+    "nl": "hen",
+    "en": "them, their"
+  },
+  {
+    "id": "w2031",
+    "nl": "hun",
+    "en": "their, them"
+  },
+  {
+    "id": "w2032",
+    "nl": "mij",
+    "en": "me"
+  },
+  {
+    "id": "w2033",
+    "nl": "jou",
+    "en": "you"
+  },
+  {
+    "id": "w2034",
+    "nl": "me",
+    "en": "me, myself"
+  },
+  {
+    "id": "w2035",
+    "nl": "haar",
+    "en": "her, hair, hair's"
+  },
+  {
+    "id": "w2036",
+    "nl": "hem",
+    "en": "him, it"
+  },
+  {
+    "id": "w2037",
+    "nl": "warm",
+    "en": "warm, hot"
+  },
+  {
+    "id": "w2038",
+    "nl": "interessant",
+    "en": "interesting"
+  },
+  {
+    "id": "w2039",
+    "nl": "koud",
+    "en": "cold"
+  },
+  {
+    "id": "w2040",
+    "nl": "schoon",
+    "en": "clean, law's"
+  },
+  {
+    "id": "w2041",
+    "nl": "rustig",
+    "en": "quietly, calm, peaceful"
+  },
+  {
+    "id": "w2042",
+    "nl": "zoals",
+    "en": "like, as"
+  },
+  {
+    "id": "w2043",
+    "nl": "goedkoop",
+    "en": "cheap, cheaply, inexpensive"
+  },
+  {
+    "id": "w2044",
+    "nl": "vol",
+    "en": "full, full of, busy"
+  },
+  {
+    "id": "w2045",
+    "nl": "belangrijk",
+    "en": "important, significant"
+  },
+  {
+    "id": "w2046",
+    "nl": "duur",
+    "en": "expensive, length"
+  },
+  {
+    "id": "w2047",
+    "nl": "vers",
+    "en": "fresh"
+  },
+  {
+    "id": "w2048",
+    "nl": "leeg",
+    "en": "empty, blank"
+  },
+  {
+    "id": "w2049",
+    "nl": "nieuw",
+    "en": "new"
+  },
+  {
+    "id": "w2050",
+    "nl": "oud",
+    "en": "ancient, old, aged"
+  },
+  {
+    "id": "w2051",
+    "nl": "moeilijk",
+    "en": "difficult, hard, tough"
+  },
+  {
+    "id": "w2052",
+    "nl": "leuk",
+    "en": "fun, nice, enjoyable"
+  },
+  {
+    "id": "w2053",
+    "nl": "makkelijk",
+    "en": "easily, easy, easygoing"
+  },
+  {
+    "id": "w2054",
+    "nl": "jong",
+    "en": "young, jong"
+  },
+  {
+    "id": "w2055",
+    "nl": "sterk",
+    "en": "strong, strongly"
+  },
+  {
+    "id": "w2056",
+    "nl": "zwaar",
+    "en": "heavy, difficult, tough"
+  },
+  {
+    "id": "w2057",
+    "nl": "slecht",
+    "en": "bad, badly, poor"
+  },
+  {
+    "id": "w2058",
+    "nl": "licht",
+    "en": "bright, lightly, light"
+  },
+  {
+    "id": "w2059",
+    "nl": "zwak",
+    "en": "weak"
+  },
+  {
+    "id": "w2060",
+    "nl": "snel",
+    "en": "fast"
+  },
+  {
+    "id": "w2061",
+    "nl": "snelle",
+    "en": "fast, quick"
+  },
+  {
+    "id": "w2062",
+    "nl": "langzaam",
+    "en": "slow"
+  },
+  {
+    "id": "w2063",
+    "nl": "langzame",
+    "en": "slow"
+  },
+  {
+    "id": "w2064",
+    "nl": "goede",
+    "en": "good, right"
+  },
+  {
+    "id": "w2065",
+    "nl": "korte",
+    "en": "quick, short, brief"
+  },
+  {
+    "id": "w2066",
+    "nl": "kort",
+    "en": "short"
+  },
+  {
+    "id": "w2067",
+    "nl": "lang",
+    "en": "long, for a long time, tall"
+  },
+  {
+    "id": "w2068",
+    "nl": "groot",
+    "en": "big"
+  },
+  {
+    "id": "w2069",
+    "nl": "klein",
+    "en": "small"
+  },
+  {
+    "id": "w2070",
+    "nl": "grote",
+    "en": "large, great, big"
+  },
+  {
+    "id": "w2071",
+    "nl": "lange",
+    "en": "long, tall"
+  },
+  {
+    "id": "w2072",
+    "nl": "kleine",
+    "en": "little, minor, small"
+  },
+  {
+    "id": "w2073",
+    "nl": "geven",
+    "en": "are giving, giving, give"
+  },
+  {
+    "id": "w2074",
+    "nl": "gaan",
+    "en": "are going to, are going, go"
+  },
+  {
+    "id": "w2075",
+    "nl": "maken",
+    "en": "ve, making, make"
+  },
+  {
+    "id": "w2076",
+    "nl": "kennen",
+    "en": "know, knowing, know—i'll"
+  },
+  {
+    "id": "w2077",
+    "nl": "hoort",
+    "en": "hear, hears, belongs"
+  },
+  {
+    "id": "w2078",
+    "nl": "hoor",
+    "en": "hear, hearing"
+  },
+  {
+    "id": "w2079",
+    "nl": "ziet",
+    "en": "sees, see"
+  },
+  {
+    "id": "w2080",
+    "nl": "zien",
+    "en": "see"
+  },
+  {
+    "id": "w2081",
+    "nl": "zie",
+    "en": "see, you'll"
+  },
+  {
+    "id": "w2082",
+    "nl": "horen",
+    "en": "hear"
+  },
+  {
+    "id": "w2083",
+    "nl": "willen",
+    "en": "want"
+  },
+  {
+    "id": "w2084",
+    "nl": "wil",
+    "en": "wants, wants to, want"
+  },
+  {
+    "id": "w2085",
+    "nl": "spelen",
+    "en": "play"
+  },
+  {
+    "id": "w2086",
+    "nl": "speelt",
+    "en": "is playing, play, plays"
+  },
+  {
+    "id": "w2087",
+    "nl": "speel",
+    "en": "playing, am playing, play"
+  },
+  {
+    "id": "w2088",
+    "nl": "wilt",
+    "en": "want, wants, want to"
+  },
+  {
+    "id": "w2089",
+    "nl": "slaapt",
+    "en": "is sleeping, sleep, sleeps"
+  },
+  {
+    "id": "w2090",
+    "nl": "komen",
+    "en": "come"
+  },
+  {
+    "id": "w2091",
+    "nl": "komt",
+    "en": "arrives, arrive, is coming"
+  },
+  {
+    "id": "w2092",
+    "nl": "kom",
+    "en": "bowl, get, come"
+  },
+  {
+    "id": "w2093",
+    "nl": "slaap",
+    "en": "sleeping, sleep, am sleeping"
+  },
+  {
+    "id": "w2094",
+    "nl": "slapen",
+    "en": "sleep"
+  },
+  {
+    "id": "w2095",
+    "nl": "zwemt",
+    "en": "swims, swim, is swimming"
+  },
+  {
+    "id": "w2096",
+    "nl": "kook",
+    "en": "cooking, boiling, boil"
+  },
+  {
+    "id": "w2097",
+    "nl": "zwem",
+    "en": "swim, am swimming"
+  },
+  {
+    "id": "w2098",
+    "nl": "zwemmen",
+    "en": "swim"
+  },
+  {
+    "id": "w2099",
+    "nl": "koken",
+    "en": "cook"
+  },
+  {
+    "id": "w2100",
+    "nl": "kookt",
+    "en": "is boiling, boils, boil"
+  },
+  {
+    "id": "w2101",
+    "nl": "loop",
+    "en": "am walking, walk, walking"
+  },
+  {
+    "id": "w2102",
+    "nl": "schrijven",
+    "en": "write"
+  },
+  {
+    "id": "w2103",
+    "nl": "schrijft",
+    "en": "writing, writes, write"
+  },
+  {
+    "id": "w2104",
+    "nl": "lopen",
+    "en": "walk"
+  },
+  {
+    "id": "w2105",
+    "nl": "loopt",
+    "en": "walks, is walking, walk"
+  },
+  {
+    "id": "w2106",
+    "nl": "schrijf",
+    "en": "write, am writing"
+  },
+  {
+    "id": "w2107",
+    "nl": "ondergoed",
+    "en": "underwear"
+  },
+  {
+    "id": "w2108",
+    "nl": "hemd",
+    "en": "shirt"
+  },
+  {
+    "id": "w2109",
+    "nl": "tas",
+    "en": "bag, bag's"
+  },
+  {
+    "id": "w2110",
+    "nl": "bril",
+    "en": "glasses"
+  },
+  {
+    "id": "w2111",
+    "nl": "pak",
+    "en": "am grabbing, suit, take"
+  },
+  {
+    "id": "w2112",
+    "nl": "klomp",
+    "en": "clog"
+  },
+  {
+    "id": "w2113",
+    "nl": "dragen",
+    "en": "wear"
+  },
+  {
+    "id": "w2114",
+    "nl": "kleren",
+    "en": "clothes"
+  },
+  {
+    "id": "w2115",
+    "nl": "hoed",
+    "en": "hat"
+  },
+  {
+    "id": "w2116",
+    "nl": "rok",
+    "en": "skirt"
+  },
+  {
+    "id": "w2117",
+    "nl": "sok",
+    "en": "sock"
+  },
+  {
+    "id": "w2118",
+    "nl": "trui",
+    "en": "sweater, jersey, jersey's"
+  },
+  {
+    "id": "w2119",
+    "nl": "draag",
+    "en": "am wearing, wearing, be wearing"
+  },
+  {
+    "id": "w2120",
+    "nl": "draagt",
+    "en": "wears, is carrying, wear"
+  },
+  {
+    "id": "w2121",
+    "nl": "schoen",
+    "en": "shoe"
+  },
+  {
+    "id": "w2122",
+    "nl": "jurk",
+    "en": "dress, gown"
+  },
+  {
+    "id": "w2123",
+    "nl": "broek",
+    "en": "pants, trousers"
+  },
+  {
+    "id": "w2124",
+    "nl": "jas",
+    "en": "coat, jacket"
+  },
+  {
+    "id": "w2125",
+    "nl": "ook",
+    "en": "even, too, also"
+  },
+  {
+    "id": "w2126",
+    "nl": "jij",
+    "en": "you, you're"
+  },
+  {
+    "id": "w2127",
+    "nl": "maar",
+    "en": "but, only, however"
+  },
+  {
+    "id": "w2128",
+    "nl": "zij",
+    "en": "she, they, they're"
+  },
+  {
+    "id": "w2129",
+    "nl": "wel",
+    "en": "indeed, really, did (negating a negation)"
+  },
+  {
+    "id": "w2130",
+    "nl": "wij",
+    "en": "us, we"
+  },
+  {
+    "id": "w2131",
+    "nl": "menu's",
+    "en": "menus"
+  },
+  {
+    "id": "w2132",
+    "nl": "appels",
+    "en": "apples"
+  },
+  {
+    "id": "w2133",
+    "nl": "vogels",
+    "en": "vogels, birds, birds'"
+  },
+  {
+    "id": "w2134",
+    "nl": "kranten",
+    "en": "newspapers, papers"
+  },
+  {
+    "id": "w2135",
+    "nl": "borden",
+    "en": "plates, signs"
+  },
+  {
+    "id": "w2136",
+    "nl": "varkens",
+    "en": "pigs, pig's"
+  },
+  {
+    "id": "w2137",
+    "nl": "koeien",
+    "en": "cows, cow's"
+  },
+  {
+    "id": "w2138",
+    "nl": "glazen",
+    "en": "glasses, glass (adj.)"
+  },
+  {
+    "id": "w2139",
+    "nl": "aardbeien",
+    "en": "strawberries"
+  },
+  {
+    "id": "w2140",
+    "nl": "schapen",
+    "en": "sheep"
+  },
+  {
+    "id": "w2141",
+    "nl": "beren",
+    "en": "bears"
+  },
+  {
+    "id": "w2142",
+    "nl": "bananen",
+    "en": "bananas"
+  },
+  {
+    "id": "w2143",
+    "nl": "muizen",
+    "en": "mice, mouse's"
+  },
+  {
+    "id": "w2144",
+    "nl": "tomaten",
+    "en": "tomatoes"
+  },
+  {
+    "id": "w2145",
+    "nl": "schildpadden",
+    "en": "turtles, turtle's"
+  },
+  {
+    "id": "w2146",
+    "nl": "paarden",
+    "en": "horses"
+  },
+  {
+    "id": "w2147",
+    "nl": "vissen",
+    "en": "fish, fishing"
+  },
+  {
+    "id": "w2148",
+    "nl": "boterhammen",
+    "en": "sandwiches, slices of bread"
+  },
+  {
+    "id": "w2149",
+    "nl": "mensen",
+    "en": "people, humans"
+  },
+  {
+    "id": "w2150",
+    "nl": "katten",
+    "en": "cats, cats', cat's"
+  },
+  {
+    "id": "w2151",
+    "nl": "dieren",
+    "en": "animals, animals'"
+  },
+  {
+    "id": "w2152",
+    "nl": "honden",
+    "en": "dogs', dogs, dog's"
+  },
+  {
+    "id": "w2153",
+    "nl": "eenden",
+    "en": "ducks"
+  },
+  {
+    "id": "w2154",
+    "nl": "olifanten",
+    "en": "elephants"
+  },
+  {
+    "id": "w2155",
+    "nl": "boeken",
+    "en": "book, books, booking"
+  },
+  {
+    "id": "w2156",
+    "nl": "twee",
+    "en": "two"
+  },
+  {
+    "id": "w2157",
+    "nl": "krab",
+    "en": "crab"
+  },
+  {
+    "id": "w2158",
+    "nl": "hoorn",
+    "en": "horn"
+  },
+  {
+    "id": "w2159",
+    "nl": "spin",
+    "en": "spider"
+  },
+  {
+    "id": "w2160",
+    "nl": "neushoorn",
+    "en": "rhinoceros"
+  },
+  {
+    "id": "w2161",
+    "nl": "staart",
+    "en": "tail"
+  },
+  {
+    "id": "w2162",
+    "nl": "beer",
+    "en": "bear, bear's"
+  },
+  {
+    "id": "w2163",
+    "nl": "varken",
+    "en": "pig"
+  },
+  {
+    "id": "w2164",
+    "nl": "gans",
+    "en": "goose"
+  },
+  {
+    "id": "w2165",
+    "nl": "schaap",
+    "en": "sheep"
+  },
+  {
+    "id": "w2166",
+    "nl": "hert",
+    "en": "deer"
+  },
+  {
+    "id": "w2167",
+    "nl": "uil",
+    "en": "owl, owl's"
+  },
+  {
+    "id": "w2168",
+    "nl": "schildpad",
+    "en": "turtle"
+  },
+  {
+    "id": "w2169",
+    "nl": "konijn",
+    "en": "rabbit"
+  },
+  {
+    "id": "w2170",
+    "nl": "koe",
+    "en": "cow"
+  },
+  {
+    "id": "w2171",
+    "nl": "olifant",
+    "en": "elephant"
+  },
+  {
+    "id": "w2172",
+    "nl": "eend",
+    "en": "duck"
+  },
+  {
+    "id": "w2173",
+    "nl": "paard",
+    "en": "horse"
+  },
+  {
+    "id": "w2174",
+    "nl": "hond",
+    "en": "dog"
+  },
+  {
+    "id": "w2175",
+    "nl": "muis",
+    "en": "mouse"
+  },
+  {
+    "id": "w2176",
+    "nl": "dier",
+    "en": "animal"
+  },
+  {
+    "id": "w2177",
+    "nl": "mens",
+    "en": "human"
+  },
+  {
+    "id": "w2178",
+    "nl": "vogel",
+    "en": "bird"
+  },
+  {
+    "id": "w2179",
+    "nl": "kat",
+    "en": "cat, cat's"
+  },
+  {
+    "id": "w2180",
+    "nl": "honger",
+    "en": "hungry"
+  },
+  {
+    "id": "w2181",
+    "nl": "peper",
+    "en": "pepper, pepper's"
+  },
+  {
+    "id": "w2182",
+    "nl": "dorst",
+    "en": "thirst, thirsty"
+  },
+  {
+    "id": "w2183",
+    "nl": "zout",
+    "en": "salt"
+  },
+  {
+    "id": "w2184",
+    "nl": "bord",
+    "en": "plate"
+  },
+  {
+    "id": "w2185",
+    "nl": "glas",
+    "en": "glass"
+  },
+  {
+    "id": "w2186",
+    "nl": "vlees",
+    "en": "meat"
+  },
+  {
+    "id": "w2187",
+    "nl": "groente",
+    "en": "vegetables"
+  },
+  {
+    "id": "w2188",
+    "nl": "soep",
+    "en": "soup"
+  },
+  {
+    "id": "w2189",
+    "nl": "maaltijd",
+    "en": "meal"
+  },
+  {
+    "id": "w2190",
+    "nl": "avondeten",
+    "en": "dinner"
+  },
+  {
+    "id": "w2191",
+    "nl": "bier",
+    "en": "beer"
+  },
+  {
+    "id": "w2192",
+    "nl": "banaan",
+    "en": "banana"
+  },
+  {
+    "id": "w2193",
+    "nl": "aardbei",
+    "en": "strawberry"
+  },
+  {
+    "id": "w2194",
+    "nl": "sinaasappel",
+    "en": "orange"
+  },
+  {
+    "id": "w2195",
+    "nl": "tomaat",
+    "en": "tomato"
+  },
+  {
+    "id": "w2196",
+    "nl": "lekker",
+    "en": "delicious, nice, tasty"
+  },
+  {
+    "id": "w2197",
+    "nl": "ontbijt",
+    "en": "breakfast"
+  },
+  {
+    "id": "w2198",
+    "nl": "fruit",
+    "en": "fruit"
+  },
+  {
+    "id": "w2199",
+    "nl": "pasta",
+    "en": "pasta, pasta's"
+  },
+  {
+    "id": "w2200",
+    "nl": "middageten",
+    "en": "lunch"
+  },
+  {
+    "id": "w2201",
+    "nl": "suiker",
+    "en": "sugar"
+  },
+  {
+    "id": "w2202",
+    "nl": "kaas",
+    "en": "cheese"
+  },
+  {
+    "id": "w2203",
+    "nl": "kip",
+    "en": "chicken"
+  },
+  {
+    "id": "w2204",
+    "nl": "koffie",
+    "en": "coffee"
+  },
+  {
+    "id": "w2205",
+    "nl": "thee",
+    "en": "tea"
+  },
+  {
+    "id": "w2206",
+    "nl": "ei",
+    "en": "egg"
+  },
+  {
+    "id": "w2207",
+    "nl": "vis",
+    "en": "fish"
+  },
+  {
+    "id": "w2208",
+    "nl": "wijn",
+    "en": "wine"
+  },
+  {
+    "id": "w2209",
+    "nl": "geen",
+    "en": "neither, no, none"
+  },
+  {
+    "id": "w2210",
+    "nl": "niet",
+    "en": "do not, don't, didn't"
+  },
+  {
+    "id": "w2211",
+    "nl": "engels",
+    "en": "English"
+  },
+  {
+    "id": "w2212",
+    "nl": "beetje",
+    "en": "little, part, some"
+  },
+  {
+    "id": "w2213",
+    "nl": "nederlands",
+    "en": "Dutch"
+  },
+  {
+    "id": "w2214",
+    "nl": "spreek",
+    "en": "speak, talk, am speaking"
+  },
+  {
+    "id": "w2215",
+    "nl": "goed",
+    "en": "well, fine, alright"
+  },
+  {
+    "id": "w2216",
+    "nl": "hoe gaat het",
+    "en": "how is it going, how are you"
+  },
+  {
+    "id": "w2217",
+    "nl": "dank je",
+    "en": "thanks"
+  },
+  {
+    "id": "w2218",
+    "nl": "het spijt me",
+    "en": "I am sorry"
+  },
+  {
+    "id": "w2219",
+    "nl": "sorry",
+    "en": "sorry"
+  },
+  {
+    "id": "w2220",
+    "nl": "pardon",
+    "en": "excuse me"
+  },
+  {
+    "id": "w2221",
+    "nl": "oké",
+    "en": "OK, okay"
+  },
+  {
+    "id": "w2222",
+    "nl": "alsjeblieft",
+    "en": "please"
+  },
+  {
+    "id": "w2223",
+    "nl": "nee",
+    "en": "no"
+  },
+  {
+    "id": "w2224",
+    "nl": "dank je wel",
+    "en": "thanks, thank you"
+  },
+  {
+    "id": "w2225",
+    "nl": "ja",
+    "en": "yes, yeah"
+  },
+  {
+    "id": "w2226",
+    "nl": "goedenavond",
+    "en": "good evening"
+  },
+  {
+    "id": "w2227",
+    "nl": "goedemorgen",
+    "en": "good morning, Good morning"
+  },
+  {
+    "id": "w2228",
+    "nl": "welterusten",
+    "en": "good night"
+  },
+  {
+    "id": "w2229",
+    "nl": "goedendag",
+    "en": "good day"
+  },
+  {
+    "id": "w2230",
+    "nl": "hoi",
+    "en": "hello, hi"
+  },
+  {
+    "id": "w2231",
+    "nl": "tot ziens",
+    "en": "see you later, goodbye"
+  },
+  {
+    "id": "w2232",
+    "nl": "hallo",
+    "en": "hello"
+  },
+  {
+    "id": "w2233",
+    "nl": "dag",
+    "en": "hello, day, hi"
+  },
+  {
+    "id": "w2234",
+    "nl": "bedankt",
+    "en": "thanks, thank you, thanked"
+  },
+  {
+    "id": "w2235",
+    "nl": "doei",
+    "en": "bye"
+  },
+  {
+    "id": "w2236",
+    "nl": "leest",
+    "en": "read, reads, is reading"
+  },
+  {
+    "id": "w2237",
+    "nl": "spreekt",
+    "en": "speaks, speak, talks"
+  },
+  {
+    "id": "w2238",
+    "nl": "lees",
+    "en": "lees, am reading, read"
+  },
+  {
+    "id": "w2239",
+    "nl": "spreken",
+    "en": "speak, are speaking, talk"
+  },
+  {
+    "id": "w2240",
+    "nl": "kinderen",
+    "en": "children, kid's, kids"
+  },
+  {
+    "id": "w2241",
+    "nl": "heeft",
+    "en": "does (...) have, contains, have"
+  },
+  {
+    "id": "w2242",
+    "nl": "heb",
+    "en": "have"
+  },
+  {
+    "id": "w2243",
+    "nl": "boek",
+    "en": "book, booking, book's"
+  },
+  {
+    "id": "w2244",
+    "nl": "hebt",
+    "en": "have, ve"
+  },
+  {
+    "id": "w2245",
+    "nl": "hebben",
+    "en": "carved, ve, having"
+  },
+  {
+    "id": "w2246",
+    "nl": "jongens",
+    "en": "boys, boys', boy's"
+  },
+  {
+    "id": "w2247",
+    "nl": "dat",
+    "en": "that, those, that's"
+  },
+  {
+    "id": "w2248",
+    "nl": "zijn",
+    "en": "it'd, wasn't, you're"
+  },
+  {
+    "id": "w2249",
+    "nl": "menu",
+    "en": "menu"
+  },
+  {
+    "id": "w2250",
+    "nl": "lezen",
+    "en": "reading, read, are reading"
+  },
+  {
+    "id": "w2251",
+    "nl": "meisjes",
+    "en": "girls, girl's"
+  },
+  {
+    "id": "w2252",
+    "nl": "mannen",
+    "en": "man's, men, husbands"
+  },
+  {
+    "id": "w2253",
+    "nl": "vrouwen",
+    "en": "women, women's, woman's"
+  },
+  {
+    "id": "w2254",
+    "nl": "krant",
+    "en": "newspaper"
+  },
+  {
+    "id": "w2255",
+    "nl": "drinken",
+    "en": "drink, are drinking"
+  },
+  {
+    "id": "w2256",
+    "nl": "boterham",
+    "en": "sandwich"
+  },
+  {
+    "id": "w2257",
+    "nl": "jullie",
+    "en": "your (plural), you (plural), you're"
+  },
+  {
+    "id": "w2258",
+    "nl": "eten",
+    "en": "food, eating, are eating"
+  },
+  {
+    "id": "w2259",
+    "nl": "rijst",
+    "en": "rice"
+  },
+  {
+    "id": "w2260",
+    "nl": "we",
+    "en": "we, ons"
+  },
+  {
+    "id": "w2261",
+    "nl": "je",
+    "en": "your, you, you're"
+  },
+  {
+    "id": "w2262",
+    "nl": "water",
+    "en": "water, water's"
+  },
+  {
+    "id": "w2263",
+    "nl": "sap",
+    "en": "juice"
+  },
+  {
+    "id": "w2264",
+    "nl": "brood",
+    "en": "bread, bread's"
+  },
+  {
+    "id": "w2265",
+    "nl": "bent",
+    "en": "are, you're"
+  },
+  {
+    "id": "w2266",
+    "nl": "het",
+    "en": "the, it, it'll"
+  },
+  {
+    "id": "w2267",
+    "nl": "appel",
+    "en": "apple"
+  },
+  {
+    "id": "w2268",
+    "nl": "de",
+    "en": "the, da, th"
+  },
+  {
+    "id": "w2269",
+    "nl": "drinkt",
+    "en": "drink, is drinking, drinks"
+  },
+  {
+    "id": "w2270",
+    "nl": "melk",
+    "en": "milk, cow's"
+  },
+  {
+    "id": "w2271",
+    "nl": "drink",
+    "en": "drink, drinking, am drinking"
+  },
+  {
+    "id": "w2272",
+    "nl": "eet",
+    "en": "eats, am eating, is eating"
+  },
+  {
+    "id": "w2273",
+    "nl": "ze",
+    "en": "she, they, uruguay"
+  },
+  {
+    "id": "w2274",
+    "nl": "of",
+    "en": "or, if, either"
+  },
+  {
+    "id": "w2275",
+    "nl": "hij",
+    "en": "it, he, christopher"
+  },
+  {
+    "id": "w2276",
+    "nl": "meisje",
+    "en": "girl"
+  },
+  {
+    "id": "w2277",
+    "nl": "is",
+    "en": "is, has been, 's"
+  },
+  {
+    "id": "w2278",
+    "nl": "kind",
+    "en": "child"
+  },
+  {
+    "id": "w2279",
+    "nl": "jongen",
+    "en": "boy"
+  },
+  {
+    "id": "w2280",
+    "nl": "een",
+    "en": "an, a"
+  },
+  {
+    "id": "w2281",
+    "nl": "vrouw",
+    "en": "woman"
+  },
+  {
+    "id": "w2282",
+    "nl": "ben",
+    "en": "am, ben's, are"
+  },
+  {
+    "id": "w2283",
+    "nl": "en",
+    "en": "and"
+  },
+  {
+    "id": "w2284",
+    "nl": "man",
+    "en": "guy's, husband, husband's"
+  },
+  {
+    "id": "w2285",
+    "nl": "ik",
+    "en": "I"
+  }
+]
